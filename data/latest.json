@@ -1,421 +1,439 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "region": "Gold Coast",
-  "scraped_at": "2026-11-29T10:56:29.960584+10:00",
-  "total_jobs": 47,
+  "scraped_at": "2026-11-30T11:42:41.351929+10:00",
+  "total_jobs": 46,
   "keywords": [
     {
       "term": "engineer",
-      "count": 17,
-      "share": 0.3617
+      "count": 16,
+      "share": 0.3478
     },
     {
       "term": "it",
-      "count": 10,
-      "share": 0.2128
+      "count": 9,
+      "share": 0.1957
     },
     {
       "term": "support",
-      "count": 10,
-      "share": 0.2128
+      "count": 8,
+      "share": 0.1739
     },
     {
       "term": "software",
       "count": 6,
-      "share": 0.1277
+      "share": 0.1304
     },
     {
       "term": "systems",
       "count": 5,
-      "share": 0.1064
+      "share": 0.1087
     },
     {
       "term": "developer",
       "count": 5,
-      "share": 0.1064
+      "share": 0.1087
     },
     {
       "term": "analyst",
       "count": 4,
-      "share": 0.0851
+      "share": 0.087
     },
     {
       "term": "technology",
       "count": 3,
-      "share": 0.0638
+      "share": 0.0652
     },
     {
       "term": "data",
       "count": 3,
-      "share": 0.0638
+      "share": 0.0652
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.0638
+      "share": 0.0652
     },
     {
       "term": "digital",
       "count": 3,
-      "share": 0.0638
+      "share": 0.0652
     },
     {
       "term": "security",
       "count": 3,
-      "share": 0.0638
+      "share": 0.0652
     },
     {
       "term": "stack",
       "count": 2,
-      "share": 0.0426
-    },
-    {
-      "term": "application",
-      "count": 2,
-      "share": 0.0426
+      "share": 0.0435
     },
     {
       "term": "officer",
       "count": 2,
-      "share": 0.0426
+      "share": 0.0435
     },
     {
       "term": "ict",
       "count": 2,
-      "share": 0.0426
+      "share": 0.0435
     },
     {
       "term": "business",
       "count": 2,
-      "share": 0.0426
+      "share": 0.0435
+    },
+    {
+      "term": "administrator",
+      "count": 2,
+      "share": 0.0435
     },
     {
       "term": "infrastructure",
       "count": 2,
-      "share": 0.0426
+      "share": 0.0435
     },
     {
       "term": "cyber",
       "count": 2,
-      "share": 0.0426
+      "share": 0.0435
     },
     {
       "term": "architect",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "allres",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "consultant",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
+    },
+    {
+      "term": "application",
+      "count": 1,
+      "share": 0.0217
     },
     {
       "term": "net",
       "count": 1,
-      "share": 0.0213
-    },
-    {
-      "term": "services",
-      "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "react",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "javascript",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
+    },
+    {
+      "term": "services",
+      "count": 1,
+      "share": 0.0217
     },
     {
       "term": "engineering",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "helpdesk",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "desktop",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "dispatch",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "demand",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "request",
       "count": 1,
-      "share": 0.0213
-    },
-    {
-      "term": "ongc",
-      "count": 1,
-      "share": 0.0213
-    },
-    {
-      "term": "service",
-      "count": 1,
-      "share": 0.0213
-    },
-    {
-      "term": "desk",
-      "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "distribution",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "centre",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
+    },
+    {
+      "term": "service",
+      "count": 1,
+      "share": 0.0217
+    },
+    {
+      "term": "desk",
+      "count": 1,
+      "share": 0.0217
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "marymount",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "college",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "burleigh",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "waters",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
+    },
+    {
+      "term": "network",
+      "count": 1,
+      "share": 0.0217
     },
     {
       "term": "field",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "pmo",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "coordinator",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "partner",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "forensic",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "investigator",
       "count": 1,
-      "share": 0.0213
-    },
-    {
-      "term": "development",
-      "count": 1,
-      "share": 0.0213
-    },
-    {
-      "term": "course",
-      "count": 1,
-      "share": 0.0213
-    },
-    {
-      "term": "coach",
-      "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "overnight",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
+    },
+    {
+      "term": "development",
+      "count": 1,
+      "share": 0.0217
+    },
+    {
+      "term": "course",
+      "count": 1,
+      "share": 0.0217
+    },
+    {
+      "term": "coach",
+      "count": 1,
+      "share": 0.0217
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "microsoft",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.0213
-    },
-    {
-      "term": "administrator",
-      "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "scenic",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "rim",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "product",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "technician",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "cx",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "telephony",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "contractor",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "voip",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "sip",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "sms",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "commerce",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     },
     {
       "term": "automation",
       "count": 1,
-      "share": 0.0213
+      "share": 0.0217
     }
   ],
   "jobs": [
+    {
+      "job_id": "96187603",
+      "job_title": "Network Administrator",
+      "business_name": "Raybek Foods",
+      "work_type": "Full time",
+      "job_type": "Networks & Systems Administration",
+      "pay_range": "$79,423 – $85,000 per year",
+      "area": "Upper Coomera, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96187603",
+      "advertiser_id": "55120578",
+      "posted_date": "2026-11-30T00:29:48Z",
+      "job_description": "<p><strong>About the opportunity</strong></p><p>Raybek Foods has an opportunity for a full time Network Administrator to join our team on the Gold Coast. The successful candidate will be responsible for installing, maintaining and supporting the company's network, hardware, software and connected devices, and for maintaining the security and reliable performance of business systems.</p><p><strong>Key responsibilities</strong></p><ul><li>Install, configure and maintain network hardware and software, including routers, switches, wireless access points, IP cameras, computers and related equipment.</li><li>Monitor network performance to ensure reliable connectivity and availability of business systems.</li><li>Diagnose and resolve network faults, including issues relating to IP addressing, DNS, DHCP, LAN and wi-fi connectivity.</li><li>Record and document faults and their resolution.</li><li>Manage user accounts, access and passwords across business systems.</li><li>Maintain network security, including monitoring for and responding to security issues.</li><li>Provide help desk support to staff for IT and network issues.</li><li>Manage user access and resolve basic technical and security issues for the company's website and online ordering platform.</li></ul><p><strong>Skills and experience</strong></p><ul><li>A bachelor degree in Telecommunications Engineering, Information Technology, Computer Engineering, Network Engineering or a related field.</li><li>At least one year of relevant full time experience in network administration, network support or a related role.</li><li>Practical knowledge of TCP/IP, DNS, DHCP, LAN, wi-fi, routers, switches and wireless access points.</li><li>Knowledge of network security, user account management and IT troubleshooting.</li><li>Cisco CCNA, CompTIA Network+, Microsoft or equivalent certifications will be considered an advantage.</li></ul><p>Applications are open for a minimum of 28 days from the date of first publication.</p>",
+      "keywords": [
+        "network",
+        "administrator"
+      ]
+    },
     {
       "job_id": "96172933",
       "job_title": "Developer Programmer",
@@ -762,26 +780,6 @@
         "software",
         "developer",
         "engineer"
-      ]
-    },
-    {
-      "job_id": "95978838",
-      "job_title": "IT Support Engineer, Level 2 - ONGC",
-      "business_name": "Lyra Technology Group",
-      "work_type": "Full time",
-      "job_type": "Help Desk & IT Support",
-      "pay_range": "",
-      "area": "Arundel, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95978838",
-      "advertiser_id": "62871597",
-      "posted_date": "2026-11-18T21:52:39Z",
-      "job_description": "<p><strong>Lyra Technology Group&nbsp;</strong>is a&nbsp;private&nbsp;equity-backed holding company that invests in and&nbsp;operates&nbsp;industry leading technology service businesses. Our companies are&nbsp;operated&nbsp;independently by exceptional management teams. Companies that join our group&nbsp;retain&nbsp;the employees, name, and culture that have made them successful. As a platform of&nbsp;Evergreen&nbsp;Services&nbsp;Group, we never divest from businesses we partner with and approach every decision with the goal of driving sustainable and healthy growth over the long term.  </p><p></p><p>Our Operating Company, <strong>ONGC</strong>, is looking for an experienced <strong>IT Support Engineer, Level 2 </strong>to join their team in Arundel, GQ.</p><p></p><p><strong></strong></p><p><strong>About The Role</strong></p><p>As a <strong>Level 2 IT Support Engineer</strong>, you'll provide advanced technical support across a diverse range of client environments while managing escalated issues from the Level 1 team. You'll take ownership of incidents from diagnosis through to resolution, contribute to infrastructure improvements, and help deliver an exceptional customer experience.</p><p></p><p><strong>Key Responsibilities</strong></p><ul>\n<li>Provide Level 2 technical support across desktop, server, network, and cloud environments.</li>\n<li>Manage escalated incidents and service requests, ensuring timely resolution.</li>\n<li>Troubleshoot Microsoft 365, Azure, Active Directory, Exchange, and Windows environments.</li>\n<li>Support networking technologies including firewalls, switches, VPNs, and wireless infrastructure.</li>\n<li>Maintain accurate documentation and ticket updates within the PSA system.</li>\n<li>Build strong client relationships through professional communication and outstanding customer service.</li>\n<li>Assist with infrastructure upgrades, migrations, and technology projects.</li>\n<li>Collaborate with Level 3 Engineers on complex technical issues when required.</li>\n</ul><p><strong>About You</strong></p><p>To succeed in this role, you will ideally have MSP experience, excellent troubleshooting skills, and a proactive approach to customer support.</p><p></p><p><strong>Essential Skills &amp; Experience</strong></p><ul>\n<li>3+years' experience in an MSP or similar IT support environment.</li>\n<li>Relevant IT qualifications or equivalent industry experience.</li>\n<li>Experience providing Level 2 support across Microsoft environments.</li>\n<li>Strong knowledge of Microsoft 365, Azure, Active Directory, Exchange Online, andWindows Server.</li>\n<li>Experience supporting networking technologies including switches, firewalls, VPNs and Wi-Fi.</li>\n<li>Excellent communication and customer service skills.</li>\n</ul><p><strong>Preferred Experience</strong></p><ul>\n<li>Microsoft certifications (MS-900, AZ-900, MD-102, MS-102, AZ-104, or similar).</li>\n<li>CompTIA, Cisco, or ITIL certifications.</li>\n<li>Experience with ConnectWise PSA and ConnectWise RMM.</li>\n<li>Exposure to Microsoft Intune, SharePoint, Microsoft Defender, or Azure Virtual Desktop</li>\n</ul><p><strong>Benefits</strong></p><ul>\n<li>Flexible working arrangements – 2 days WFH</li>\n<li>Clear career progression pathways</li>\n<li>Exposure to meaningful, enterprise technology projects</li>\n<li>Supportive, collaborative team culture focused on growth and innovation</li>\n<li>Opportunity to work with emerging AI technologies and innovative automation solutions</li>\n<li>Be part of a values-driven organisation committed to delivering exceptional outcomes for clients across Australia</li>\n<p>&nbsp;</p>\n</ul>",
-      "keywords": [
-        "it",
-        "support",
-        "engineer",
-        "ongc"
       ]
     },
     {
@@ -1297,24 +1295,6 @@
       "keywords": [
         "net",
         "engineer"
-      ]
-    },
-    {
-      "job_id": "95603564",
-      "job_title": "Senior Application Support",
-      "business_name": "Peoplebank Australia QLD",
-      "work_type": "Contract/Temp",
-      "job_type": "Help Desk & IT Support",
-      "pay_range": "Competitive",
-      "area": "Australia Fair, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95603564",
-      "advertiser_id": "28936124",
-      "posted_date": "2026-10-30T06:43:05Z",
-      "job_description": "<strong>Role:&nbsp; Senior Application Support<br></strong><strong>12 months initial contract, possible extension<br>Open to candidates in ACT, VIC, NSW, SA, TAS - Hybrid options<br>Must be Australian Citizen<br>NV1 Clearance is an advantage<br>-<br><br></strong>About the Role:<strong><br><br></strong>We’re seeking a <strong>Senior Application Support Analyst</strong> to join an enterprise applications support team, triaging and resolving incidents and service requests across <strong>SAP and/or Salesforce</strong>, managing escalations, and supporting release/testing cycles.<br><br><strong>Key responsibilities</strong><ul><li>Investigate, prioritise and resolve L1–L2 incidents/service requests via an ITSM tool using ITIL practices</li><li>Manage/escalate priority issues and coordinate with technical teams and vendors</li><li>Diagnose whether issues are system (IT) vs business-rule/process related</li><li>Perform data analysis and reporting including trend/root cause analysis in Excel</li><li>Support replication/testing (SIT/UAT/BVT) and assist with release activities</li><li>Mentor team members on support standards and best practice</li></ul><br><strong>Qualifications</strong><br><ul><li><strong>5+ years</strong> in an ICT/application support role</li><li>Experienced in&nbsp; supporting <strong>SAP or Salesforce</strong></li><li>Hands-on use of an <strong>ITSM platform</strong> and applying <strong>ITIL</strong> for incident management</li><li>Strong stakeholder engagement and communication skills</li><li>Interest in <strong>accessibility</strong> and inclusive design principles</li><li>Strong Excel-based analysis/reporting capability</li></ul><br>If interested, please apply to the advert or send your resume to <a href=\"mailto:trisha.bornasal@peoplebank.com.au\">trisha.bornasal@peoplebank.com.au</a>&nbsp;referencing job #272746.<br><br><em>Note: We may use Aida (AI-assisted screening) as part of the initial application screening process.</em><br><br><br><strong>Peoplebank</strong> and <strong>Leaders IT</strong> are committed to creating a diverse and inclusive workplace where everyone belongs. We welcome applications from people of all backgrounds, identities, and experiences. If you need adjustments to the recruitment process due to your circumstances, please let us know—we’re here to support you.",
-      "keywords": [
-        "application",
-        "support"
       ]
     }
   ]
