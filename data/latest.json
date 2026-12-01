@@ -1,421 +1,491 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "region": "Gold Coast",
-  "scraped_at": "2026-11-30T11:42:41.351929+10:00",
-  "total_jobs": 46,
+  "scraped_at": "2026-12-01T19:10:18.963226+10:00",
+  "total_jobs": 50,
   "keywords": [
     {
       "term": "engineer",
-      "count": 16,
-      "share": 0.3478
+      "count": 18,
+      "share": 0.36
     },
     {
       "term": "it",
-      "count": 9,
-      "share": 0.1957
+      "count": 10,
+      "share": 0.2
     },
     {
       "term": "support",
-      "count": 8,
-      "share": 0.1739
+      "count": 9,
+      "share": 0.18
+    },
+    {
+      "term": "systems",
+      "count": 6,
+      "share": 0.12
     },
     {
       "term": "software",
       "count": 6,
-      "share": 0.1304
+      "share": 0.12
     },
     {
-      "term": "systems",
+      "term": "analyst",
       "count": 5,
-      "share": 0.1087
+      "share": 0.1
     },
     {
       "term": "developer",
       "count": 5,
-      "share": 0.1087
-    },
-    {
-      "term": "analyst",
-      "count": 4,
-      "share": 0.087
+      "share": 0.1
     },
     {
       "term": "technology",
       "count": 3,
-      "share": 0.0652
+      "share": 0.06
     },
     {
       "term": "data",
       "count": 3,
-      "share": 0.0652
+      "share": 0.06
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.0652
+      "share": 0.06
     },
     {
       "term": "digital",
       "count": 3,
-      "share": 0.0652
+      "share": 0.06
     },
     {
       "term": "security",
       "count": 3,
-      "share": 0.0652
+      "share": 0.06
+    },
+    {
+      "term": "solutions",
+      "count": 2,
+      "share": 0.04
+    },
+    {
+      "term": "architect",
+      "count": 2,
+      "share": 0.04
     },
     {
       "term": "stack",
       "count": 2,
-      "share": 0.0435
+      "share": 0.04
+    },
+    {
+      "term": "field",
+      "count": 2,
+      "share": 0.04
+    },
+    {
+      "term": "technician",
+      "count": 2,
+      "share": 0.04
     },
     {
       "term": "officer",
       "count": 2,
-      "share": 0.0435
+      "share": 0.04
+    },
+    {
+      "term": "service",
+      "count": 2,
+      "share": 0.04
+    },
+    {
+      "term": "desk",
+      "count": 2,
+      "share": 0.04
     },
     {
       "term": "ict",
       "count": 2,
-      "share": 0.0435
+      "share": 0.04
     },
     {
       "term": "business",
       "count": 2,
-      "share": 0.0435
+      "share": 0.04
     },
     {
       "term": "administrator",
       "count": 2,
-      "share": 0.0435
+      "share": 0.04
     },
     {
       "term": "infrastructure",
       "count": 2,
-      "share": 0.0435
+      "share": 0.04
     },
     {
       "term": "cyber",
       "count": 2,
-      "share": 0.0435
+      "share": 0.04
     },
     {
-      "term": "architect",
+      "term": "insights",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "allres",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "consultant",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
-      "term": "programmer",
+      "term": "clinical",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
+    },
+    {
+      "term": "programmer",
+      "count": 1,
+      "share": 0.02
     },
     {
       "term": "application",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "net",
       "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "react",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "javascript",
-      "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "engineering",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "helpdesk",
       "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "desktop",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "dispatch",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "demand",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "request",
-      "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "distribution",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "centre",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
-      "term": "service",
+      "term": "desktop",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
-      "term": "desk",
+      "term": "dispatch",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
+    },
+    {
+      "term": "demand",
+      "count": 1,
+      "share": 0.02
+    },
+    {
+      "term": "request",
+      "count": 1,
+      "share": 0.02
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "marymount",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "college",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "burleigh",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "waters",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "field",
-      "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "pmo",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "coordinator",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "partner",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "forensic",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "investigator",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "overnight",
-      "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "development",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "course",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "coach",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
+    },
+    {
+      "term": "forensic",
+      "count": 1,
+      "share": 0.02
+    },
+    {
+      "term": "investigator",
+      "count": 1,
+      "share": 0.02
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "microsoft",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
-      "term": "scenic",
+      "term": "overnight",
       "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "rim",
-      "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "product",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
+    },
+    {
+      "term": "scenic",
+      "count": 1,
+      "share": 0.02
+    },
+    {
+      "term": "rim",
+      "count": 1,
+      "share": 0.02
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "technician",
-      "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "cx",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "telephony",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "contractor",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "voip",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "sip",
-      "count": 1,
-      "share": 0.0217
-    },
-    {
-      "term": "sms",
-      "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "commerce",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     },
     {
       "term": "automation",
       "count": 1,
-      "share": 0.0217
+      "share": 0.02
     }
   ],
   "jobs": [
+    {
+      "job_id": "96208753",
+      "job_title": "Solutions Engineer",
+      "business_name": "Zonos AU Pty Ltd",
+      "work_type": "Full time",
+      "job_type": "Engineering - Software",
+      "pay_range": "$140,000 – $165,000 per year",
+      "area": "Varsity Lakes, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96208753",
+      "advertiser_id": "55130170",
+      "posted_date": "2026-11-30T21:26:06Z",
+      "job_description": "<p><strong>Job details</strong></p><p><strong>Please apply at Zonos.com/careers</strong></p><p>Zonos is the AI operating system for cross-border trade, powering everything from checkout to customs clearance for more than 50,000 ecommerce merchants and 70+ postal operators across 200+ countries. We help businesses grow globally by removing the complexity of international commerce—calculating, collecting, and guaranteeing duties, taxes, and fees at checkout so shoppers see the true total cost upfront, eliminating surprise charges at delivery and the burden of managing country-specific tax requirements. Beyond ecommerce, Zonos supports carriers, postal operators, marketplaces, and customs agencies with AI-driven tools that infer and validate key customs data, including HS codes, country of origin, and customs value, alongside licensed customs brokerage services that ensure goods move compliantly and efficiently across borders.</p><p><br></p><h2><strong>About the role</strong></h2><p>You'll be the technical and commercial bridge between Zonos and our prospects, customers and partners across Asia-Pacific (APAC). You'll work to understand how merchants, marketplaces and postal operators handle checkout, shipping and customs today, identify opportunities for Zonos to help, and design solutions that fit their business and technical requirements.</p><p><br></p><p>This is a customer-facing role. You'll lead technical discovery, participate in commercial discussions, demonstrate our products and guide customers through implementation. You'll work closely with Sales to support opportunities across the region, while collaborating with our product and engineering teams in the US.</p><p>We're looking for someone who combines technical understanding with strong communication skills, commercial awareness and the ability to build relationships. You don't need to be a software developer, but you should be comfortable discussing APIs, understanding integration requirements and working through technical challenges with customers and engineering teams.</p><p><br></p><p>You'll have significant ownership from the beginning, helping establish how we approach technical discovery, solution design and customer implementations across APAC.</p><p>You'll start with three weeks at our headquarters in St. George, Utah. There you'll learn our products, APIs and data flows alongside the US team. After that, you'll lead technical engagements across APAC, both independently and alongside our commercial team.</p><p><br></p><h2><strong>What you'll do</strong></h2><ul><li><p>Lead technical discovery with prospects and customers to understand their business objectives, existing systems, workflows and integration requirements</p></li><li><p>Design solutions that connect Zonos to checkout, shipping and customs processes, balancing technical requirements with commercial objectives</p></li><li><p>Partner with our sales team to demonstrate Zonos products, explain technical capabilities and help move opportunities forward</p></li><li><p>Build relationships with technical and business stakeholders, serving as a trusted advisor throughout the sales and implementation process</p></li><li><p>Explain our REST and GraphQL APIs, including data requirements, integration approaches and expected outcomes</p></li><li><p>Define integration scope and implementation plans, coordinating with customers and our engineering team through go-live</p></li><li><p>Translate customer needs and technical challenges into clear requirements for product and engineering</p></li><li><p>Develop solution designs, product demonstrations and technical documentation that support customer engagements</p></li><li><p>Join customer visits and represent Zonos at industry events across APAC.</p></li></ul><h2><strong>What you bring</strong></h2><ul><li><p>At least 3 years of relevant experience in solutions engineering, technical presales, product management, technical account management, integrations or a similar customer-facing role</p></li><li><p>A strong technical foundation, with an understanding of APIs, data flows and common software integration patterns</p></li><li><p>Experience working directly with customers to understand their needs, solve problems and communicate technical solutions</p></li><li><p>The ability to explain complex technical concepts clearly to both technical and nontechnical stakeholders</p></li><li><p>Strong commercial awareness and an understanding of how technology supports business objectives</p></li><li><p>Confidence leading customer conversations, asking thoughtful questions and presenting solutions</p></li><li><p>The ability to work independently, manage competing priorities and collaborate with teams across different time zones</p></li><li><p>Experience working with customers or partners in APAC markets</p></li><li><p>Fluent English, written and spoken</p></li><li><p>Currently based in the Gold Coast and able to work on-site in Varsity Lakes.</p></li><li><p>Willingness to travel. You'll spend about 20% of your time on the road.</p></li></ul><h2><strong>Nice to have</strong></h2><ul><li><p>Experience with REST or GraphQL APIs, JSON, authentication and API testing tools such as Postman</p></li><li><p>Experience in SaaS, payments, e-commerce, logistics or supply chain technology</p></li><li><p>Familiarity with e-commerce platforms, checkout flows or carrier integrations</p></li><li><p>An understanding of cross-border commerce, including customs declarations, duties, taxes and international shipping</p></li><li><p>Experience supporting enterprise sales opportunities, product demonstrations or technical implementations</p></li><li><p>Japanese, Mandarin or another language</p></li></ul><p><strong>Compensation</strong></p><ul><li><p><strong>140,000–165,000 AUD gross per year</strong>, depending on experience and demonstrated impact. <strong>If your compensation expectations fall outside this range, we'd still love to hear from you.</strong> We're focused on finding the right person and are willing to be flexible for exceptional talent.</p></li><li><p>A monthly, uncapped commission based on APAC team performance, with a target of 10% of your annual salary and higher earnings when the team exceeds its target. Total on-target earnings are approximately <strong>154,000–181,500 per year</strong>.</p></li></ul><p><br></p>",
+      "keywords": [
+        "solutions",
+        "engineer"
+      ]
+    },
+    {
+      "job_id": "96200940",
+      "job_title": "IT Field Support Technician",
+      "business_name": "Qscan Radiology Clinics",
+      "work_type": "Full time",
+      "job_type": "Help Desk & IT Support",
+      "pay_range": "",
+      "area": "Southport, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96200940",
+      "advertiser_id": "28416358",
+      "posted_date": "2026-11-30T07:23:18Z",
+      "job_description": "<strong>Make a difference behind the scenes of patient care</strong> <br><br>At Qscan Group, technology plays an important role in helping our clinics deliver high-quality patient care. We're looking for a hands-on <strong>IT Field Support Technician</strong> to join our IT team, based on the <strong>Gold Coast</strong>, providing technical support across our clinics.&nbsp;<br><br> This is a varied, field-based role where you'll work directly with clinic teams, troubleshoot technical issues, maintain IT equipment and help ensure our people have the technology and support they need to do their jobs effectively.<br><br> You'll be part of a broader IT function, working closely with our centralised Service Desk and specialist technical teams to deliver reliable, responsive support across our clinic network.<br><br> <strong>What you'll be doing<br></strong> <br>Your responsibilities will include:<br> <ul> <li><strong>Providing onsite and remote support</strong> to clinic teams across multiple locations, troubleshooting hardware, software, network and peripheral issues.</li> <li><strong>Deploying and configuring Windows workstations</strong> using Microsoft Intune, including Autopilot enrolment, application deployment, policy configuration and compliance management.</li> <li><strong>Planning and coordinating site visits</strong> to complete support requests, scheduled maintenance and technology upgrades while minimising disruption to clinic operations.</li> <li><strong>Supporting Microsoft 365 and Active Directory</strong>, including user onboarding, offboarding and access management.</li> <li><strong>Managing workstation and hardware lifecycles</strong>, including imaging, deployment, upgrades, asset tracking and equipment replacement.</li> <li><strong>Working collaboratively with the centralised Service Desk</strong> to respond to support requests, manage tickets and resolve issues through to completion.</li> <li><strong>Partnering with infrastructure, networking and external vendors</strong> to investigate and resolve more complex technical issues.</li> <li><strong>Supporting IT projects and improvements</strong>, contributing practical insights and identifying opportunities to improve systems, processes and the end-user experience.</li> <li><strong>Managing IT equipment and stock</strong>, ensuring clinic teams have access to the equipment and resources they need.</li> <li><strong>Participating in a rostered on-call and after-hours support arrangement</strong> as required.</li> </ul> <strong>About you<br></strong><br>You take ownership of issues, communicate clearly and understand the importance of providing responsive support in a busy, customer-focused environment.<br><br> You're comfortable working independently across multiple locations, managing competing priorities and knowing when to collaborate with other technical specialists to get the right outcome.<br><br> You'll also bring:<br> <ul> <li>Experience in an IT field support, desktop support or similar technical support role.</li> <li>Strong knowledge of Windows workstations and the Microsoft environment.</li> <li>Familiarity with Microsoft 365 and Active Directory administration.</li> <li>Confidence troubleshooting hardware, software, networking and peripheral issues.</li> <li>Strong customer service and communication skills, with the ability to support people with varying levels of technical knowledge.</li> <li>A proactive approach to problem-solving, prioritisation and following issues through to resolution.</li> <li>A current driver's licence and the ability to travel between clinic locations as required.</li> <li>Highly regarded: Experience working in healthcare or medical imaging, particularly with radiology information systems (RIS) or other clinical applications.</li> </ul> <strong><strong>Why join Qscan Group?<br><br></strong></strong> At Qscan Group, technology is central to how we deliver high-quality patient care and continue to evolve as a leading medical imaging provider. We are committed to investing in innovative technology, digital solutions and systems that enhance the experience of our patients, support our clinical teams and improve the way we work.<br><br> As part of our IT team, you'll have the opportunity to contribute to this journey, supporting the technology that keeps our clinics connected and operational&nbsp; while helping identify opportunities to improve and modernise our IT environment.<br><br> You'll be joining an organisation that is growing, embracing innovation and investing in the future of healthcare technology.<br><br><strong>Ready to take the next step?</strong><br> <br>If you're passionate about technology, enjoy helping people and are looking for a role where you can make a meaningful contribution across a growing healthcare organisation, we'd love to hear from you.<br><br> <strong>Apply now and become part of the Qscan Group.</strong>",
+      "keywords": [
+        "it",
+        "field",
+        "support",
+        "technician"
+      ]
+    },
+    {
+      "job_id": "96198633",
+      "job_title": "Software Engineer - Clinical Systems",
+      "business_name": "Clicks IT Recruitment (QLD)",
+      "work_type": "Full time",
+      "job_type": "Developers/Programmers",
+      "pay_range": "AUD 160000 - 180000 per annum",
+      "area": "Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96198633",
+      "advertiser_id": "35293445",
+      "posted_date": "2026-11-30T05:51:07Z",
+      "job_description": "<strong>Software Engineer - Clinical Systems</strong><br> <strong>18 month Max Term Contract </strong><br> <strong>Salary: $160,000 - $180,000 total package (inclusive of 12% Super)</strong><br> <strong>Gold Coast or Brisbane</strong><br> <br> We're partnering with an innovative health technology organisation to recruit multiple Software Engineers as they establish and grow their APAC engineering capability.<br> <br> Following the award of a significant long-term government program, the organisation is building a local engineering team to support the delivery, integration and ongoing enhancement of a critical clinical platform used by emergency and patient care services.<br> <br> Joining during a key growth phase, you'll work closely with architecture, delivery and clinical specialists in a highly collaborative environment. These are excellent opportunities for engineers who enjoy hands-on technical work, broad responsibility and the chance to help shape a newly established engineering function.<br> <br> <strong>What you'll be doing</strong><ul><li>Develop software enhancements and customer-specific functionality.</li><li>Build and support integrations between enterprise systems.</li><li>Configure customer workflows, forms and business rules.</li><li>Contribute to mobile and backend application development.</li><li>Deliver technical solutions aligned to architectural standards.</li><li>Participate in code reviews and engineering best practices.</li><li>Create and maintain technical documentation.</li><li>Support software testing, defect resolution and quality assurance.</li><li>Contribute to release planning and deployment activities.</li><li>Investigate and resolve production incidents.</li><li>Collaborate with project, architecture and customer teams.</li><li>Assist with customer go-lives and hypercare activities.</li><li>Support ongoing platform improvements and optimisation.</li><li>Help establish engineering processes and standards locally.</li></ul><br> <strong>What you need to bring</strong><ul><li>5+ years' software development or software engineering experience.</li><li>Strong capability in C#, .NET, Java, Kotlin or Swift.</li><li>Experience working across the full software development lifecycle.</li><li>Commercial experience developing enterprise applications.</li><li>Strong API and systems integration experience.</li><li>Exposure to healthcare interoperability standards such as HL7 or FHIR.</li><li>Experience working with Git and modern development practices.</li><li>Familiarity with automated testing and release processes.</li><li>Experience supporting production environments and troubleshooting issues.</li><li>Knowledge of cloud platforms such as Azure or AWS.</li><li>Strong communication and stakeholder engagement skills.</li><li>Ability to work within a highly collaborative technical team.</li></ul><br> <strong>Bonus Points for:</strong><ul><li>Healthcare, clinical systems or emergency services experience.</li><li>Mobile application development across iOS or Android.</li><li>Experience with integration platforms such as Rhapsody or Mirth.</li><li>Kubernetes, Terraform or Infrastructure as Code experience.</li><li>Experience working within highly regulated environments.</li></ul><br> <strong>Important to know</strong><ul><li>Brisbane or Gold Coast preferred.</li><li>Hybrid working arrangement.</li><li>Participation in an on-call roster may be required.</li><li>Occasional customer-site travel.18 months max term opportunity.</li></ul><br> If you're looking for a genuine growth opportunity where you can help build a new engineering capability while working on technology that has real-world impact, we'd love to hear from you.<br> <br> For a confidential discussion or to learn more please reach out to<strong> Lakshmi Dhanarajachar </strong>on<strong> <a href=\"tel:0419 721 158\">0419 721 158</a> </strong>or<strong> </strong><strong><a href=\"mailto:lakshmi.d@clicks.com.au\">lakshmi.d@clicks.com.au</a></strong><strong>. </strong><br> <br> #SoftwareEngineering #HealthTech #FHIR #HL7 #BrisbaneJobs #QueenslandJobs #ClicksITRecruitment #projectservicesrecruitment<br><br><br>If you wish to apply for this position, please submit your resume by clicking the 'Apply Now' button. For further information please contact Amy Watson at Clicks IT Recruitment on&nbsp;<a href=\"tel:+61 429 171 544\">+61 429 171 544</a>.<br>&nbsp;<br>At Clicks we embrace diversity, inclusion and equal opportunity. First Nations people are encouraged to apply.<br>&nbsp;<br>We provide reasonable adjustments, including alternate formats to the recruitment process for individuals with a disability. If you<br>require an adjustment to be made during the recruitment process, please call <a href=\"tel:1300 254 257\">1300 254 257</a> or email&nbsp;<a href=\"mailto:adjustments@clicks.com.au\">adjustments@clicks.com.au</a>",
+      "keywords": [
+        "software",
+        "engineer",
+        "clinical",
+        "systems"
+      ]
+    },
+    {
+      "job_id": "96198326",
+      "job_title": "Solutions Architect",
+      "business_name": "Clicks IT Recruitment (QLD)",
+      "work_type": "Full time",
+      "job_type": "Architects",
+      "pay_range": "AUD 175000 - 200000 per annum",
+      "area": "Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96198326",
+      "advertiser_id": "35293445",
+      "posted_date": "2026-11-30T05:37:06Z",
+      "job_description": "<strong>Solutions Architect</strong><br> <strong>18 month Max Term Contract </strong><br> <strong>Salary: $175,000 - $200,000 total package (inclusive of 12% Super)</strong><br><strong>Gold Coast or Brisbane</strong><br> <br> We're partnering with a growing health technology organisation to recruit an experienced <strong>Solutions Architect</strong> who can help shape the future of emergency and patient care services across Australia.<br> <br> This is a rare opportunity to join a business that has secured a long-term government healthcare program and is building out its APAC delivery capability. Working closely with global product, engineering and commercial teams, you'll play a key role in designing, integrating and delivering complex clinical systems into large-scale healthcare environments.<br> <br> You'll act as the technical design authority across solution architecture, integration, hosting and technical delivery, helping bridge local customer requirements with development teams based internationally.<br> <br> <strong>What you'll be doing</strong><ul><li>Lead solution architecture across enterprise healthcare technology implementations</li><li>Define end-to-end technical solutions covering applications, integrations, environments and security</li><li>Engage with stakeholders in Australia, Sweden and the UK to gather and refine requirements</li><li>Translate business and operational needs into solution designs and delivery roadmaps</li><li>Design HL7 and FHIR integration approaches across clinical and enterprise platforms</li><li>Produce architecture artefacts including solution designs, interface specifications and data flow diagrams</li><li>Provide technical leadership and direction to development teams throughout delivery</li><li>Facilitate architecture reviews, governance forums and design sign-off activities</li><li>Work directly with customer technology and clinical teams during implementation</li><li>Oversee technical testing, deployment planning and production cutovers</li><li>Act as the senior technical escalation point across project delivery activities</li><li>Contribute to the evolution of architecture standards, integration patterns and best practice frameworks</li><li>Support strategic technical planning for future customer implementations</li></ul><br> <strong>What you need to bring</strong><ul><li>Proven experience operating as a Solutions Architect, Integration Architect or Technical Architect</li><li>Previous experience delivering solutions within healthcare, clinical systems, emergency services or digital health environments</li><li>Strong hands-on expertise with HL7 v2 integrations</li><li>Experience designing and implementing HL7 FHIR solutions</li><li>Deep understanding of enterprise integration architecture and API-led design</li><li>Experience working with complex stakeholder groups across business and technology functions</li><li>Ability to communicate effectively with executives, technical teams and end users</li><li>Experience producing high-quality architecture and technical design documentation</li><li>Strong understanding of cloud platforms and modern software architecture principles</li><li>Experience working within software delivery, consulting or professional services environments</li><li>Ability to work effectively with globally distributed teams and differing time zones</li><li>Strong analytical and problem-solving capability</li></ul><br> <strong>Bonus Points for:</strong><ul><li>TOGAF, HL7, Azure or AWS architecture certifications</li><li>Experience with My Health Record, Healthcare Identifiers or similar healthcare interoperability platforms</li><li>Exposure to Australian Government or State Government healthcare environments</li><li>Experience with Rhapsody, InterSystems HealthShare or Mirth Connect</li><li>Experience delivering enterprise SaaS platforms within regulated environments</li></ul><br> <strong>Important to know</strong><ul><li>Ability to travel interstate once per quarter</li><li>18 months max term opportunity.</li></ul>If you're looking for an opportunity to help shape the architecture behind a major healthcare technology program while working with a growing organisation, we'd love to hear from you.<br><br> For a confidential discussion or to learn more please reach out to<strong> Lakshmi Dhanarajachar </strong>on<strong> <a href=\"tel:0419 721 158\">0419 721 158</a> </strong>or<strong> </strong><strong><a href=\"mailto:lakshmi.d@clicks.com.au\">lakshmi.d@clicks.com.au</a></strong><strong>. </strong><br> <br> #SolutionsArchitect #HealthcareIT #DigitalHealth #EnterpriseArchitecture #HL7 #QueenslandJobs #ClicksITRecruitment #projectservicesrecruitment<br><br><br>If you wish to apply for this position, please submit your resume by clicking the 'Apply Now' button. For further information please contact Amy Watson at Clicks IT Recruitment on&nbsp;<a href=\"tel:+61 429 171 544\">+61 429 171 544</a>.<br>&nbsp;<br>At Clicks we embrace diversity, inclusion and equal opportunity. First Nations people are encouraged to apply.<br>&nbsp;<br>We provide reasonable adjustments, including alternate formats to the recruitment process for individuals with a disability. If you<br>require an adjustment to be made during the recruitment process, please call <a href=\"tel:1300 254 257\">1300 254 257</a> or email&nbsp;<a href=\"mailto:adjustments@clicks.com.au\">adjustments@clicks.com.au</a>",
+      "keywords": [
+        "solutions",
+        "architect"
+      ]
+    },
+    {
+      "job_id": "96194608",
+      "job_title": "Service Desk Engineer",
+      "business_name": "EFEX",
+      "work_type": "Full time",
+      "job_type": "Help Desk & IT Support",
+      "pay_range": "",
+      "area": "Robina, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96194608",
+      "advertiser_id": "39088275",
+      "posted_date": "2026-11-30T03:25:52Z",
+      "job_description": "<p><strong>Service Desk Engineer | Gold Coast</strong></p><p><strong></strong></p><p><strong>Lead technical outcomes. Solve complex challenges. Help clients get more from their technology.</strong></p><p></p><p>We're looking for an experienced <strong>Service Desk Engineer</strong> to join our <strong>Gold Coast </strong>team. This is an opportunity for a technically capable MSP professional who enjoys solving infrastructure, server, networking and cloud challenges while building trusted relationships with clients.</p><p></p><p>If you're looking for a role where you can take ownership, tackle complex technical issues, and work across a diverse range of technologies and client environments, we'd love to hear from you.</p><p></p><p><strong>Who We Are</strong></p><p>With over 20 local branches supported by a strong national presence, efex is one of Australia’s leading IT and digital services providers. We deliver right-sized solutions in IT, print, and communications that help businesses run smarter, simpler, and more efficiently.</p><p></p><p>Our culture is approachable and business-focused: we speak in plain language, build real relationships, and always put people first - our clients and our team.</p><p></p><p><strong>The Role</strong></p><p>We’re looking for a&nbsp;<strong>Service Desk Engineer</strong>&nbsp;to join our&nbsp;<strong>Gold Coast&nbsp;</strong>team. </p><p></p><p>In this <strong>full-time role</strong>, you’ll:</p><ul>\n<li>Provide proactive and reactive IT support across diverse client environments</li>\n<li>Support and maintain&nbsp;<strong>Microsoft 365, Entra ID, Intune, Active Directory, Group Policy, and Windows Server&nbsp;environments</strong>\n</li>\n<li>Maintain system continuity through monitoring, troubleshooting, and maintenance</li>\n<li>Communicate clearly with clients, giving them confidence and visibility at every stage</li>\n<li>Accurately manage tickets, time, and documentation</li>\n<li>Collaborate with account managers and other teams to deliver seamless service</li>\n<li>Mentor and support junior team members</li>\n<li>Gain exposure to leading technologies, expanding your technical skills daily</li>\n</ul><p><strong>About You</strong></p><p>You’ll thrive in this role if you:</p><ul>\n<li>Bring 3 - 5 years’ experience in a technical role within an MSP environment</li>\n<li>Have strong customer service skills and enjoy client interaction</li>\n<li>Are proactive, detail-oriented, and a natural problem solver</li>\n</ul><p>Have medium to high-level experience with:</p><ul>\n<li>Microsoft 365, Entra ID and Intune</li>\n<li>Windows Server environments</li>\n<li>Active Directory and Group Policy</li>\n<li>TCP/IP, DNS, DHCP and VPN technologies</li>\n<li>Network troubleshooting and administration</li>\n<li>Backup and disaster recovery solutions</li>\n<li>Virtualisation technologies such as VMware and Hyper-V</li>\n<li>Cpanel/WHM and Wordpress</li>\n<li>Medical PMS administration</li>\n</ul><p>And some experience with:</p><ul>\n<li>WatchGuard, Meraki, Ubiquiti, Palo Alto or similar firewall platforms</li>\n<li>Microsoft Azure</li>\n<li>Cloud networking and SD-WAN technologies</li>\n<li>Cybersecurity solutions and best-practice security frameworks</li>\n<li>PowerShell scripting and automation</li>\n<li>Microsoft, Cisco, AWS, CompTIA or other industry certifications</li>\n<li>Financial software administration</li>\n<li>Microsoft Power Platform</li>\n</ul><p>&nbsp;</p><p><strong>What We Offer</strong></p><ul>\n<li>Competitive salary (ranging from $75,000 - $80,000) + superannuation</li>\n<li>A supportive, down-to-earth team environment</li>\n<li>Birthday leave - celebrate your day, on us</li>\n<li>Wellbeing leave - access up to two days per year from your personal leave balance</li>\n<li>Ongoing technical development and certification support</li>\n<li>Career progression opportunities across service delivery, projects, engineering and leadership pathways</li>\n<li>Exposure to a broad range of technologies, industries and client environments</li>\n<li>Challenging and rewarding work where your expertise is genuinely valued</li>\n</ul><p><strong></strong></p><p><strong>Why Join efex?</strong></p><p>This is more than a support role; it’s a chance to grow with one of Australia’s fastest-growing MSPs. You’ll learn fast, be challenged daily, and have genuine opportunities to shape your career.</p><p></p><p><em><strong>Please note</strong></em><em>: due to the nature of our work, successful applicants will be required to complete a National Police Check prior to commencement. Each result is assessed against the inherent requirements of the role</em></p>",
+      "keywords": [
+        "service",
+        "desk",
+        "engineer"
+      ]
+    },
     {
       "job_id": "96187603",
       "job_title": "Network Administrator",
@@ -783,6 +853,24 @@
       ]
     },
     {
+      "job_id": "95981128",
+      "job_title": "Principal Insights Analyst",
+      "business_name": "G8 Education Limited",
+      "work_type": "Full time",
+      "job_type": "Business/Systems Analysts",
+      "pay_range": "",
+      "area": "Varsity Lakes, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/95981128",
+      "advertiser_id": "22363191",
+      "posted_date": "2026-11-19T00:13:13Z",
+      "job_description": "<p>Nurturing the greatness in every child - and in you.</p>\n<p>&nbsp;</p>\n<p><strong>Join one of Australia’s Largest Leading Early Education Providers!&nbsp;&nbsp;</strong></p>\n<p>At G8 Education, we’re on a mission to shape the future! With 350+ early education and care centres under 21 brands, our 7,000+ dedicated team members nurture over 40,000 children every day.&nbsp;&nbsp;</p>\n<p>As an ASX listed growth company, we’re committed to empowering, rewarding, and supporting every team member – from our centre educators to our leadership and support team.&nbsp;&nbsp;</p>\n<p><strong>The Opportunity</strong>&nbsp;</p>\n<p>We are looking for a Principal Insights Analyst to join our Finance team.</p>\n<p>Reporting to the Head of Data and Analytics, you'll play a key role in transforming complex data into meaningful insights that influence strategic business decisions across the organisation.</p>\n<p><strong>While this role is advertised as a Principal Insights Analyst, we also welcome applications from experienced Senior Insights Analysts.</strong></p>\n<p><strong>Key Responsibilities </strong></p>\n<ul>\n<li>Lead strategic analysis and deliver actionable insights that support business decision making.</li>\n<li>Translate complex data into clear, compelling stories for executive and operational stakeholders.</li>\n<li>Partner with teams across Finance, Marketing, Operations and Digital to solve business challenges through data.</li>\n<li>Drive market and competitor analysis to identify trends and growth opportunities.</li>\n<li>Improve reporting efficiency through automation and scalable analytical frameworks.</li>\n<li>Develop and maintain engaging Power BI dashboards and reporting solutions.</li>\n<li>Support data governance initiatives, ensuring high standards of data quality and consistency.</li>\n</ul>\n<p><strong>About You</strong>&nbsp;</p>\n<p>You will be a commercially minded analytics professional who enjoys influencing business outcomes through data. You're naturally curious, highly collaborative and confident engaging with stakeholders at all levels.</p>\n<p>You will also bring:</p>\n<ul>\n<li>Extensive experience in analytics, business intelligence or insights roles.</li>\n<li>Experience using Power BI, Python, SQL, PySpark, Microsoft Fabric, or equivalent tools to analyse data, automate workflows, and deliver reporting and analytical solutions.</li>\n<li>Advanced Excel modelling capabilities.</li>\n<li>Experience working with large, complex datasets and building automated reporting solutions.</li>\n<li>Exceptional communication and data storytelling skills.</li>\n<li>Strong stakeholder management and influencing abilities.</li>\n<li>A focus on continuous improvement, data quality and governance.</li>\n<li>Tertiary qualifications in Data Science, Mathematics, Statistics or a related discipline will be highly regarded.</li>\n<li><em>Hold a valid working with children check or willingness to obtain upon commencement. </em></li>\n</ul>\n<p><strong>Benefits at G8</strong></p>\n<ul>\n<li>Competitive salary package.</li>\n<li>Eligibility to participate in our Short-Term Incentive program which is an annualised bonus each year.</li>\n<li>Hybrid working conditions with 3 days in office and 2 from home.</li>\n<li>Monthly RDO.</li>\n<li>Located in Varsity Lakes.</li>\n<li>Career development opportunities as part of a large ASX-listed company&nbsp;</li>\n<li>Access a 50% discount on early education and childcare fees at any G8 Education Centre.&nbsp;</li>\n<li>Exclusive access to our G8 Rewards Program with benefits across more than 600 retailers, exclusive cash discounts and more!</li>\n</ul>\n<p><em>Find out more here: </em>G8 Education</p>\n<p><strong>United by purpose. Guided by values.</strong></p>\n<p>At G8 Education, we’re proud to celebrate, support, and inspire our 7,000+ team members as they make a lasting difference in the lives of children and their own.</p>\n<p>Driven by our purpose “to nurture the greatness in every child to grow, thrive and learn” and guided by our values, we’re shaping bright futures for children, families, communities, and each other.</p>\n<p><strong>Our values:</strong> Safety First &amp; Always, Thriving Together, Owning the Outcome, Being the Difference, Building Bright Futures.</p>\n<p><strong>Our Recruitment Process</strong></p>\n<p><em><strong>Recruitment Process<br></strong></em></p>\n<p>Our recruitment process includes police checks and verification of qualifications and right-to-work status.</p>\n<p>Please note that the advertised closing date is indicative only, and applications may close earlier. We encourage you to apply as soon as possible.</p>\n<p><em><br>G8 Education is a committed advocate for child protection, safety and wellbeing. We have a zero tolerance for any form of child abuse or harm. The safety and wellbeing of children will always be our priority, and all team members are expected to embrace this shared commitment.</em></p>",
+      "keywords": [
+        "insights",
+        "analyst"
+      ]
+    },
+    {
       "job_id": "95951331",
       "job_title": "Data Engineering Lead",
       "business_name": "The BUSY Group",
@@ -951,28 +1039,6 @@
       ]
     },
     {
-      "job_id": "95824506",
-      "job_title": "3CX & Telephony Contractor (VoIP / SIP / SMS) — Remote, Part-time",
-      "business_name": "Aged Care Reviews Pty Ltd",
-      "work_type": "Contract/Temp",
-      "job_type": "Telecommunications",
-      "pay_range": "$95 – $125 per hour",
-      "area": "Southport, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95824506",
-      "advertiser_id": "31529275",
-      "posted_date": "2026-11-11T04:04:13Z",
-      "job_description": "<h2>📞 <strong>About the role</strong><br></h2><p>Aged Care Decisions runs contact centre teams across Australia and offshore, all on 3CX. We’re looking for a hands-on 3CX and telephony specialist to own our voice and SMS environment: keep it running smoothly, look after day-to-day changes and support, and make sure it’s well documented.</p><p>This is a remote, part-time contract of around three months:</p><ul><li><p><strong>Month 1: one day a week.</strong> Handover, getting to know our setup, and picking up open support items.</p></li><li><p><strong>After that: around four to eight hours a week</strong> for routine support, with extra hours agreed as needed.</p></li><li><p><strong>Major outages:</strong> we’d like to agree a coverage window and response time with you for critical failures (e.g. queues down, inbound calls failing). Tell us what you can offer.</p></li></ul><p><br></p><h2>🛠️ <strong>What you’ll do</strong></h2><ul><li><p>Administer and troubleshoot 3CX v20: users, extensions, queues, ring groups, IVRs, business hours, voicemail and inbound/outbound call routing</p></li><li><p>Manage SIP trunks, phone numbers, caller ID, number allocation, porting and routing changes; maintain an accurate number and service inventory</p></li><li><p>Support inbound, outbound and two-way SMS; trace delivery failures across carriers, messaging providers and our business systems</p></li><li><p>Diagnose call quality, dropped calls, one-way audio, registration and connectivity issues using call records, logs, packet captures and network diagnostics</p></li><li><p>Own supplier escalations through to verified resolution</p></li><li><p>Maintain our Linux-based 3CX environment on AWS: monitoring, backups, security and controlled updates</p></li><li><p>Own the 3CX and carrier side of our integrations (call recording, Microsoft Teams presence, CRM): configure and test APIs and webhooks, troubleshoot issues and write small telephony scripts where needed. Our developers own application code changes; you’ll help define what’s needed and test the full flow with them</p></li><li><p>Review carrier invoices, call classifications and usage charges; investigate discrepancies with suppliers and finance</p></li><li><p>Document routing, configuration and support procedures, with tested changes and rollback plans</p></li></ul><p><br></p><h2>✅ <strong>What you’ll bring</strong></h2><ul><li><p>Proven hands-on 3CX administration and troubleshooting, including v20 and contact centre queue and routing configurations</p></li><li><p>Strong SIP/VoIP and networking skills: DNS, firewalls, NAT and audio troubleshooting; comfortable reading logs and packet captures</p></li><li><p>Experience with Australian carriers, number porting, and SMS delivery and routing across multiple suppliers</p></li><li><p>Practical Linux and AWS skills; hands-on with REST APIs, webhooks and light scripting for communications integrations</p></li><li><p>Clear communication, reliable follow-through and concise documentation; able to work independently and remotely</p></li></ul><p><br></p><h2><strong>🏢 Company Profile</strong></h2><p>Aged Care Decisions is passionate about helping people in need, empowering them in their health care experiences. Our services encompass placement care, service provider matching, cutting-edge technology solutions, and a comprehensive consumer review website. We’ve since launched Care Decisions, bringing the same model to Australians navigating the NDIS.</p><p>Find out more about our company: https://agedcaredecisions.com.au/about/</p><p>Read what clients and families say about us: https://g.page/r/CTbfWRSCdvPpEBA</p><p>Our contact centre teams help families find care every day, so when the phones work, people get help faster.<br></p><h2>✉️ <strong>To apply</strong></h2><p><br>Send your CV and a short note covering:</p><ol><li><p>The largest 3CX environment you’ve managed (users, queues, sites)</p></li><li><p>A voice or SMS problem you traced across multiple suppliers, and how you fixed it</p></li><li><p>What outage cover you could offer (hours and response time)</p></li></ol><p><br></p>",
-      "keywords": [
-        "cx",
-        "telephony",
-        "contractor",
-        "voip",
-        "sip",
-        "sms"
-      ]
-    },
-    {
       "job_id": "95823928",
       "job_title": "IT Support Engineer",
       "business_name": "Neteffects",
@@ -1086,26 +1152,6 @@
       "keywords": [
         "application",
         "developer"
-      ]
-    },
-    {
-      "job_id": "95772534",
-      "job_title": "Software Engineer (React & Javascript)",
-      "business_name": "Nexigen Digital",
-      "work_type": "Full time",
-      "job_type": "Engineering - Software",
-      "pay_range": "",
-      "area": "Southport, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95772534",
-      "advertiser_id": "25685289",
-      "posted_date": "2026-11-09T03:13:54Z",
-      "job_description": "<div><p><strong>About Nexigen Digital</strong></p><p><br>We are Australia’s largest privately-owned group of online service providers, which includes brands such as VentraIP, Synergy Wholesale and Intaserve.</p><p>Every day our all-Australian team delivers exceptional service and outstanding support to our 200,000+ customers who choose us for their domain names, website hosting and digital marketing.</p><p><br></p><p>Over the past fifteen years, we have been constant game-changers, industry innovators, award winners, and community leaders - and now is your chance to join our team.</p><p><br></p></div><br><div><p><br></p><p><strong>The Position</strong></p><p><br></p><p>As a Software Engineer at Nexigen Digital, you will work with a close, agile team to deliver new projects and continuous improvements to our internal and customer facing systems. We're looking for someone who is passionate, proactive, goal oriented and posses excellent problem solving skills.</p><p>We know first hand that brilliant software engineers come from a variety of backgrounds and experiences, in fact, some of our developers started out on our own customer service help desk. We pride ourselves on maintaining a team culture that provides provides opportunities through collaboration, knowledge sharing and continuous learning and development, and as such are able to provide opportunities to a range of developers with different skillsets and experience.</p><p>An average day may include any or all of the following tasks:</p><ul><li>Building secure, reliable and scalable code that can be used across our platforms</li><li>Working with the latest frontend web technologies such as ReactJS &amp; NextJS</li><li>Maintaining and improving our core billing and CRM systems, domain registrar platforms and our new projects in the pipeline, with opportunities to work across projects and teams</li><li>Work with our product managers and fellow software engineers to scope, build, test and deploy new features and fixes across our projects and products</li><li>Solve complex integration scenarios with external providers and suppliers</li><li>Learn something new</li></ul><p><strong>The right person (is it you?)</strong></p><ul><li>Has one to three years' experience in building responsive web applications (we'll take personal &amp; self taught experience into consideration as well)</li><li>Able to continuously learn new things and adapt to new technologies, methods and processes</li><li>Has built single page applications with React.JS and has a solid understanding of React and JavaScript fundamentals</li><li>Tests their code across multiple web browsers and understands the likely caveats that come up between different engines</li><li>Really knows their way around CSS</li><li>Has integrated and interfaced with RESTFUL APIs</li><li>Understands what makes a for a good user experience</li><li>Knows their way around Git (including GitHub) and has a good understanding of version control</li><li>Is able to work collaboratively within a team environment and follow established standard processes</li><li>Maintains a great attention to detail and able to throughly test their own work to ensure a high quality hand over</li><li>Doesn't practice \"ego driven development\"</li></ul><p><strong>Handy things to have (or are able to learn)</strong></p><ul><li>Experience with Adobe Creative Suite tools</li><li>Experience with the NextJS React framework</li><li>Experience with using a CMS platform such as WordPress</li><li>Knowledge of the Domain Name and Web Hosting (cPanel, WHM, Plesk, etc.) industry is valuable</li><li>Experience working with Linux commands and environment</li><li>A basic understanding of PHP development is very useful</li></ul><p><br><br><br></p><p><strong>The Benefits of Working With the Nexigen Digital Team</strong></p><p><br>Aside from being awarded “Employer of Choice” in the Australian Business Awards, we are often referred to as the Google of south-east Melbourne thanks to our unique facilities and team culture, and a top-down mandate to take care of the people who take care of our customers.</p><p>Some of the office perks include:</p><ul><li>A weekly selection of delicious meals prepared in our on-site kitchen for breakfast and lunch.</li><li>A fully-stocked snack bar featuring an assortment of chips, chocolates, nuts, protein bars and fresh fruit.</li><li>A drink fridge loaded with an assortment of soft drinks, juices and water.</li><li>A fully equipped private gym with weekly on-site personal training sessions.</li><li>A team wellness centre with a sound-proof gaming stadium featuring an 85” 4K TV, racing car simulator, pinball machine, arcade machine, and air hockey table.</li><li>An on-site salon where our resident barber and stylist provide free haircuts on a regular basis.</li></ul><p>We actively encourage training and upskilling for personal development and will fund courses that have a beneficial impact on the business.</p><p>Please note that due to strict security requirements the successful applicant will be required to complete a National Police Check as a condition of employment.</p><p><br></p></div><br><br><p>PI<a href=\"tel:288273723\">288273723</a></p>",
-      "keywords": [
-        "software",
-        "engineer",
-        "react",
-        "javascript"
       ]
     },
     {
