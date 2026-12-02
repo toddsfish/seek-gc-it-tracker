@@ -1,396 +1,423 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-01T19:10:18.963226+10:00",
-  "total_jobs": 50,
+  "scraped_at": "2026-12-03T01:52:01.283464+10:00",
+  "total_jobs": 49,
   "keywords": [
     {
       "term": "engineer",
-      "count": 18,
-      "share": 0.36
+      "count": 16,
+      "share": 0.3265
     },
     {
       "term": "it",
-      "count": 10,
-      "share": 0.2
+      "count": 11,
+      "share": 0.2245
     },
     {
       "term": "support",
       "count": 9,
-      "share": 0.18
+      "share": 0.1837
     },
     {
       "term": "systems",
       "count": 6,
-      "share": 0.12
+      "share": 0.1224
     },
     {
       "term": "software",
       "count": 6,
-      "share": 0.12
+      "share": 0.1224
     },
     {
       "term": "analyst",
       "count": 5,
-      "share": 0.1
+      "share": 0.102
     },
     {
       "term": "developer",
       "count": 5,
-      "share": 0.1
+      "share": 0.102
+    },
+    {
+      "term": "data",
+      "count": 4,
+      "share": 0.0816
     },
     {
       "term": "technology",
       "count": 3,
-      "share": 0.06
+      "share": 0.0612
     },
     {
-      "term": "data",
+      "term": "officer",
       "count": 3,
-      "share": 0.06
+      "share": 0.0612
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.06
+      "share": 0.0612
+    },
+    {
+      "term": "business",
+      "count": 3,
+      "share": 0.0612
+    },
+    {
+      "term": "administrator",
+      "count": 3,
+      "share": 0.0612
     },
     {
       "term": "digital",
       "count": 3,
-      "share": 0.06
+      "share": 0.0612
     },
     {
       "term": "security",
       "count": 3,
-      "share": 0.06
+      "share": 0.0612
     },
     {
       "term": "solutions",
       "count": 2,
-      "share": 0.04
+      "share": 0.0408
     },
     {
       "term": "architect",
       "count": 2,
-      "share": 0.04
+      "share": 0.0408
     },
     {
       "term": "stack",
       "count": 2,
-      "share": 0.04
+      "share": 0.0408
     },
     {
       "term": "field",
       "count": 2,
-      "share": 0.04
+      "share": 0.0408
     },
     {
       "term": "technician",
       "count": 2,
-      "share": 0.04
-    },
-    {
-      "term": "officer",
-      "count": 2,
-      "share": 0.04
+      "share": 0.0408
     },
     {
       "term": "service",
       "count": 2,
-      "share": 0.04
+      "share": 0.0408
     },
     {
       "term": "desk",
       "count": 2,
-      "share": 0.04
+      "share": 0.0408
     },
     {
       "term": "ict",
       "count": 2,
-      "share": 0.04
-    },
-    {
-      "term": "business",
-      "count": 2,
-      "share": 0.04
-    },
-    {
-      "term": "administrator",
-      "count": 2,
-      "share": 0.04
+      "share": 0.0408
     },
     {
       "term": "infrastructure",
       "count": 2,
-      "share": 0.04
+      "share": 0.0408
     },
     {
       "term": "cyber",
       "count": 2,
-      "share": 0.04
+      "share": 0.0408
     },
     {
       "term": "insights",
       "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "allres",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "consultant",
-      "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "clinical",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "application",
       "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "net",
-      "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "engineering",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "helpdesk",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "distribution",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "centre",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "desktop",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "dispatch",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "demand",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "request",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
-      "term": "marymount",
+      "term": "intelligence",
       "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "college",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "burleigh",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "waters",
-      "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "pmo",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "coordinator",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "partner",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "development",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "course",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "coach",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "forensic",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "investigator",
       "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "cisco",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "microsoft",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "identity",
-      "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "overnight",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
-      "term": "product",
+      "term": "cisco",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
+    },
+    {
+      "term": "microsoft",
+      "count": 1,
+      "share": 0.0204
+    },
+    {
+      "term": "identity",
+      "count": 1,
+      "share": 0.0204
     },
     {
       "term": "scenic",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "rim",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
+    },
+    {
+      "term": "product",
+      "count": 1,
+      "share": 0.0204
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "commerce",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     },
     {
       "term": "automation",
       "count": 1,
-      "share": 0.02
+      "share": 0.0204
     }
   ],
   "jobs": [
+    {
+      "job_id": "96220435",
+      "job_title": "IT Support Officer",
+      "business_name": "Blood Money Tattoo",
+      "work_type": "Full time",
+      "job_type": "Help Desk & IT Support",
+      "pay_range": "$79,423 per year",
+      "area": "Southport, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96220435",
+      "advertiser_id": "63782746",
+      "posted_date": "2026-12-02T05:05:08Z",
+      "job_description": "<p><strong>About Us</strong></p><p>Blood Money Tattoo (Stash House Tattoo Pty Ltd) is a custom tattoo studio located on Scarborough Street, Southport, with a second studio in Tingalpa, Brisbane. Our artists produce custom tattoo work for clients across the Gold Coast and Brisbane, and the business has built a strong reputation, reflected in hundreds of five-star client reviews. We operate six days a week and continue to grow.</p><p>Our business relies heavily on technology. Clients book appointments and pay deposits online, complete their consent forms on tablets at reception, and pay through our point-of-sale and EFTPOS systems. Our artists prepare their designs on iPads and print stencils directly from them, and our website operates our online store. Any disruption to these systems affects appointments and sales, and we are therefore seeking a dedicated IT Support Officer to support our staff and maintain our systems.</p><p><strong>The Position</strong></p><p>The IT Support Officer will be employed full time (38 hours per week) and based at our Southport studio, attending our Tingalpa studio occasionally as required. The position reports to the Director and is responsible for user support and the day-to-day administration of our hardware, software, business systems, network and security.</p><p><strong>Key Responsibilities</strong></p><ul><li><p>Provide technical support to our tattoo artists, studio managers and front-of-house staff in person, by telephone and by email.</p></li><li><p>Log, prioritise and track support requests, and record the cause and resolution of each issue.</p></li><li><p>Diagnose and resolve faults with computers, iPads, printers and other devices, and carry out minor repairs.</p></li><li><p>Set up computers, tablets and user accounts for new staff and guest artists.</p></li><li><p>Administer our online booking and deposit system and our point-of-sale and EFTPOS systems, and resolve payment and integration issues.</p></li><li><p>Ensure client records and consent forms are stored securely and in accordance with the Privacy Act 1988.</p></li><li><p>Maintain our network, Wi-Fi, telephone system, security cameras and in-studio display screens.</p></li><li><p>Manage user accounts, passwords and multi-factor authentication within Microsoft 365 or Google Workspace.</p></li><li><p>Perform and verify data backups, keep software and anti-virus protection up to date, and monitor for security threats such as phishing.</p></li><li><p>Maintain and update our website and online store.</p></li><li><p>Liaise with suppliers and service providers to resolve complex hardware and software issues.</p></li><li><p>Train staff in the use of our systems and prepare user guides.</p></li><li><p>Maintain a register of IT equipment, software and licences, and recommend improvements to our systems.</p></li></ul><p><strong>Selection Criteria</strong></p><p><strong>Essential:</strong></p><ul><li><p>A Diploma or Advanced Diploma of Information Technology or a higher qualification, or at least three years of relevant work experience.</p></li><li><p>At least one year of experience in an IT support or help desk role.</p></li><li><p>Sound knowledge of the Windows, macOS and iOS operating systems.</p></li><li><p>Experience administering Microsoft 365 or Google Workspace.</p></li><li><p>Working knowledge of networking, including TCP/IP, DNS, DHCP, routers and wireless networks.</p></li><li><p>An understanding of data backup and cyber security practices.</p></li><li><p>Experience supporting booking, point-of-sale or customer relationship management systems.</p></li><li><p>Strong communication skills, including the ability to explain technical matters to non-technical staff.</p></li></ul><p><strong>Desirable:</strong></p><ul><li><p>Experience in a creative, retail, beauty or hospitality business.</p></li><li><p>Experience with website content management and e-commerce platforms.</p></li><li><p>A current driver licence.</p></li></ul><p><strong>What We Offer</strong></p><ul><li><p>A full-time, ongoing position.</p></li><li><p>A salary of $79,423 per year plus superannuation.</p></li><li><p>A supportive and creative workplace within a growing business.</p></li><li><p>The opportunity to take responsibility for our IT systems and contribute to their development.</p></li></ul><p><strong>How to Apply</strong></p><p>Please submit your resume and a cover letter outlining your relevant experience. Only shortlisted applicants will be contacted.</p>",
+      "keywords": [
+        "it",
+        "support",
+        "officer"
+      ]
+    },
+    {
+      "job_id": "96246296",
+      "job_title": "Manager, Data & Business Intelligence",
+      "business_name": "dnata catering",
+      "work_type": "Full time",
+      "job_type": "Management",
+      "pay_range": "",
+      "area": "Broadbeach, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96246296",
+      "advertiser_id": "36579635",
+      "posted_date": "2026-12-02T04:18:50Z",
+      "job_description": "<p><strong>Start your journey with dnata catering &amp; retail, where the sky is the limit!</strong></p><p>&nbsp;<br><strong>About Us&nbsp;</strong><br>Part of the Emirates Group, dnata catering &amp; retail is Australia’s leading inflight catering and retail partner. We support many of the world’s most recognised airlines, delivering award‑winning meals and exceptional service that create memorable inflight dining experiences for thousands of travelers each day.&nbsp;</p><p>&nbsp;</p><p><strong>About the Role&nbsp;</strong><br>We’re seeking an experienced <strong>Manager, Data &amp; Business Intelligence</strong> to lead our data strategy, AI initiatives, data governance framework and business intelligence capability. In this enterprise leadership role, you'll establish a single source of truth across the business, drive data governance standards, and ensure data becomes a trusted asset that supports operational excellence, commercial performance and informed decision-making. You'll also partner closely with senior leaders and dnata's global team to help drive the organisation's transformation to a data-driven culture.</p><p><strong>Key Responsibilities</strong></p><ul><li>Develop and execute the organisation's Data &amp; Business Intelligence strategy to support business objectives.</li><li>Establish and lead enterprise-wide data governance, ownership and quality frameworks.</li><li>Drive the development of trusted reporting and insights that support operational and commercial decision-making.</li><li>Partner with senior leaders across Finance, Operations and Support Functions to improve business performance through data-driven insights and decision-making.</li><li>Ensure data security, compliance and regulatory requirements are effectively managed.</li><li>Lead data transformation initiatives, including the responsible adoption of AI-enabled analytics solutions.</li><li>Lead and develop data capability while managing key vendor and stakeholder relationships.</li></ul><p><strong>About You&nbsp;</strong></p><ul><li><p>Demonstrated leadership experience within Data, Business Intelligence, Analytics or Data Platforms.</p></li><li><p>Proven success establishing and embedding data governance practices within complex organisations.</p></li><li><p>Strong expertise across BI platforms, analytics, data warehousing, data integrations and enterprise reporting solutions.</p></li><li><p>Experience translating business strategy into practical data and insight solutions.</p></li><li><p>Exceptional stakeholder engagement skills with the ability to influence senior leaders.</p></li><li><p>Proven people leadership and vendor management experience.</p></li><li><p>Relevant qualifications in Information Technology, Computer Science, Business</p></li><li><p>Information Systems or a related discipline.</p></li><li><p>Flexibility to travel interstate as required.</p></li></ul><p><strong>Additional Information</strong></p><ul><li>This is a hybrid role based in Broadbeach.</li><li>Shortlisted candidates will be invited to complete a short video interview (showreel). We encourage you to put your best foot forward, as this is a great opportunity for us to get to know you better and showcase what makes you a great fit for the role.</li><li><strong>Interviews for this position will commence in the new year.</strong></li></ul><p><strong>Benefits&nbsp;</strong></p><ul><li>5 weeks annual leave and competitive salary</li><li>Corporate Parking Allowance (Broadbeach).</li><li>Discounts at hundreds of retailers, novated leasing and wellbeing resources.&nbsp;</li></ul><p><em>At dnata, we value an inclusive and respectful workplace and welcome applications from all backgrounds and abilities.&nbsp;</em></p><p><br><strong>The&nbsp;Recruitment&nbsp;process</strong> includes interviews, health checks, reference and criminal history checks, and verification of working rights. Please note, only shortlisted candidates will be contacted.&nbsp;</p><p><strong>For more information on careers at dnata catering &amp; retail please visit&nbsp;</strong> www.dnatacateringcareers.com.au</p>",
+      "keywords": [
+        "manager",
+        "data",
+        "business",
+        "intelligence"
+      ]
+    },
+    {
+      "job_id": "96227426",
+      "job_title": "IT Administrator",
+      "business_name": "Michael Page",
+      "work_type": "Full time",
+      "job_type": "Networks & Systems Administration",
+      "pay_range": "$110k - $120k p.a. + Super",
+      "area": "Beaudesert, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96227426",
+      "advertiser_id": "23706242",
+      "posted_date": "2026-12-01T09:17:33Z",
+      "job_description": "<p>Manage and support IT infrastructure, networks and end-user environments within an established international organization. You'll work across Microsoft technologies, virtualization, networking and business-critical systems, collaborating with local and global IT teams to maintain and improve technology operations.</p><p><strong>Client Details</strong></p><p>Our client is an established international organization with operations across multiple markets.</p><p> </p><p>Based in the Scenic Rim region of Queensland, the business operates within a large-scale, operationally intensive environment, supported by a global IT function. Its technology team plays an important role in maintaining business-critical systems, supporting day-to-day operations and ensuring reliable technology services across the organization.</p><p><strong>Description</strong></p><ul><li>Manage and maintain the local IT environment across Microsoft 365, Windows Server, Active Directory and hybrid Azure infrastructure</li><li>Provide technical support across hardware, software, business applications and end-user computing environments</li><li>Maintain network infrastructure, including LAN/WAN, switching, connectivity, firewalls and endpoint security</li><li>Oversee virtualization, backup and recovery environments, including VMware and Veeam</li><li>Support business-critical operational systems, connected devices, site technology and associated infrastructure</li><li>Coordinate infrastructure upgrades, system improvements, security initiatives and technology projects, working closely with global IT teams and external service providers</li></ul><p><strong>Profile</strong></p><p>A successful 'Systems Administrator' should have:</p><p> </p><ul><li>Prior working experience in IT Operations team in a L2/3 capacity or higher.</li><li>Practical experience maintaining IT systems, end-user devices and workplace technology.</li><li>Strong technical knowledge of Microsoft 365, Windows Server, Active Directory, SCCM and hybrid Azure environments</li><li>Experience with networking, virtualization, backup and recovery technologies, ideally VMware, Veeam, Cisco or similar</li><li>Experience working in manufacturing environments are an advantage</li><li>Strong communication and stakeholder management skills, with the ability to work independently and collaborate with local and international teams</li><li>Applicants must hold a current driver's license and valid Australian working rights</li></ul><p><strong>Job Offer</strong></p><p>This is an opportunity to take ownership of a broad IT environment within an established international organization. You'll enjoy exposure to enterprise infrastructure and business-critical operational systems, working alongside local operational teams and a global IT function.</p><p> </p><ul><li>Base salary between $ 110K to $ 120K + Super</li><li>Hybrid working arrangements</li><li>Opportunity to work for an international company in the Scenic Rim Region</li></ul><p>To apply online please click the 'Apply' button below. For a confidential discussion about this role please contact Matthew Lee on <a href=\"tel:+61416091816\">+61416091816</a>.</p>",
+      "keywords": [
+        "it",
+        "administrator"
+      ]
+    },
     {
       "job_id": "96208753",
       "job_title": "Solutions Engineer",
@@ -1265,82 +1292,6 @@
         "officer",
         "distribution",
         "centre"
-      ]
-    },
-    {
-      "job_id": "95661964",
-      "job_title": "IT Manager - Marymount College, BURLEIGH WATERS",
-      "business_name": "Brisbane Catholic Education",
-      "work_type": "Full time",
-      "job_type": "Management",
-      "pay_range": "$104,381 -  $112,088 + 12.75% Super",
-      "area": "Burleigh Waters, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95661964",
-      "advertiser_id": "12584090",
-      "posted_date": "2026-11-03T06:25:15Z",
-      "job_description": "Company description:<br><br><p><strong>About Brisbane Catholic Education</strong> <br>Brisbane Catholic Education (BCE) is a vibrant learning community within the Archdiocese, employing over 12,000 people across a diverse range of positions. As the largest provider of Catholic education in Queensland, BCE is dedicated to delivering high-quality education from Prep to Year 12. Through strong partnerships with parents, governments, and the wider community, BCE fosters social responsibility, self-discipline and Catholic values in all its students. We offer a supportive working culture where care for the individual is an important part of our ethos. Arrive at work every day to a welcoming and compassionate environment, knowing that you'll be supported to take care of what's important to you. <a href=\"https://www.bne.catholic.edu.au/Pages/default.aspx\" target=\"_blank\">Learn more about Brisbane Catholic Education</a>. </p><p> </p><br><br>Job description:<br><br><p> </p> <p><strong>About our school </strong><br> Embrace Marymount College's holistic approach to education, which integrates academic, spiritual, and pastoral dimensions, and contribute to a school with a proven track record of excellence in academics, arts, and athletics. Engage with a diverse, inclusive community and align with our inspirational mission grounded in the teachings of Jesus, Mary, and St. Francis, fostering a meaningful and fulfilling work environment.  </p> <p>Marymount offers a dynamic and forward-thinking educational environment where evidence-based teaching methods and ongoing professional development are key. Join a collaborative and supportive faculty that values your contributions and encourages growth, while enjoying a balanced workload with non-contact hours and flexible scheduling for a healthy work-life balance. Benefit from a prime location near vibrant cafes and the coast, with convenient public transport options. Experience the advantages of teaching where the college vision and mission statement advocate for strong student-teacher relationships. Our favourable support staff-to-teacher ratio ensures you have the resources needed to succeed. Situated on site with Mary, Mother of Mercy Church and Marymount Primary school, there is a consistent approach to Catholic education that is supported from Prep right through to Year 12. The facilities on site including multiple ovals, gymnasium, barista, and pool, help you to ensure a healthy work-life balance as member of our Marymount community. <a href=\"https://marymount.qld.edu.au/\" target=\"_blank\">Explore our school website</a> to learn more about us.</p> <p><strong>Summary</strong></p> <p>Join Marymount College, Burleigh as <strong>IT Manager </strong>and drive the innovative planning and delivery of ICT services and play a key role in achieving the school's strategic goals and operational excellence. We are seeking a proactive, tech-savvy <strong>IT Manager</strong> with strong leadership skills, solid experience and knowledge working with Mac Operating Systems. </p> <p> </p> <ul> <li><strong>Location:</strong> Marymount College - Burleigh Waters (S)</li> <li><strong>Start date:</strong> ASAP</li> <li><strong>Work hours:</strong> 38.00 hours per week | 7:30 a.m. to 3:30 p.m (Monday to Friday)</li> <li><strong>Salary:</strong> $104,381 -  $112,088 + 12.75% Super </li> <li><strong>Status:</strong> Full Time Continuing</li> <li><strong>Ad close date:</strong> 24/11/2026</li> <li><strong>Contact:</strong> <a href=\"tel:(07) 5586 1000\">(07) 5586 1000</a>  |  ​ <a href=\"mailto:info@marymount.qld.edu.au\">info@marymount.qld.edu.au</a> </li> </ul> <p><strong>About the opportunity</strong></p> <p>In this position you will be responsible for:</p> <ul> <li>Manage the ICT strategic direction of ICT operations within the school, providing strategic advice, analysis and support to the leadership team in relation to ICT</li> <li>Investigating and implementing hardware, software and ICT infrastructure, in consultation with the Leadership Team that is sustainable and responsive to the needs of the school community</li> <li>Providing strategic advice to the Leadership Team on the operations and future directions of the changing ICT education sector, technology and infrastructure improvement</li> <li>Managing the ICT infrastructure and systems budget and resource allocations, providing advice and reports on future requirements</li> <li>Managing ICT staff, including performance management, training and development and workforce planning.</li> </ul> <p><strong>About you</strong></p> <p>To be successful in this position you will bring relevant contemporary skills and experience including:</p> <ul> <li>Previous management of ICT operations providing expert advice to a leadership team</li> <li>Expertise in evaluating and implementing sustainable hardware, software, and ICT infrastructure</li> <li>Marymount College uses Mac operating systems for student laptops; therefore, a strong working knowledge of Apple computers is essential</li> <li>In-depth knowledge of the evolving ICT education sector, to be able to offer strategic advice on technology and infrastructure improvements within a school setting</li> <li>Experience in managing ICT budgets, resource allocations, and providing insights on future requirements</li> <li>Proven ability to manage and develop ICT staff through performance management, training, and workforce planning</li> <li>Tertiary qualification at Associate Diploma/Diploma level in ICT or related field</li> <li>For this position you are not required to be Catholic.</li> </ul> <p> </p> <p>Eligibility and Safeguarding requirements:</p> <ul> <li>Eligibility to work in Australia for the duration of the appointment</li> <li>Hold a Paid Employee Positive Notice Blue Card prior to commencement.</li> </ul> <p><strong>Why choose BCE</strong></p> <p>Join us and be part of the largest Catholic Diocese in Queensland, nurturing your personal and professional development goals. As a valued member of our organisation, <a href=\"https://www.bne.catholic.edu.au/bce-employment/new-employee-and-staff-benefits/Pages/default.aspx\" target=\"_blank\">enjoy these and other rewards</a>:</p> <ul> <li>Opportunities for career advancement and professional development </li> <li>Competitive remuneration and flexible work arrangements (position dependent)</li> <li>Access to targeted AI tools and training with a focus on innovation and strong ethical standards. Learn more here: <a href=\"https://www.bne.catholic.edu.au/aboutus/Pages/Rome-Call-for-AI-Ethics.aspx\">The Rome Call for AI Ethics</a> and <a href=\"https://news.microsoft.com/en-au/features/brisbane-catholic-education-to-deploy-microsoft-365-copilot-to-12500-educators-and-support-staff-in-largest-rollout-for-k-12-globally/\">Microsoft Australia News Centre</a></li> <li>Salary packaging and salary-sacrificing options </li> <li>Active staff social club and wellness programs </li> <li>Personal support for our employees and families through the Employee Assistance Program.</li> </ul> <p> </p> <p> </p> <p>Please note applications for this position may be considered as they are received, and an appointment made prior to the advertised close date.  </p> <p> </p> <p>Everyone at BCE models and fosters a commitment to the safeguarding of children and promotes a culture where <a href=\"https://www.bne.catholic.edu.au/aboutus/Documents/Safeguarding%20commitment%20and%20stopline%20poster%20for%20Brisbane%20Catholic%20Education.pdf\" target=\"_blank\">student protection is everyone's responsibility</a>. The Archdiocese of Brisbane has standards of conduct for workers to maintain a safe and healthy environment for children. Our commitment to these standards requires that we conduct <a href=\"https://www.qld.gov.au/law/laws-regulated-industries-and-accountability/queensland-laws-and-regulations/regulated-industries-and-licensing/blue-card-services\" target=\"_blank\">working with children checks</a> and background referencing for all persons who will engage in direct and regular involvement with children and young people and/or adults-at-risk. The organisation is fully committed to child safety and has a zero tolerance to abuse of children or adults-at-risk. </p> <p> </p> <p>Equity and inclusion are at the <a href=\"https://www.bne.catholic.edu.au/vision\" target=\"_blank\">core of our Catholic values</a> and we recognise the benefits of a diverse workforce. We encourage and welcome candidates from all backgrounds to apply for this position.  </p> <p> </p> <p>By choosing to continue, you agree to the Privacy Policy (Employment Collection Notice which includes being contacted by Brisbane Catholic Education in future if a similar position becomes available) and to be included in BCE's talent pools for future opportunities. <a href=\"https://www.bne.catholic.edu.au/aboutus/legals/Pages/Privacy.aspx\" target=\"_blank\">Show Privacy Policy</a></p>",
-      "keywords": [
-        "it",
-        "manager",
-        "marymount",
-        "college",
-        "burleigh",
-        "waters"
-      ]
-    },
-    {
-      "job_id": "95632982",
-      "job_title": "Support Engineer – Level 2",
-      "business_name": "Acworth Recruitment",
-      "work_type": "Full time",
-      "job_type": "Help Desk & IT Support",
-      "pay_range": "",
-      "area": "Burleigh Heads, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95632982",
-      "advertiser_id": "36752432",
-      "posted_date": "2026-11-02T03:54:37Z",
-      "job_description": "<p><strong>About Ozdoc Solutions</strong></p><p>Ozdoc Solutions Partnership is Australia’s premier Medical IT provider, delivering customised technology solutions to meet the needs of today's demanding healthcare industry.</p><p><br></p><p>We design and implement the best combination of on-premise, hybrid and complete cloud systems, incorporating hardware, software and state-of-the-art digital solutions.</p><p><br></p><p>We are committed to excellence, growth, integrity and innovation, while always striving to be as human as possible — after all, our clients and our team are at the heart of everything we do.</p><p><br></p><p><strong>“We care for technology so you can care for people.”</strong></p><p><strong>&nbsp;</strong></p><p><strong>About the Role</strong></p><p>We are looking for an experienced and motivated <strong>Level 2 Support Engineer</strong> to join our team and take the next step in their IT career.</p><p><br></p><p>This is a hands-on technical support role where you'll be working directly with our healthcare clients to investigate, troubleshoot and resolve more complex IT issues across their environments.</p><p><br></p><p>You'll be part of a professional support team, taking escalated issues beyond first-response troubleshooting and working through problems across servers, desktops, networks, Microsoft environments, cloud systems and other technologies within our clients' environments.</p><p><br></p><p><strong>We're not simply looking for someone who wants to stay at Level 2. We're looking for someone with the</strong> <strong>drive and capability to keep developing</strong>.</p><p><br></p><p>For the right person, there are two potential career pathways:</p><p><strong>Pathway 1 – L2 Support → L3 Support</strong></p><p>Continue developing your technical depth, taking on increasingly complex escalations, troubleshooting and infrastructure responsibilities as you progress towards a Level 3 Support Engineer role.</p><p><strong>Pathway 2 – L2 Support → L2 Field Engineer → L3 Field Engineer</strong></p><p>For someone who enjoys getting out from behind the desk, there is also the opportunity to develop into a Field Engineering role, gaining greater hands-on exposure to client environments, projects and infrastructure before progressing towards L3 Field Engineering.</p><p>The pathway will depend on your strengths, interests and career aspirations.</p><p><strong>&nbsp;</strong></p><p><strong>What You'll Be Doing</strong></p><ul><li><p>Provide Level 2 technical support to clients across a range of IT environments</p></li><li><p>Investigate and resolve escalated technical issues</p></li><li><p>Troubleshoot hardware, software, network and connectivity issues</p></li><li><p>Support Microsoft and cloud-based environments</p></li><li><p>Diagnose issues across desktops, servers and network infrastructure</p></li><li><p>Manage tickets through to resolution while maintaining clear client communication</p></li><li><p>Escalate complex issues appropriately and work collaboratively with other engineers</p></li><li><p>Assist with maintaining and supporting client infrastructure</p></li><li><p>Contribute to projects, improvements and technology upgrades</p></li><li><p>Document solutions, processes and technical information</p></li><li><p>Build strong relationships with clients through exceptional communication and service</p></li><li><p>Continue developing your technical knowledge and capabilities</p></li></ul><p><strong>&nbsp;</strong></p><p><strong>What We're Looking For</strong></p><p>We're looking for someone who already has a solid foundation in IT support and is ready to take their technical career further.</p><p><br></p><p>You'll ideally have:</p><ul><li><p>Previous experience working in a Level 2 IT Support role or at least 18 months working in a Level 1 IT Support role.</p></li><li><p>Strong troubleshooting and problem-solving capabilities</p></li><li><p>Experience supporting Windows desktop environments</p></li><li><p>Exposure to Microsoft 365 and cloud technologies</p></li><li><p>Understanding of networking fundamentals</p></li><li><p>Experience working with servers and/or infrastructure</p></li><li><p>The ability to diagnose problems rather than simply follow a script</p></li><li><p>Excellent communication and customer service skills</p></li><li><p>Strong attention to detail and documentation skills</p></li><li><p>A positive, proactive and can-do attitude</p></li><li><p>The ability to work independently while being a strong team player</p></li><li><p>A genuine desire to learn, develop and progress your career</p></li></ul><p><br></p><p>Relevant IT qualifications and certifications will be highly regarded, including Microsoft certifications and other industry-recognised technical qualifications.</p><p><br></p><p>We're also interested in where you want to go next. If you're ambitious, enjoy solving problems and want to develop towards L3 Support or Field Engineering, we'd like to hear from you.</p><p><br></p><p><strong>What’s on Offer</strong></p><ul><li><p>$75,000 – $85,000 + superannuation, depending on experience and capability</p></li><li><p>Genuine career development opportunities</p></li><li><p>Clear pathways towards L3 Support or L2/L3 Field Engineering</p></li><li><p>Additional after-hours remuneration on top of your base salary</p></li><li><p>Proactive and supportive work environment</p></li><li><p>Up-to-date technology and equipment</p></li><li><p>Challenging work where you're always learning</p></li><li><p>Burleigh Heads location — work close to home</p></li><li><p>Flexible work options</p></li><li><p>Salary sacrifice plans</p></li><li><p>Employee referral program</p></li><li><p>Peer bonus program</p></li><li><p>Birthday gift voucher and the day off — yes, we don't work birthdays at Ozdoc !</p></li><li><p>Quarterly team-building events</p></li><li><p>Monthly team lunches</p></li><li><p>The opportunity to have your ideas heard and make a genuine contribution</p></li></ul><p><strong>&nbsp;</strong></p><p><strong>Why Ozdoc?</strong></p><p>At Ozdoc, you're not just another technician working through a queue of tickets.</p><p><br></p><p>You'll become part of a close-knit team supporting clients where technology genuinely matters. You'll have exposure to a broad range of environments, the opportunity to work on interesting technical challenges and the support to keep developing your career.</p><p><br></p><p>If you're ready to move beyond Level 2 and want a role where your next step is part of the plan, this could be the opportunity you've been looking for.</p><p><br></p><p><strong>Want to Join the Ozdoc Team?</strong></p><p>If you're an experienced Level 2 Support Engineer ready to build your technical career with an organisation that values its people, its clients and continuous development, we'd love to hear from you.</p><p><br></p><p>Please submit your current resume along with details and evidence of your experience, qualifications and technical capabilities.</p><p><br></p><p>Only applicants meeting the criteria outlined above will be contacted as part of the shortlisting process.</p>",
-      "keywords": [
-        "support",
-        "engineer"
-      ]
-    },
-    {
-      "job_id": "95629980",
-      "job_title": "ALLRes Consultant",
-      "business_name": "Accor Apartments and Realty",
-      "work_type": "Full time",
-      "job_type": "Consultants",
-      "pay_range": "Global Discounts + Reward & Recognition Programs",
-      "area": "Surfers Paradise, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95629980",
-      "advertiser_id": "47372921",
-      "posted_date": "2026-11-02T02:37:22Z",
-      "job_description": "<p>We are&nbsp;Accor, a world leader in the hospitality industry represented in 110 countries and over 5,000 hotels globally. Placing people at the heart of what we do with more than 300,000 hospitality experts, nurturing passion for service and achievement beyond limits. Building on the strength of our teams, we personalise expert solutions to break new ground and reimagine hospitality to inspire new ways to experience the world.&nbsp;</p><p><strong>Purpose</strong></p><p>As an ALLRes Consultant, based at the Accor Gold Coast Corporate Office, you assume a pivotal role within our ALLRes and Guest Experience Team. Think of yourself as the go-to expert for room availability, rates, and creating reservations for our properties across Australia and New Zealand. You bring a touch of excitement by suggesting enticing upgrades; all while working seamlessly with our Teams on-site to ensure a smooth and enjoyable guest experience.</p><p><strong>Primary Responsibilities</strong></p><ul><li><p>Manage reservations made via phone, email, and online platforms, providing guests with accurate information on room availability, rates, and special offers</p></li><li><p>Be the first point of contact for our guests, addressing inquiries, answering questions, and assisting with reservation modifications and cancellations</p></li><li><p>Safely and securely handle payment transactions and verify billing details for accuracy</p></li><li><p>Suggest room upgrades, offer special amenities, and fulfil specific guest requests to elevate their stay</p></li><li><p>Assist in resolving guest complaints or issues related to reservations or billing</p></li></ul><p><strong>Skills and Experience</strong></p><ul><li><p>Customer service-oriented with exceptional communication skills</p></li><li><p>Previous experience in a similar role in the hospitality industry is preferred</p></li><li><p>Proficiency in using Microsoft Office, reservation and property management systems is a plus</p></li><li><p>Problem-solving skills and the ability to remain calm under pressure</p></li><li><p>Team player with a positive attitude and willingness to go the extra mile</p></li><li><p>Capable of embracing a flexible rotating schedule, including nights, weekends, and public holidays</p></li></ul><p><strong>&nbsp;Accor Benefits</strong></p><ul><li><p>ALL Heartist Membership -&nbsp;Take advantage of discounts on accommodation and food &amp; beverage worldwide!</p></li><li><p>Family &amp; Friends Discounts&nbsp;-&nbsp;Available on a range of accommodation, services and events for those who mean the most to you</p></li><li><p>Accor Live Limitless (ALL) Loyalty Program&nbsp;-&nbsp;Earn status &amp; reward points on your worldwide stays</p></li><li><p>Learn Your Way&nbsp;-&nbsp;Support your career development with access to Accor’s industry leading training platforms, Accor Academy and Typsy</p></li><li><p>Build Your Network&nbsp;-&nbsp;With more than 300,000 Accor professionals globally sharing the same guest passion, you have the ability to grow your hospitality network worldwide</p></li><li><p>Worldwide Opportunities&nbsp;-&nbsp;We are a world leading hotel operator! With over 400 hotels in the Pacific and more than 5,000 across 110 countries, offering limitless opportunities to grow your career</p></li></ul><p>At Accor, we welcome you as you are. We help you grow and learn, so that work brings purpose to your life. By joining Accor, every chapter of your story is yours to write, and together we can imagine tomorrow's hospitality. Accor is an inclusive company, building diverse teams across the globe.</p><p><strong>Everyone has a story and we want to learn yours. We invite you to APPLY NOW.</strong></p>",
-      "keywords": [
-        "allres",
-        "consultant"
-      ]
-    },
-    {
-      "job_id": "95625797",
-      "job_title": ".Net Engineer",
-      "business_name": "Lanson Partners",
-      "work_type": "Full time",
-      "job_type": "Developers/Programmers",
-      "pay_range": "",
-      "area": "Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95625797",
-      "advertiser_id": "45143741",
-      "posted_date": "2026-11-01T23:42:43Z",
-      "job_description": "We’re partnering with a major Australian financial services organisation to hire a Senior .NET Engineer into a business-critical lending technology team on the Gold Coast.<br><br> This role sits within a significant transformation program focused on simplifying and modernising a complex business lending environment. You’ll work across an established .NET application estate while helping deliver new APIs, integrations and platform improvements that reduce manual processes and improve the flow of data across multiple systems.<br><br> This is not a pure greenfield role. It will suit an experienced engineer who is comfortable understanding mature systems, diagnosing complex issues and improving existing platforms rather than automatically rewriting them.<br><br> <strong>The role<br></strong> <br>You’ll work across a combination of new development, integration and BAU engineering, with responsibility for:<br> <ul> <li>Designing and developing C#/.NET applications and REST APIs</li> <li>Building and improving integrations across interconnected enterprise systems</li> <li>Working across both modern and established .NET applications</li> <li>Investigating complex production issues and driving root-cause resolution</li> <li>Designing secure and maintainable API solutions</li> <li>Working closely with other engineers, architects and business stakeholders</li> <li>Contributing to technical design, code reviews and engineering standards</li> <li>Improving application reliability, maintainability and performance</li> <li>Supporting broader platform modernisation and transformation initiatives</li> </ul> <strong>What we’re looking for</strong> <br><br>You’ll ideally bring strong hands-on experience across:<br> <ul> <li>C# and .NET / .NET Framework</li> <li>ASP.NET MVC / Web API</li> <li>RESTful API design</li> <li>SQL Server and T-SQL</li> <li>Object-oriented design and core .NET fundamentals</li> <li>SOLID principles and common design patterns</li> <li>Authentication, authorisation and API security</li> <li>Exception handling and production-grade error management</li> <li>Enterprise integrations</li> <li>Production troubleshooting and root-cause analysis</li> <li>Solution design across complex application environments</li> </ul> Experience within banking, financial services or another large enterprise environment would be useful, but it’s not essential.<br><br> More important is your ability to understand complex systems, make sound technical decisions and clearly explain the reasoning behind your approach.<br> <br><strong>Why consider it?</strong> <br><br>You’ll join a major transformation program where the work has direct impact on how business lending is delivered across the organisation.<br><br> There is a genuine mix of engineering challenges across APIs, integrations, application modernisation, production problem-solving and solution design, with the opportunity to work across both established platforms and newer technology.<br><br> The role is based on the <strong>Gold Coast</strong> with a hybrid working model of approximately <strong>2–3 days per week in the office</strong>.<br><br> <strong>Package: up to approximately $165k base + super + bonus.<br></strong><br> The interview process includes a technical assessment followed by technical and leadership interviews.<br><br> If you’re an experienced .NET Engineer who enjoys getting under the hood of complex systems rather than only working on greenfield projects, reach out to Matt Kirk on <a href=\"mailto:matt.kirk@lansonpartners.com\">matt.kirk@lansonpartners.com</a> or apply using the link.",
-      "keywords": [
-        "net",
-        "engineer"
       ]
     }
   ]
