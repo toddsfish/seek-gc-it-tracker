@@ -1,366 +1,385 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-03T01:52:01.283464+10:00",
-  "total_jobs": 49,
+  "scraped_at": "2026-12-04T06:22:08.561587+10:00",
+  "total_jobs": 50,
   "keywords": [
     {
       "term": "engineer",
-      "count": 16,
-      "share": 0.3265
+      "count": 17,
+      "share": 0.34
     },
     {
       "term": "it",
       "count": 11,
-      "share": 0.2245
+      "share": 0.22
     },
     {
       "term": "support",
-      "count": 9,
-      "share": 0.1837
+      "count": 8,
+      "share": 0.16
+    },
+    {
+      "term": "software",
+      "count": 7,
+      "share": 0.14
     },
     {
       "term": "systems",
       "count": 6,
-      "share": 0.1224
-    },
-    {
-      "term": "software",
-      "count": 6,
-      "share": 0.1224
+      "share": 0.12
     },
     {
       "term": "analyst",
       "count": 5,
-      "share": 0.102
+      "share": 0.1
     },
     {
       "term": "developer",
       "count": 5,
-      "share": 0.102
+      "share": 0.1
     },
     {
       "term": "data",
       "count": 4,
-      "share": 0.0816
+      "share": 0.08
     },
     {
       "term": "technology",
       "count": 3,
-      "share": 0.0612
+      "share": 0.06
     },
     {
-      "term": "officer",
+      "term": "technician",
       "count": 3,
-      "share": 0.0612
+      "share": 0.06
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.0612
+      "share": 0.06
     },
     {
       "term": "business",
       "count": 3,
-      "share": 0.0612
+      "share": 0.06
     },
     {
       "term": "administrator",
       "count": 3,
-      "share": 0.0612
+      "share": 0.06
     },
     {
       "term": "digital",
       "count": 3,
-      "share": 0.0612
+      "share": 0.06
     },
     {
       "term": "security",
       "count": 3,
-      "share": 0.0612
+      "share": 0.06
     },
     {
       "term": "solutions",
       "count": 2,
-      "share": 0.0408
+      "share": 0.04
     },
     {
       "term": "architect",
       "count": 2,
-      "share": 0.0408
+      "share": 0.04
     },
     {
       "term": "stack",
       "count": 2,
-      "share": 0.0408
+      "share": 0.04
+    },
+    {
+      "term": "officer",
+      "count": 2,
+      "share": 0.04
     },
     {
       "term": "field",
       "count": 2,
-      "share": 0.0408
-    },
-    {
-      "term": "technician",
-      "count": 2,
-      "share": 0.0408
+      "share": 0.04
     },
     {
       "term": "service",
       "count": 2,
-      "share": 0.0408
+      "share": 0.04
     },
     {
       "term": "desk",
       "count": 2,
-      "share": 0.0408
-    },
-    {
-      "term": "ict",
-      "count": 2,
-      "share": 0.0408
+      "share": 0.04
     },
     {
       "term": "infrastructure",
       "count": 2,
-      "share": 0.0408
+      "share": 0.04
     },
     {
       "term": "cyber",
       "count": 2,
-      "share": 0.0408
+      "share": 0.04
+    },
+    {
+      "term": "automation",
+      "count": 2,
+      "share": 0.04
     },
     {
       "term": "insights",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "clinical",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "application",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "engineering",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "helpdesk",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
-      "term": "distribution",
+      "term": "photocopier",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
-      "term": "centre",
+      "term": "pos",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "desktop",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "dispatch",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "demand",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "request",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
+    },
+    {
+      "term": "ict",
+      "count": 1,
+      "share": 0.02
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "intelligence",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "pmo",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "coordinator",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "partner",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "development",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "course",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "coach",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "forensic",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "investigator",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "overnight",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "microsoft",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "scenic",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "rim",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "product",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "commerce",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.0204
+      "share": 0.02
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.0204
-    },
-    {
-      "term": "automation",
-      "count": 1,
-      "share": 0.0204
+      "share": 0.02
     }
   ],
   "jobs": [
+    {
+      "job_id": "96276774",
+      "job_title": "Software Automation Engineer",
+      "business_name": "Westpac Banking Corporation",
+      "work_type": "Full time",
+      "job_type": "Testing & Quality Assurance",
+      "pay_range": "",
+      "area": "Surfers Paradise, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96276774",
+      "advertiser_id": "46210554",
+      "posted_date": "2026-12-03T07:39:06Z",
+      "job_description": "<p><br>\n<b>Create your best future and join Westpac as a Software Automation Engineer.</b></p>\n\n<p><b>What’s the role?</b></p>\n\n<p>You'll play a key role in helping One commercial banking deliver high quality, reliable technology solutions for our Business Lending customers. As an Automation Engineer, you'll build and enhance automation frameworks that improve testing efficiency, support complex data migration activities, and strengthen confidence in business-critical technology changes.</p>\n\n<p>Working across multiple enterprise applications, you'll automate testing processes, validate large scale data movements, investigate technical issues and collaborate with engineers, architects, business analysts and delivery teams to solve complex challenges. You'll also contribute to improving ways of working, enhancing automation capability and helping teams deliver better outcomes, faster.</p>\n\n<p>This is a full time, hybrid role based in Surfers Paradise, Queensland.</p>\n\n<p><b>What do I need?</b></p>\n\n<p>• Strong experience designing, building and improving automation frameworks for enterprise applications</p>\n\n<p>• Hands on experience with TypeScript, Java, Python, Selenium, UFT, API testing or similar automation technologies</p>\n\n<p>• Experience using SQL, MySQL or similar databases to analyse data, validate outcomes and investigate defects</p>\n\n<p>• Understanding of CI/CD practices, DevOps ways of working and continuous testing approaches</p>\n\n<p>• Experience using AI agents to accelerate and optimise testing, including test data generation and augmentation, test case and automation-script generation, test-data validation and reconciliation</p>\n\n<p>• Strong communication, analytical and stakeholder engagement skills with the ability to work across multiple teams and technologies</p>\n\n<p><b>Why join us?</b></p>\n\n<p>We’re obsessed with becoming our customers #1 banking partner for life and we’re looking for people who are passionate about helping us achieve that goal. In return we’re committed to making Westpac the best place to work in the country. Here are just a few of the ways we’re already doing that:</p>\n\n<p>• Special offers on banking products and discounts from top brands, including generous employee only mortgage rates<br>\n• Flexible work arrangements to help you achieve a greater work life balance, and a variety of leave options including Culture, Lifestyle and Wellbeing leave<br>\n• Tailored learning and development opportunities to help your grow your career within the bank<br>\n• Lots of opportunities to give back to the Community by getting involved in our many volunteering initiatives</p>\n\n<p><b>Create your future today</b></p>\n\n<p>To get started, simply click on the APPLY or APPLY NOW button</p>\n\n<p>We’re all about creating a supportive and inclusive community. We welcome everyone no matter your age, gender, background, or abilities. We also provide additional support to welcome our veterans, Indigenous Australians and neurodiverse community.<br>\nIf you need any adjustments during the recruitment process, you can find more information and contact details on our&nbsp;FAQs and how to contact us page, under the ‘Diversity, sustainability and flexibility’ section.</p>\n\n<p><b>#LI-Hybrid</b></p>\n\n\n                ",
+      "keywords": [
+        "software",
+        "automation",
+        "engineer"
+      ]
+    },
     {
       "job_id": "96220435",
       "job_title": "IT Support Officer",
@@ -1047,6 +1066,25 @@
       ]
     },
     {
+      "job_id": "95830427",
+      "job_title": "Photocopier & POS Technician",
+      "business_name": "The Comtech Group",
+      "work_type": "Full time",
+      "job_type": "Help Desk & IT Support",
+      "pay_range": "$75,000 – $85,000 per year",
+      "area": "Nerang, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/95830427",
+      "advertiser_id": "63112748",
+      "posted_date": "2026-11-11T07:14:12Z",
+      "job_description": "<p><strong>Position Title:</strong>&nbsp;Photocopier &amp; POS Technician<br><strong>Location:</strong>&nbsp;Nerang, QLD</p><p><strong>Position Overview</strong></p><p>We are seeking several Photocopier &amp; POS Technicians to cover the following areas: Rockhampton, Gold Coast, and Bundaberg<strong>. </strong>The Photocopier &amp; POS Technician is responsible for the installation, maintenance, and repair of HP, Kyocera, and Sharp multifunction devices, photocopiers, point-of-sale (POS) systems, and related equipment. This role requires a customer-focused approach, strong technical skills, and the ability to work independently while delivering a high standard of service and support to our valued clients.</p><p><strong>Remuneration</strong>&nbsp;package includes a fully serviced company vehicle, fuel card, and laptop.</p><hr><p><strong>Key Responsibilities</strong></p><ul><li><p><strong>Installation &amp; Setup:</strong>&nbsp;Install and configure photocopiers, multifunction devices, and POS systems at customer sites.</p></li><li><p><strong>Maintenance &amp; Repairs:</strong>&nbsp;Perform scheduled preventative maintenance, troubleshoot, and repair faults to minimise downtime.</p></li><li><p><strong>Technical Support:</strong>&nbsp;Provide on-site and remote technical assistance for hardware and software-related issues.</p></li><li><p><strong>Upgrades &amp; Integration:</strong>&nbsp;Carry out software updates, firmware upgrades, and system integrations with customer networks.</p></li><li><p><strong>Customer Service:</strong>&nbsp;Deliver excellent service and clear communication to customers, ensuring a positive experience at every interaction.</p></li><li><p><strong>Training:</strong>&nbsp;Provide end-user training on equipment functions and best practices.</p></li><li><p><strong>Documentation:</strong>&nbsp;Maintain accurate service records, job reports, and parts usage logs.</p></li><li><p><strong>Stock &amp; Parts Management:</strong>&nbsp;Manage spare parts inventory to ensure availability for common repairs.</p></li></ul><hr><p><strong>Skills &amp; Experience</strong></p><ul><li><p>Previous experience servicing photocopiers, multifunction devices, and/or POS systems preferred.</p></li><li><p>Strong mechanical and electronic fault-finding skills.</p></li><li><p>Knowledge of networking fundamentals, including TCP/IP, printing protocols, and device integration.</p></li><li><p>Ability to read and interpret service manuals, wiring diagrams, and technical schematics.</p></li><li><p>Excellent problem-solving and troubleshooting ability.</p></li><li><p>Strong interpersonal skills and a commitment to exceptional customer service.</p></li><li><p>Ability to work independently and manage time effectively.</p></li></ul><hr><p>&nbsp;<strong>Key Attributes</strong></p><ul><li><p>Professional and reliable with a positive attitude.</p></li><li><p>Flexible and adaptable to changing work requirements.</p></li><li><p>Willingness to learn and stay updated with new technology.</p></li><li><p>Commitment to workplace safety and compliance procedures.</p></li></ul><hr><p><strong>About Comtech Business Equipment</strong></p><p>Comtech Business Equipment is Australian owned and operated company based in <strong>Brisbane, Darling Downs, Gold Coast &amp; Northern Rivers, Melbourne, and Sydney</strong>, providing business printing solutions and technical support throughout Australia. We pride ourselves on outstanding customer service and building long-term relationships with our clients.</p>",
+      "keywords": [
+        "photocopier",
+        "pos",
+        "technician"
+      ]
+    },
+    {
       "job_id": "95825504",
       "job_title": "Head of IT & Business Systems",
       "business_name": "TANK STREAM DESIGN PTY LTD",
@@ -1271,27 +1309,6 @@
       "keywords": [
         "technology",
         "digital"
-      ]
-    },
-    {
-      "job_id": "95675872",
-      "job_title": "ICT Support Officer (Distribution Centre)",
-      "business_name": "Princess Polly E-Boutique",
-      "work_type": "Full time",
-      "job_type": "Help Desk & IT Support",
-      "pay_range": "",
-      "area": "Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95675872",
-      "advertiser_id": "25850161",
-      "posted_date": "2026-11-04T00:13:38Z",
-      "job_description": "<div><p>Princess Polly is the global fashion brand at the forefront of trend-driven, lower impact and accessible apparel. Established as an online force in the Australian retail scene in 2010, Princess Polly quickly became the clothing brand found in every influencer haul, viral TikTok, Instagram OOTD and celeb street looks. Now, one of the fastest-growing online women's fashion brands in the USA, Princess Polly has been delivering the best online shopping experience to customers worldwide for over 10 years. </p></div><br><div><p>Are you passionate about tech, thrive in a fast-paced environment, and love solving problems on the go? Join Princess Polly as our ICT Support Officer supporting our high-performing Distribution Centre and wider business.&nbsp;</p><p><br></p><p>You’ll act as the go to tech expert, supporting end users and ensuring our systems are running smoothly and securely. Reporting to the Director of Technology, we want someone who is proactive, solutions-focused, and loves working in an agile environment with cutting edge technologies. </p><p><br></p><p><strong>What you'll doing </strong></p><ul><li>Providing on-the-ground tech support for our DC team and wider business operations.</li><li>Troubleshooting IT hardware including scanners, label printers, barcode scanners, and PC stations.</li><li>Supporting our SaaS applications and liaising with third-party vendors to resolve system issues.</li><li>Monitoring cybersecurity risks and taking proactive action to mitigate them.</li><li>Managing the network environment – routers, switches, Wi-Fi, and more.<br>Supporting custom internal tools and systems such as Polly Portal and Gift Card Management.</li><li>Ensuring SOX-compliant user access provisioning and reporting.</li><li>Staying up to date with tech trends and bringing innovative support ideas to the table.</li></ul><p><strong>Key skills and experience we're looking for </strong></p><ul><li>Strong experience in ICT support, ideally in a fast-paced agile environment, warehouse or logistics environment would be highly desirable.&nbsp;</li><li>Confident troubleshooting both Windows and macOS systems.</li><li>Experience supporting mobile devices (Android and iOS).</li><li>Solid knowledge of Microsoft 365 and Google Workspace.</li><li>Understanding of cybersecurity best practices.</li><li>Strong communication skills to explain technical concepts clearly.</li><li>Self-starter who works autonomously and is proactive with follow-up and escalation.</li><li>Team player who thrives in a collaborative and high-energy environment.</li></ul><p><br></p><p>Princess Polly is an Equal Opportunity Employer (EOE) We're committed to a diverse and inclusive workplace and encourage applicants from all walks of life. Come join us, different makes us better. </p><p><br></p><p>What are you waiting for? Come experience something different and amazing in the online fashion space!</p><p><br></p><p>#PrincessPolly #PursueYourPassion #PrincessPollyCareers</p></div><br><br><p>PI<a href=\"tel:288158239\">288158239</a></p>",
-      "keywords": [
-        "ict",
-        "support",
-        "officer",
-        "distribution",
-        "centre"
       ]
     }
   ]
