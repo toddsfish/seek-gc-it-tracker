@@ -1,18 +1,23 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-04T06:22:08.561587+10:00",
+  "scraped_at": "2026-12-05T12:09:56.785570+10:00",
   "total_jobs": 50,
   "keywords": [
     {
       "term": "engineer",
-      "count": 17,
-      "share": 0.34
+      "count": 16,
+      "share": 0.32
     },
     {
       "term": "it",
-      "count": 11,
-      "share": 0.22
+      "count": 12,
+      "share": 0.24
+    },
+    {
+      "term": "systems",
+      "count": 8,
+      "share": 0.16
     },
     {
       "term": "support",
@@ -20,19 +25,14 @@
       "share": 0.16
     },
     {
-      "term": "software",
-      "count": 7,
-      "share": 0.14
-    },
-    {
-      "term": "systems",
+      "term": "analyst",
       "count": 6,
       "share": 0.12
     },
     {
-      "term": "analyst",
-      "count": 5,
-      "share": 0.1
+      "term": "software",
+      "count": 6,
+      "share": 0.12
     },
     {
       "term": "developer",
@@ -40,12 +40,17 @@
       "share": 0.1
     },
     {
+      "term": "business",
+      "count": 4,
+      "share": 0.08
+    },
+    {
       "term": "data",
       "count": 4,
       "share": 0.08
     },
     {
-      "term": "technology",
+      "term": "officer",
       "count": 3,
       "share": 0.06
     },
@@ -60,17 +65,7 @@
       "share": 0.06
     },
     {
-      "term": "business",
-      "count": 3,
-      "share": 0.06
-    },
-    {
       "term": "administrator",
-      "count": 3,
-      "share": 0.06
-    },
-    {
-      "term": "digital",
       "count": 3,
       "share": 0.06
     },
@@ -90,12 +85,7 @@
       "share": 0.04
     },
     {
-      "term": "stack",
-      "count": 2,
-      "share": 0.04
-    },
-    {
-      "term": "officer",
+      "term": "technology",
       "count": 2,
       "share": 0.04
     },
@@ -120,6 +110,11 @@
       "share": 0.04
     },
     {
+      "term": "digital",
+      "count": 2,
+      "share": 0.04
+    },
+    {
       "term": "cyber",
       "count": 2,
       "share": 0.04
@@ -130,12 +125,22 @@
       "share": 0.04
     },
     {
+      "term": "transformation",
+      "count": 1,
+      "share": 0.02
+    },
+    {
       "term": "insights",
       "count": 1,
       "share": 0.02
     },
     {
       "term": "clinical",
+      "count": 1,
+      "share": 0.02
+    },
+    {
+      "term": "programmer",
       "count": 1,
       "share": 0.02
     },
@@ -150,7 +155,7 @@
       "share": 0.02
     },
     {
-      "term": "programmer",
+      "term": "stack",
       "count": 1,
       "share": 0.02
     },
@@ -260,17 +265,7 @@
       "share": 0.02
     },
     {
-      "term": "development",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "course",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "coach",
+      "term": "overnight",
       "count": 1,
       "share": 0.02
     },
@@ -285,7 +280,17 @@
       "share": 0.02
     },
     {
-      "term": "overnight",
+      "term": "development",
+      "count": 1,
+      "share": 0.02
+    },
+    {
+      "term": "course",
+      "count": 1,
+      "share": 0.02
+    },
+    {
+      "term": "coach",
       "count": 1,
       "share": 0.02
     },
@@ -361,6 +366,45 @@
     }
   ],
   "jobs": [
+    {
+      "job_id": "96301619",
+      "job_title": "IT Systems Analyst",
+      "business_name": "Aegina Business Solutions",
+      "work_type": "Full time",
+      "job_type": "Business/Systems Analysts",
+      "pay_range": "$80,000 – $85,000 per year",
+      "area": "Coolangatta, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96301619",
+      "advertiser_id": "35023511",
+      "posted_date": "2026-12-04T06:25:16Z",
+      "job_description": "<p>We are looking for a Systems Analyst to join our team who will be responsible for maintaining and improving computer systems for our client.</p><p>The ideal candidate will be required to perform the following duties:</p><ul><li><p>Maintaining and upgrading existing systems as required</p></li><li><p>Designing new computer systems and frameworks</p></li><li><p>Troubleshooting technical issues</p></li><li><p>Risk mitigation planning</p></li><li><p>Collaborating with Business Analysts, Project Leads and IT team to resolve issues and ensuring solutions are viable and consistent</p></li><li><p>Creating system guidelines and manuals</p></li><li><p>Running training sessions and workshops on system processes</p></li><li><p>Conducting regular reviews of systems and generating reports on efficiencies and improvement areas</p></li><li><p>Design solutions that meet requirements and fit nicely into existing systems landscape</p></li><li><p>Write technical and functional specifications for CMuse and VMuse, Common-Use Self Service (CUSS) and Common-Use Terminal Equipment (CUTE) applications.</p></li><li><p>Structuring and prioritising business requirements and communicating plans with stakeholders for review and approval</p></li></ul><p><strong>Desirable skills/qualifications/requirements:</strong></p><ul><li><p>Bachelors Degree in Information and Communication Technology and/or industry certifications</p></li><li><p>At least 2 years of experience as a Systems Analyst</p></li><li><p>Experience with CMuse and VMuse, Common-Use Self Service (CUSS) and Common-Use Terminal Equipment (CUTE) applications.</p></li><li><p>Knowledge and exposure in systems analysis</p></li><li><p>Must demonstrate exceptional written and oral communication skills</p></li><li><p>Have an awesome attitude and excellent customer service skills</p></li></ul><p>If you feel that you possess the relevant skills and experience to succeed in this role, don't delay, please apply by sending your CV.</p>",
+      "keywords": [
+        "it",
+        "systems",
+        "analyst"
+      ]
+    },
+    {
+      "job_id": "96296514",
+      "job_title": "Business Systems Transformation Officer",
+      "business_name": "Somerset College",
+      "work_type": "Full time",
+      "job_type": "Business/Systems Analysts",
+      "pay_range": "",
+      "area": "Mudgeeraba, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96296514",
+      "advertiser_id": "28419166",
+      "posted_date": "2026-12-04T03:39:09Z",
+      "job_description": "<p><strong>ABOUT THE ROLE</strong></p><p>This is a practical delivery role for someone who enjoys understanding how people work and then helping make things work better.</p><p>Working across the College, you will partner with departments to understand processes and challenges, identify opportunities for improvement, and implement practical technology-enabled solutions. You will be involved throughout the process, from requirements and process improvement through to configuration, data preparation, testing, implementation, training and ongoing refinement.</p><p>As part of the Information Technologies team, you will work with IT colleagues, staff and vendors to ensure solutions are effective, secure, responsible and well supported.</p><p><strong>KEY RESPONSIBILITIES</strong></p><ul><li><p>Analyse processes and identify opportunities to improve efficiency through business systems, automation and AI.</p></li><li><p>Turn business needs and improvement opportunities into practical solutions.</p></li><li><p>Build and configure workflows, forms, permissions, notifications, reports and other system components.</p></li><li><p>Prepare, validate and migrate data and content for new and improved systems.</p></li><li><p>Set up and undertake prototypes, pilots and testing, including testing AI-enabled solutions.</p></li><li><p>Work with IT colleagues and vendors to implement and integrate solutions.</p></li><li><p>Support implementation, change and adoption across College departments.</p></li><li><p>Develop and deliver practical training and user guidance.</p></li><li><p>Monitor how solutions are being used and make practical improvements following implementation.</p></li></ul><p><strong>ABOUT YOU</strong></p><p>You will be a practical, curious and solutions-focused person who enjoys getting involved and making things happen. You can move comfortably between understanding a business problem and doing the detailed work required to implement the solution.</p><p>You will bring:</p><ul><li><p>Experience implementing, configuring or improving business systems and digital workflows.</p></li><li><p>Strong business analysis and problem-solving skills, with the ability to understand processes and translate needs into practical solutions.</p></li><li><p>Experience with, or a strong interest in, automation and the practical application of AI to improve everyday work.</p></li><li><p>Confidence working directly with users to understand requirements, test solutions and support new ways of working.</p></li><li><p>Strong attention to detail, particularly when working with data, system configuration, testing and documentation.</p></li><li><p>An understanding of privacy, cybersecurity, access controls and responsible use of technology.</p></li><li><p>Strong communication skills and the ability to explain technology clearly to non-technical users.</p></li><li><p>A collaborative approach and a willingness to contribute as part of a hands-on Information Technologies team.</p></li></ul><p><strong>WHY JOIN SOMERSET COLLEGE?</strong></p><p>Join a collaborative College environment where technology plays an important role in supporting staff, students and College operations. You will have the opportunity to work across a diverse range of systems and processes and play a practical role in how automation and AI are responsibly adopted across the College.</p><p>Somerset College offers competitive employee benefits, impressive facilities, onsite parking, gym and cafes, and the opportunity to contribute within a leading independent and International Baccalaureate World School.</p><p>We offer:</p><ul><li><p><strong>Fantastic Employee Benefits</strong> – onsite gym, barista and catering services, Employee Assistance Program and wellbeing initiatives.</p></li><li><p><strong>First-Class Campus and Event Facilities</strong> – modern learning environments, well-resourced classrooms and outstanding facilities across Somerset's impressive 22-hectare campus.</p></li><li><p><strong>Professional Growth Opportunities</strong> – ongoing professional learning and development.</p></li><li><p><strong>Ideal Gold Coast Location</strong> – enjoy a vibrant lifestyle surrounded by world-class beaches, natural beauty and outstanding amenities.</p></li><li><p><strong>Supportive and Collegial Culture</strong> – work alongside talented staff committed to excellence, innovation and student success.</p></li></ul><p><strong>APPLY NOW</strong></p><p>To apply, please submit via SEEK:</p><ul><li><p>A cover letter outlining your interest in the position and suitability for the role.</p></li><li><p>Your resume, including two professional referees.</p></li></ul><p>Applications will be assessed as they are received, so we encourage interested candidates to apply as soon as possible.</p><p>Discover more about Somerset College and access the position description at <strong>www.somerset.qld.edu.au</strong></p><p><strong><em>Children's safety, wellbeing and voice are at the heart of everything we do. We are committed to creating an environment where children feel safe, supported and empowered, and where staff understand their role in protecting children from harm. We expect all staff to actively contribute to a culture of safety, care and respect, with all appointments subject to comprehensive screening and ongoing safeguarding obligations.</em></strong></p>",
+      "keywords": [
+        "business",
+        "systems",
+        "transformation",
+        "officer"
+      ]
+    },
     {
       "job_id": "96276774",
       "job_title": "Software Automation Engineer",
@@ -566,25 +610,6 @@
       "keywords": [
         "developer",
         "programmer"
-      ]
-    },
-    {
-      "job_id": "96166960",
-      "job_title": "Software Engineer (Full Stack)",
-      "business_name": "Mastery Schools Australia",
-      "work_type": "Full time",
-      "job_type": "Engineering - Software",
-      "pay_range": "$135,000 – $155,000 per year",
-      "area": "Varsity Lakes, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/96166960",
-      "advertiser_id": "47372288",
-      "posted_date": "2026-11-27T05:35:10Z",
-      "job_description": "<p><strong>About the Role</strong></p><p>Mastery Schools Australia is seeking a Software Engineer to join our growing internal technology team.</p><p>This is a hands-on, full-stack engineering position responsible for developing, deploying and maintaining software solutions that support our expanding network of schools and corporate operations.</p><p>Working within a small, collaborative team, you will contribute across the entire software development lifecycle, working alongside internal and external development teams to deliver secure, reliable and user-friendly software solutions.</p><p><strong>Key Responsibilities</strong></p><ul><li><p>Design, develop and maintain full-stack applications and internal software platforms.</p></li></ul><ul><li><p>Manage and improve cloud infrastructure, deployment processes and CI/CD pipelines.</p></li></ul><ul><li><p>Collaborate with internal and external development teams to deliver high-quality software.</p></li></ul><ul><li><p>Contribute to software architecture, system design and technical planning.</p></li></ul><ul><li><p>Work with stakeholders to translate business requirements into practical software solutions.</p></li></ul><ul><li><p>Participate in code reviews and maintain engineering standards.</p></li></ul><ul><li><p>Troubleshoot and resolve application, infrastructure and integration issues.</p></li></ul><ul><li><p>Identify opportunities to improve existing systems, processes and development practices.</p></li></ul><ul><li><p>Maintain appropriate technical documentation.</p></li></ul><p><strong>Skills and Experience</strong></p><ul><li><p>Minimum three years of professional software development experience.</p></li></ul><ul><li><p>Demonstrated experience in full-stack web application development.</p></li></ul><ul><li><p>Strong proficiency in TypeScript and React.</p></li></ul><ul><li><p>Practical experience with Microsoft Azure and cloud infrastructure management.</p></li></ul><ul><li><p>Experience with DevOps, CI/CD and automated deployment processes.</p></li></ul><ul><li><p>Experience with relational databases, SQL and API development.</p></li></ul><ul><li><p>Proficiency with version control and collaborative development workflows.</p></li></ul><ul><li><p>Understanding of software architecture, cybersecurity and secure development practices.</p></li></ul><ul><li><p>Relevant tertiary qualification or equivalent professional experience.</p></li></ul><p><strong>Personal Attributes</strong></p><ul><li><p>Strong analytical and problem-solving skills.</p></li></ul><ul><li><p>Ability to work independently and collaboratively within a small team.</p></li></ul><ul><li><p>Strong communication skills with both technical and non-technical stakeholders.</p></li></ul><ul><li><p>A pragmatic approach to software engineering and problem-solving.</p></li></ul><ul><li><p>Ability to take ownership of projects and deliver high-quality outcomes.</p></li></ul><ul><li><p>Adaptability and willingness to work across a range of systems and technologies.</p></li></ul><p><br></p><p><br></p>",
-      "keywords": [
-        "software",
-        "engineer",
-        "stack"
       ]
     },
     {
@@ -828,13 +853,13 @@
       "business_name": "Neumann Steel",
       "work_type": "Full time",
       "job_type": "Management",
-      "pay_range": "",
+      "pay_range": "$120000 + Superannuation",
       "area": "Currumbin, Gold Coast QLD",
       "region": "Gold Coast",
       "url": "https://www.seek.com.au/job/96017215",
       "advertiser_id": "36874639",
       "posted_date": "2026-11-20T04:49:22Z",
-      "job_description": "<p><strong>Why work for Neumann Steel?</strong><br>\nYou would be working for one of the most reputable family owned and operated companies first established on the Gold Coast over 50 years ago. We specialise in steel reinforcing and plastic accessory products in the QLD and NSW markets. Our highly integrated supply chain is supported by our experienced staff and a wealth of industry knowledge.<br>\n&nbsp;&nbsp;<br>\nWith a people-first mindset, Neumann Steel is dedicated to supporting the local community and fostering long-lasting relationships while delivering quality commercial and residential projects in the spirit of openness and honesty. We strive to build a rewarding, inclusive, and inspiring culture, with innovation at the forefront of mind.</p>\n<br><p>Key Responsibilities</p>\n\n<p>ICT Operations &amp; Service Delivery<br>\n•&nbsp;&nbsp; &nbsp;Lead ICT operations and service delivery, ensuring reliable, secure and cost-effective technology services.<br>\n•&nbsp;&nbsp; &nbsp;Manage infrastructure, business systems, support services and the ICT work queue in line with ITIL and agreed SLAs.<br>\n•&nbsp;&nbsp; &nbsp;Lead Incident, Problem, Change, CAB and Major Incident Management, including root cause analysis and corrective actions.<br>\n•&nbsp;&nbsp; &nbsp;Ensure ICT services support business operations and strategic requirements.<br>\n•&nbsp;&nbsp; &nbsp;Drive high-quality, customer-focused ICT service delivery.<br>\n•&nbsp;&nbsp; &nbsp;Monitor service performance, trends and recurring issues, providing clear monthly reporting.<br>\n•&nbsp;&nbsp; &nbsp;Identify and implement opportunities to improve service quality, processes and operational efficiency.<br>\n•&nbsp;&nbsp; &nbsp;Manage business change and communications for technology implementations and service impacts.</p>\n\n<p>Cyber Security, Risk &amp; Governance<br>\n•&nbsp;&nbsp; &nbsp;Oversee cyber security operations, controls and improvement initiatives.<br>\n•&nbsp;&nbsp; &nbsp;Manage ICT risks, remediation actions and reporting.<br>\n•&nbsp;&nbsp; &nbsp;Support alignment with Cybersecurity Frameworks and internal governance requirements.</p>\n\n<p>Vendors &amp; Commercial Management<br>\n•&nbsp;&nbsp; &nbsp;Manage MSP, technology and telecommunications vendors, including SLAs, performance, contracts and escalations.<br>\n•&nbsp;&nbsp; &nbsp;Support ICT procurement, contract negotiations and strategic vendor relationships.<br>\n•&nbsp;&nbsp; &nbsp;Ensure vendors support current requirements, cyber security objectives and the technology roadmap.</p>\n\n<p>Infrastructure &amp; Technology Lifecycle<br>\n•&nbsp;&nbsp; &nbsp;Manage the lifecycle of ICT infrastructure, hardware, software and technology assets.<br>\n•&nbsp;&nbsp; &nbsp;Support ICT architecture, capacity and future technology planning.<br>\n•&nbsp;&nbsp; &nbsp;Maintain accurate technical documentation, configurations and operational procedures.</p>\n\n<p>People Leadership<br>\n•&nbsp;&nbsp; &nbsp;Lead and develop the ICT Operations team, setting clear priorities and accountability.<br>\n•&nbsp;&nbsp; &nbsp;Manage workloads, performance, KPIs and development plans.</p>\n\n<p>Financial Management<br>\n•&nbsp;&nbsp; &nbsp;Support ICT operational and capital budget planning and management.<br>\n•&nbsp;&nbsp; &nbsp;Monitor ICT expenditure, procurement and technology utilisation to improve value for money.</p>\n\n<p>Governance &amp; General<br>\n•&nbsp;&nbsp; &nbsp;Maintain ICT policies, procedures, standards and operational documentation.<br>\n•&nbsp;&nbsp; &nbsp;Build strong relationships with business stakeholders, ICT partners and vendors.<br>\n•&nbsp;&nbsp; &nbsp;Maintain ownership and accountability for ICT operational outcomes.<br>\n•&nbsp;&nbsp; &nbsp;Perform other duties reasonably required within the scope, capability and responsibilities of the role.<br>\n&nbsp;</p>\n<br><p>Qualifications</p>\n\n<p>•&nbsp;&nbsp; &nbsp;ITIL Foundation certification or equivalent practical experience in IT service management.<br>\n•&nbsp;&nbsp; &nbsp;Strong experience supporting and administering the Microsoft ecosystem, including Microsoft 365, Intune, Entra ID and associated policies.<br>\n•&nbsp;&nbsp; &nbsp;Sound working knowledge of computer systems, cybersecurity, networking and systems administration.<br>\n•&nbsp;&nbsp; &nbsp;Experience supporting Mitel and Microsoft Teams Phone, along with IT service management platforms such as ServiceNow.<br>\n•&nbsp;&nbsp; &nbsp;Excellent written and verbal communication skills, with the ability to build effective rapport across a diverse range of users and stakeholders.<br>\n•&nbsp;&nbsp; &nbsp;A positive, proactive can-do attitude with a strong customer-service mindset.<br>\n•&nbsp;&nbsp; &nbsp;Comfortable working across the full spectrum of ICT operations, from day-to-day support and password resets through to major projects and technology initiatives.<br>\n•&nbsp;&nbsp; &nbsp;A collaborative team player who demonstrates respect, professionalism and accountability.<br>\n•&nbsp;&nbsp; &nbsp;A motivated self-starter who takes ownership of their work and consistently strives for excellence.<br>\n•&nbsp;&nbsp; &nbsp;Able to remain calm, organised and effective under pressure while managing competing priorities.<br>\n•&nbsp;&nbsp; &nbsp;Adaptable and willing to embrace change, new technologies and new ways of working.<br>\n•&nbsp;&nbsp; &nbsp;Passionate about delivering high-quality work and continually improving ICT services.<br>\n&nbsp;</p>",
+      "job_description": "<p>Come work for one of the biggest family manufacturing companies on the sunny Gold Coast</p>\n\n<p>Here at Neumann Steel we specialise in steel reinforcing and plastic accessory products in the QLD and NSW markets. Our highly integrated supply chain is supported by our experienced staff and a wealth of industry knowledge.</p>\n\n<p>Reporting to the Head of ICT, you will oversee all ICT operations, ICT service management, end-user technology, Microsoft 365, identity and access, infrastructure coordination, operational security, technology vendors and continual improvement across multiple sites across QLD and NSW.&nbsp;</p>\n\n<p>This is a hands-on leadership role suited to someone who combines strong service management capability with practical technical knowledge, excellent stakeholder skills and a customer-focused approach.</p>\n<br><p><b>Key responsibilities</b></p>\n\n<ul>\n\t<li>Lead and support the ICT service delivery and operations function.</li>\n\t<li>Manage day-to-day service desk operations, including incidents, requests, access and service levels.</li>\n\t<li>Establish and improve ITSM processes across incident, request, problem, change, asset and configuration management.</li>\n\t<li>Coordinate major incidents, stakeholder communications, root-cause analysis and post-incident reviews.</li>\n\t<li>Oversee end-user computing, laptops, mobile devices, collaboration tools and standard applications.</li>\n\t<li>Coordinate operational support for Microsoft 365, Entra ID, endpoint management, Teams, SharePoint and related cloud services.</li>\n\t<li>Monitor and coordinate infrastructure, connectivity, telephony, cloud services, backup and recovery.</li>\n\t<li>Support operational security controls, including patching, endpoint protection, privileged access and joiner-mover-leaver processes.</li>\n\t<li>Manage relationships with managed service providers, telecommunications providers and technology vendors.</li>\n\t<li>Maintain technology asset, licence and contract records and identify opportunities for cost and lifecycle optimisation.</li>\n\t<li>Coordinate operational readiness for technology changes, upgrades and new system implementations.</li>\n\t<li>Support &amp; Montior ICT operational capital budget planning, manage expenditure, procurement and technology utilisation to improve value for money</li>\n\t<li>Develop service catalogues, support procedures, runbooks and knowledge articles.</li>\n\t<li>Drive continual improvement using service data, user feedback and operational insights.</li>\n</ul>\n<br><p><b>About you</b></p>\n\n<p>You will bring:</p>\n\n<ul>\n\t<li>At least 10 years’ experience in IT operations, service delivery and infrastructure support.</li>\n\t<li>Experience coordinating or leading a support team, managed service provider or complex technology environment.</li>\n\t<li>Strong knowledge of Microsoft 365, Entra ID, endpoint management, ITSM platforms, networking, cloud services, backup and recovery.</li>\n\t<li>Demonstrated experience managing incidents, service levels, vendors, technology assets, operational risk and change.</li>\n\t<li>Strong communication, stakeholder management and problem-solving skills.</li>\n\t<li>A practical, improvement-focused and customer-oriented approach.</li>\n\t<li>Relevant tertiary qualifications or equivalent practical experience.</li>\n\t<li>ITIL certification or practical ITIL experience, ServiceNow highly desirable.</li>\n</ul>\n\n<p><b>Why join Neumann Steel?</b></p>\n\n<p>This is an opportunity to play a key role in strengthening technology services for one of the GCs largest distributed organisations in QLD and NSW. You will have visibility across the business, work closely with senior stakeholders and contribute to a more consistent, secure and effective technology experience for our team members.</p>\n\n<p><b>Role type:</b> Full-time position with occasional after-hours support, incident coordination or planned maintenance as required.</p>\n\n<p><b>Hours: </b>Monday to Friday, 8 am to 4 pm, with flexibility by negotiation and availability outside standard hours when operationally required.</p>\n\n<p><b>Location: </b>Currumbin HQ</p>",
       "keywords": [
         "ict",
         "operations",
@@ -1291,24 +1316,6 @@
       "keywords": [
         "product",
         "technology"
-      ]
-    },
-    {
-      "job_id": "95677448",
-      "job_title": "Technology & Digital Lead",
-      "business_name": "Gold Coast Events Management Ltd",
-      "work_type": "Full time",
-      "job_type": "Programme & Project Management",
-      "pay_range": "",
-      "area": "Southport, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95677448",
-      "advertiser_id": "62212246",
-      "posted_date": "2026-11-04T01:17:04Z",
-      "job_description": "<p><strong>ABOUT US&nbsp;</strong></p><p>Events Management Queensland (EMQ) is a leading event management company and a subsidiary of Tourism and Events Queensland (TEQ).&nbsp; <br>&nbsp;<br>Our team delivers world-class mass participation sporting events that drive tourism, generate significant economic impact and showcase Queensland on the national and international stage. Our portfolio includes the Transurban Bridge to Brisbane, ASICS Gold Coast Marathon, T100 Triathlon World Tour Gold Coast, Toowoomba Wellcamp Airport Running Festival and the Pan Pacific Masters Games.&nbsp;<br>&nbsp;<br>Every event we deliver is focused on creating exceptional participant experiences while generating lasting benefits for Queensland communities.&nbsp;</p><p><strong>THE OPPORTUNITY&nbsp;</strong></p><p>Reporting to the Chief Financial Officer, drive EMQ technology strategy, systems, digital platforms and business improvement initiatives.&nbsp;</p><p><strong>KEY RESPONSIBILITIES</strong></p><ul><li><p>Develop and implement EMQ's technology strategy and roadmap.</p></li><li><p>Lead business improvement, systems enhancement and digital transformation initiatives.</p></li><li><p>Lead critical business platforms including CRM systems, websites, registration technology and digital integrations.</p></li><li><p>Oversee technology vendors and service providers, ensuring service levels are achieved.</p></li><li><p>Drive cyber security, governance and business continuity initiatives.</p></li><li><p>Partner with business leaders to identify technology opportunities that improve operational efficiency and customer experience.</p></li><li><p>Lead technology projects from business case development through to implementation.</p></li><li><p>Monitor emerging technologies and recommend innovative solutions that support organisational growth.</p></li></ul><p><strong>ABOUT YOU&nbsp;</strong></p><p>To be successful in this role, you will bring:</p><ul><li><p>Qualifications in Information Technology, Business Information Systems, Computer Science, Project Management or a related discipline.</p></li><li><p>Minimum 5+ years' experience in technology leadership, digital transformation, business systems or IT project management.</p></li><li><p>Proven experience delivering technology projects and business improvement initiatives.</p></li><li><p>Strong understanding of cloud-based platforms, cyber security, integrations and business applications.</p></li><li><p>Experience managing external technology providers and vendor relationships.</p></li><li><p>Strong stakeholder engagement and business partnering capabilities.</p></li><li><p>Industry certifications such as ITIL, PRINCE2, PMP, Agile, Microsoft Certifications or Cyber Security qualifications will be highly regarded.</p></li><li><p>Ability to translate technical concepts into practical business outcomes.</p></li></ul><p><strong>WHY JOIN EMQ?</strong></p><p>Join a passionate and collaborative team delivering some of Queensland's most recognised sporting events while making a genuine impact behind the scenes.</p><p>At EMQ you'll enjoy:</p><ul><li><p>Working on nationally and internationally recognised events.</p></li><li><p>A collaborative, supportive and high-performing team culture.</p></li><li><p>The opportunity to influence strategic business decisions.</p></li><li><p>Diverse and meaningful work where no two days are the same.</p></li><li><p>Professional development and leadership opportunities.</p></li></ul><p><strong>HOW TO APPLY</strong></p><p>If you're looking to take the next step in your career and contribute to one of Queensland's leading event organisations, we'd love to hear from you.</p><p>Click<strong> Apply</strong> and submit:</p><ul><li><p>Your current resume; and</p></li><li><p>A brief cover letter outlining your suitability for the role.</p></li></ul><p><strong>&nbsp;Applications will be reviewed as they are received, so we encourage you to apply early.</strong></p>",
-      "keywords": [
-        "technology",
-        "digital"
       ]
     }
   ]
