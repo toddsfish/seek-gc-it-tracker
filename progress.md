@@ -2,6 +2,13 @@
 
 Newest entry on top. Keep entries short.
 
+## 2026-12-06: feat-006 New ads per day
+
+- Done: history.snapshot_series (new_jobs); manifest history gains new_jobs; lib.rollingMean/newAdsSeries, chartGeometry key; app.js shared svgChart + second panel; lib.js?v=4, app.js?v=7.
+- Evidence: 154-point chart; Jul-Nov monthly means match independent calc; 23 JS + 80 Python tests, 100%.
+- Reading: surges ~5/day mid-Jul, early Aug, early Oct; flat ~2/day since mid-Oct.
+- Next candidates: senior share, subclass mix, early-close share.
+
 ## 2026-12-06: feat-005 Historical open-jobs graph
 
 - Done: history.py; manifest.json gains history; lib.chartGeometry; app.js renders inline SVG panel; lib.js?v=3, app.js?v=6.

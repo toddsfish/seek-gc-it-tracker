@@ -237,11 +237,12 @@ def test_write_manifest_history_oldest_first(tmp_path):
     (tmp_path / "latest.json").write_text(json.dumps({"date": "2026-12-06", "total_jobs": 51}))
     scrape.write_manifest(tmp_path, "2026-12-06")
     manifest = json.loads((tmp_path / "manifest.json").read_text())
-    assert manifest["history"] == [
-        {"date": "2026-12-04", "total_jobs": 48},
-        {"date": "2026-12-05", "total_jobs": 50},
-        {"date": "2026-12-06", "total_jobs": 51},
+    assert [(h["date"], h["total_jobs"]) for h in manifest["history"]] == [
+        ("2026-12-04", 48),
+        ("2026-12-05", 50),
+        ("2026-12-06", 51),
     ]
+    assert manifest["history"][0]["new_jobs"] is None
 
 
 # --- build_snapshot ---------------------------------------------------------

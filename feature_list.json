@@ -249,8 +249,13 @@
       "dependencies": [
         "feat-005"
       ],
-      "status": "planned",
-      "evidence": []
+      "status": "done",
+      "evidence": [
+        "Regenerated temp manifest: null on 2026-07-01, 07-12, 07-25, 07-29; 07-13 = 0 (not 62); monthly means match independent calc Jul-Nov (3.56, 2.48, 3.30, 2.29, 2.00)",
+        "Playwright: 'New ads per day' SVG with 154 points, tooltip '2026-12-06: 0 new (7-day avg 2)', y 0-10; open-jobs chart unchanged (158 points); console only favicon.ico 404",
+        "./init.sh OK: node --test 23 passed (lib.js 100%), pytest 80 passed (100% line+branch)",
+        "README manifest example + new_jobs/null/failed-scrape rule documented"
+      ]
     }
   ]
 }

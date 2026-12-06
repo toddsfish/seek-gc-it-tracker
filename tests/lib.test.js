@@ -127,6 +127,40 @@ test("chartGeometry same-date points do not divide by zero", () => {
   assert.deepEqual(g.points.map(p => p.x), [36, 36]);
 });
 
+test("chartGeometry plots another field via key", () => {
+  const h = [{ date: "2026-12-01", avg_new: 2 }, { date: "2026-12-02", avg_new: 4, total_jobs: 99 }];
+  const g = lib.chartGeometry(h, SIZE, "avg_new");
+  assert.deepEqual(g.points.map(p => p.total), [2, 4]);
+  assert.equal(g.yTicks.at(-1).label, "10");
+});
+
+test("rollingMean is a trailing mean over up to window values", () => {
+  assert.deepEqual(lib.rollingMean([2, 4, 6], 2), [2, 3, 5]);
+  assert.deepEqual(lib.rollingMean([1, 2], 7), [1, 1.5]);
+  assert.deepEqual(lib.rollingMean([1, 1, 2], 3), [1, 1, 1.3]);
+  assert.deepEqual(lib.rollingMean([], 7), []);
+});
+
+test("newAdsSeries skips days without a count and smooths the rest", () => {
+  const h = [
+    { date: "2026-07-11", new_jobs: null },
+    { date: "2026-07-12", total_jobs: 0 },
+    { date: "2026-07-13", new_jobs: 4 },
+    { date: "2026-07-14", new_jobs: 2 },
+    null,
+  ];
+  assert.deepEqual(lib.newAdsSeries(h, 7), [
+    { date: "2026-07-13", new_jobs: 4, avg_new: 4 },
+    { date: "2026-07-14", new_jobs: 2, avg_new: 3 },
+  ]);
+  assert.deepEqual(lib.newAdsSeries(undefined), []);
+});
+
+test("newAdsSeries defaults to a 7-day window", () => {
+  const h = Array.from({ length: 8 }, (_, i) => ({ date: `2026-12-0${i + 1}`, new_jobs: i === 0 ? 70 : 0 }));
+  assert.equal(lib.newAdsSeries(h).at(-1).avg_new, 0);   // day 1 has left the window
+});
+
 test("chartGeometry spreads x labels across long histories", () => {
   const days = Array.from({ length: 158 }, (_, i) => [new Date(Date.UTC(2026, 6, 1 + i)).toISOString().slice(0, 10), 50]);
   const labels = lib.chartGeometry(hist(...days), SIZE).xLabels.map(l => l.label);

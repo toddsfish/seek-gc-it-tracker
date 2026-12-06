@@ -1,6 +1,6 @@
 "use strict";
 // Pure logic lives in lib.js (unit tested); this file is DOM + fetch only.
-const { esc, fdate, prevDate, idSet, filterJobs, sortJobs, summary, workTypes, chartGeometry } = TrackerLib;
+const { esc, fdate, prevDate, idSet, filterJobs, sortJobs, summary, workTypes, chartGeometry, newAdsSeries } = TrackerLib;
 // Descriptions are attacker-controlled HTML (from job advertisers). Sanitize
 // with DOMPurify before inserting into the DOM to prevent stored XSS.
 const clean = html => html ? DOMPurify.sanitize(html, {ALLOW_DATA_ATTR:false}) : "<em>no description</em>";
@@ -19,27 +19,38 @@ async function loadManifest(){
   }catch(e){ /* manifest optional */ }
 }
 
-// History graph: inline SVG from manifest.history (no chart library).
+// History charts: inline SVG from manifest.history (no chart library).
 // Native <title> per point gives a hover tooltip without extra JS.
 const CHART_SIZE = { width: 1100, height: 220 };
+const NO_HISTORY = '<div class="sub">History appears after the next scrape.</div>';
 
-function renderHistory(){
-  const g = chartGeometry(MANIFEST && MANIFEST.history, CHART_SIZE);
-  if(!g){
-    $("hist").innerHTML = '<div class="sub">History appears after the next scrape.</div>';
-    return;
-  }
-
+// Geometry from lib.chartGeometry → SVG markup; tip(i, point) builds each tooltip.
+function svgChart(g, label, tip){
   const { width: w, height: h, pad } = g;
   const grid = g.yTicks.map(t =>
     `<line class="grid" x1="${pad.left}" x2="${w - pad.right}" y1="${t.y}" y2="${t.y}"/>` +
     `<text x="${pad.left - 6}" y="${t.y + 4}" text-anchor="end">${esc(t.label)}</text>`).join("");
   const xLabels = g.xLabels.map(l => `<text x="${l.x}" y="${h - 6}" text-anchor="${l.anchor}">${esc(l.label)}</text>`).join("");
-  const dots = g.points.map(p =>
-    `<circle cx="${p.x}" cy="${p.y}" r="2.5"><title>${esc(p.date)}: ${esc(p.total)} jobs</title></circle>`).join("");
+  const dots = g.points.map((p, i) =>
+    `<circle cx="${p.x}" cy="${p.y}" r="2.5"><title>${esc(tip(i, p))}</title></circle>`).join("");
 
-  $("hist").innerHTML = `<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="Open jobs per day">` +
+  return `<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}">` +
     `${grid}${xLabels}<path class="line" d="${g.path}"/>${dots}</svg>`;
+}
+
+function renderHistory(){
+  const history = MANIFEST && MANIFEST.history;
+
+  // Open jobs per day.
+  const open = chartGeometry(history, CHART_SIZE);
+  $("hist").innerHTML = open ? svgChart(open, "Open jobs per day", (i, p) => `${p.date}: ${p.total} jobs`) : NO_HISTORY;
+
+  // New ads per day, 7-day rolling average; tooltip adds the raw daily count.
+  const series = newAdsSeries(history);
+  const fresh = chartGeometry(series, CHART_SIZE, "avg_new");
+  $("newads").innerHTML = fresh
+    ? svgChart(fresh, "New ads per day", (i, p) => `${p.date}: ${series[i].new_jobs} new (7-day avg ${p.total})`)
+    : NO_HISTORY;
 }
 
 // Compare the loaded snapshot against the newest snapshot strictly before its

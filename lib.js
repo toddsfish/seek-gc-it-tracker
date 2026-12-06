@@ -77,11 +77,13 @@
     return idx;
   };
 
-  // history: [{date: "YYYY-MM-DD", total_jobs: N}]. x is proportional to time, so
-  // missing days show as gaps. Returns null when fewer than 2 valid points.
-  const chartGeometry = (history, { width, height }) => {
+  // history: [{date: "YYYY-MM-DD", [key]: N}]; key defaults to total_jobs. x is
+  // proportional to time, so missing days show as gaps. Returns null when fewer
+  // than 2 valid points.
+  const chartGeometry = (history, { width, height }, key = "total_jobs") => {
     const pts = (history || [])
-      .filter(h => h && typeof h.date === "string" && Number.isFinite(h.total_jobs))
+      .filter(h => h && typeof h.date === "string" && Number.isFinite(h[key]))
+      .map(h => ({ date: h.date, total_jobs: h[key] }))
       .sort((a, b) => (a.date < b.date ? -1 : 1));
     if (pts.length < 2) { return null; }
 
@@ -115,7 +117,25 @@
     return { width, height, pad, points, path, yTicks, xLabels };
   };
 
-  const lib = { esc, fdate, prevDate, idSet, isNew, filterJobs, sortJobs, summary, workTypes, chartGeometry };
+  // --- New ads per day: daily counts smoothed by a trailing rolling mean ---
+  const NEW_ADS_WINDOW = 7;
+
+  // Trailing mean over up to `window` values, e.g. ([2, 4, 6], 2) → [2, 3, 5].
+  const rollingMean = (values, window) => values.map((_, i) => {
+    const slice = values.slice(Math.max(0, i - window + 1), i + 1);
+    return round1(slice.reduce((a, b) => a + b, 0) / slice.length);
+  });
+
+  // Manifest history → [{date, new_jobs, avg_new}], skipping days without a count
+  // (first snapshot, failed scrapes, manifests written before new_jobs existed).
+  const newAdsSeries = (history, window = NEW_ADS_WINDOW) => {
+    const days = (history || []).filter(h => h && Number.isFinite(h.new_jobs));
+    const avg = rollingMean(days.map(h => h.new_jobs), window);
+    return days.map((h, i) => ({ date: h.date, new_jobs: h.new_jobs, avg_new: avg[i] }));
+  };
+
+  const lib = { esc, fdate, prevDate, idSet, isNew, filterJobs, sortJobs, summary, workTypes, chartGeometry,
+    rollingMean, newAdsSeries };
   root.TrackerLib = lib;
   if (typeof module === "object") { module.exports = lib; }
 })(globalThis);

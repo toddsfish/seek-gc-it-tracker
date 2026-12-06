@@ -16,10 +16,10 @@ Before writing code:
 .github/workflows/scrape.yml  daily 20:00 UTC → scrape.py → commit data/
 scrape.py                     Seek search + GraphQL → data/latest.json, rotates prior day, writes manifest.json
 quality.py                    snapshot quality gate; scrape.main exits 1 before writing on failure
-history.py                    total_jobs per snapshot date → quality baseline + manifest history
+history.py                    per-date total_jobs + new_jobs → quality baseline + manifest history
 data/                         bot-owned snapshots (latest.json, <date>.json, manifest.json)
 index.html                    page shell, strict CSP, loads purify.min.js, lib.js, app.js
-lib.js                        pure page logic (filter, sort, diff, escape, chart geometry), unit tested
+lib.js                        pure page logic (filter, sort, diff, escape, chart geometry, new-ads rolling mean), unit tested
 app.js                        DOM + fetch only; calls TrackerLib from lib.js
 ```
 

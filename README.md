@@ -34,10 +34,14 @@ page's history graph (inline SVG, no chart library):
 ```json
 {"latest_date": "2026-12-06", "region": "Gold Coast",
  "dates": ["2026-12-06", ...],
- "history": [{"date": "2026-07-01", "total_jobs": 74}, ...]}
+ "history": [{"date": "2026-07-01", "total_jobs": 74, "new_jobs": null},
+             {"date": "2026-07-02", "total_jobs": 75, "new_jobs": 5}, ...]}
 ```
 
-`history` is oldest first. Until a scrape writes it, the page shows "History appears after the next scrape."
+`history` is oldest first. `new_jobs` = job ids absent from the previous non-empty
+snapshot; `null` for the first snapshot and for 0-job (failed) scrapes, which are also
+skipped as the comparison baseline. The page charts open jobs and a 7-day average of
+`new_jobs`. Until a scrape writes `history`, it shows "History appears after the next scrape."
 
 ### Quality gate
 
