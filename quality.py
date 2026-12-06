@@ -9,11 +9,11 @@ requests failed silently. Thresholds were calibrated on 158 snapshots
 (2026-07-01..12-06): they flag exactly those three days.
 """
 
-import json
-import re
 from enum import Enum
 from pathlib import Path
 from statistics import median
+
+import history
 
 MIN_JOBS = 10                 # absolute floor; smallest real day so far is 42
 MIN_SHARE_OF_MEDIAN = 0.5     # today vs median of recent days
@@ -23,7 +23,6 @@ MIN_DESC_RATE = 0.8           # share of jobs with a fetched description
 
 REQUIRED_KEYS = ("date", "region", "total_jobs", "keywords", "jobs")
 REQUIRED_JOB_FIELDS = ("job_title", "posted_date", "url")
-_DATED = re.compile(r"\d{4}-\d{2}-\d{2}")
 
 
 class Descriptions(Enum):
@@ -39,16 +38,7 @@ def recent_totals(data_dir: Path, today: str, days: int = HISTORY_DAYS) -> list:
     Reads dated archives plus latest.json (not yet rotated at check time).
     Unreadable files are skipped: history only tunes the relative check.
     """
-    by_date = {}
-    for path in data_dir.glob("*.json"):
-        if path.name != "latest.json" and not _DATED.fullmatch(path.stem):
-            continue
-        try:
-            snap = json.loads(path.read_text(encoding="utf-8"))
-            by_date[snap["date"]] = int(snap["total_jobs"])
-        except (OSError, ValueError, KeyError, TypeError):
-            continue
-
+    by_date = history.snapshot_totals(data_dir)
     prior = sorted((d for d in by_date if d < today), reverse=True)[:days]
     return [by_date[d] for d in prior]
 

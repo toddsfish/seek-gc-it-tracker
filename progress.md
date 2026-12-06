@@ -2,6 +2,13 @@
 
 Newest entry on top. Keep entries short.
 
+## 2026-12-06: feat-005 Historical open-jobs graph
+
+- Done: history.py; manifest.json gains history; lib.chartGeometry; app.js renders inline SVG panel; lib.js?v=3, app.js?v=6.
+- Evidence: 158-point graph rendered from regenerated temp manifest; 19 JS + 77 Python tests, 100%.
+- Next: live page shows the fallback message until the next scheduled scrape writes history.
+- Risk: July failed scrapes plot as drops to 0 (real data on disk); options: mark or exclude them.
+
 ## 2026-12-06: feat-003 Unit tests for app.js
 
 - Done: lib.js (pure logic) + tests/lib.test.js (node:test); app.js calls TrackerLib; index.html loads lib.js?v=1, app.js?v=4; init.sh runs JS tests; CI pins Node 22.

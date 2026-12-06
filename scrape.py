@@ -24,6 +24,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+import history
 import quality
 
 # --- Seek endpoints ---------------------------------------------------------
@@ -240,6 +241,10 @@ def write_manifest(data_dir: Path, today: str):
         "latest_date": today,
         "region": REGION,
         "dates": sorted(dates, reverse=True),
+        # Per-day job counts for the page's history graph, oldest first.
+        "history": [
+            {"date": d, "total_jobs": n} for d, n in sorted(history.snapshot_totals(data_dir).items())
+        ],
     }
     (data_dir / "manifest.json").write_text(
         json.dumps(manifest, indent=2) + "\n", encoding="utf-8"

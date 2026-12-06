@@ -28,7 +28,16 @@ No database, no server. The scraper depends only on `requests`.
 ```
 
 Each day the previous `latest.json` is rotated to `data/<date>.json`, and
-`data/manifest.json` lists the available snapshot dates.
+`data/manifest.json` lists the available snapshot dates and per-day counts for the
+page's history graph (inline SVG, no chart library):
+
+```json
+{"latest_date": "2026-12-06", "region": "Gold Coast",
+ "dates": ["2026-12-06", ...],
+ "history": [{"date": "2026-07-01", "total_jobs": 74}, ...]}
+```
+
+`history` is oldest first. Until a scrape writes it, the page shows "History appears after the next scrape."
 
 ### Quality gate
 

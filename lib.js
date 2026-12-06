@@ -57,7 +57,65 @@
 
   const workTypes = jobs => [...new Set(jobs.map(j => j.work_type).filter(Boolean))].sort();
 
-  const lib = { esc, fdate, prevDate, idSet, isNew, filterJobs, sortJobs, summary, workTypes };
+  // --- History chart geometry (data → SVG coordinates; rendering stays in app.js) ---
+  const CHART_PAD = { top: 10, right: 12, bottom: 24, left: 36 };
+  const Y_TICKS = 4;
+  const X_LABELS = 6;
+  const Y_STEP = 10;
+  const DAY_SUFFIX = "T00:00:00Z";
+
+  const round1 = v => Math.round(v * 10) / 10;
+
+  // Round the y-axis top up to a multiple of Y_STEP, e.g. 79 → 80, 0 → 10.
+  const niceMax = n => (n <= 0 ? Y_STEP : Math.ceil(n / Y_STEP) * Y_STEP);
+
+  // Evenly spaced indexes including first and last, e.g. (158, 6) → [0, 31, 63, 94, 126, 157].
+  const spreadIndexes = (len, count) => {
+    const n = Math.min(count, len);
+    const idx = [];
+    for (let k = 0; k < n; k++) { idx.push(Math.round(k * (len - 1) / (n - 1))); }
+    return idx;
+  };
+
+  // history: [{date: "YYYY-MM-DD", total_jobs: N}]. x is proportional to time, so
+  // missing days show as gaps. Returns null when fewer than 2 valid points.
+  const chartGeometry = (history, { width, height }) => {
+    const pts = (history || [])
+      .filter(h => h && typeof h.date === "string" && Number.isFinite(h.total_jobs))
+      .sort((a, b) => (a.date < b.date ? -1 : 1));
+    if (pts.length < 2) { return null; }
+
+    const pad = CHART_PAD;
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+    const yMax = niceMax(Math.max(...pts.map(p => p.total_jobs)));
+    const times = pts.map(p => Date.parse(p.date + DAY_SUFFIX));
+    const span = (times[times.length - 1] - times[0]) || 1;   // same-date points: avoid divide by 0
+    const yOf = v => round1(pad.top + innerH - (v / yMax) * innerH);
+
+    const points = pts.map((p, i) => ({
+      x: round1(pad.left + ((times[i] - times[0]) / span) * innerW),
+      y: yOf(p.total_jobs),
+      date: p.date,
+      total: p.total_jobs,
+    }));
+    const path = points.map((p, i) => `${i ? "L" : "M"}${p.x},${p.y}`).join("");
+
+    const yTicks = [];
+    for (let k = 0; k <= Y_TICKS; k++) {
+      const value = (yMax * k) / Y_TICKS;
+      yTicks.push({ y: yOf(value), label: String(value) });
+    }
+    // Edge labels anchor inward so they are not clipped by the SVG viewBox.
+    const last = points.length - 1;
+    const anchorOf = i => (i === 0 ? "start" : i === last ? "end" : "middle");
+    const xLabels = spreadIndexes(points.length, X_LABELS)
+      .map(i => ({ x: points[i].x, label: points[i].date, anchor: anchorOf(i) }));
+
+    return { width, height, pad, points, path, yTicks, xLabels };
+  };
+
+  const lib = { esc, fdate, prevDate, idSet, isNew, filterJobs, sortJobs, summary, workTypes, chartGeometry };
   root.TrackerLib = lib;
   if (typeof module === "object") { module.exports = lib; }
 })(globalThis);

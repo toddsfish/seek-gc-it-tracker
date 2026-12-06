@@ -1,6 +1,6 @@
 "use strict";
 // Pure logic lives in lib.js (unit tested); this file is DOM + fetch only.
-const { esc, fdate, prevDate, idSet, filterJobs, sortJobs, summary, workTypes } = TrackerLib;
+const { esc, fdate, prevDate, idSet, filterJobs, sortJobs, summary, workTypes, chartGeometry } = TrackerLib;
 // Descriptions are attacker-controlled HTML (from job advertisers). Sanitize
 // with DOMPurify before inserting into the DOM to prevent stored XSS.
 const clean = html => html ? DOMPurify.sanitize(html, {ALLOW_DATA_ATTR:false}) : "<em>no description</em>";
@@ -17,6 +17,29 @@ async function loadManifest(){
         .map(d=>`<option value="data/${encodeURIComponent(d)}.json">${esc(d)}</option>`).join("");
     sel.onchange = () => load(sel.value);
   }catch(e){ /* manifest optional */ }
+}
+
+// History graph: inline SVG from manifest.history (no chart library).
+// Native <title> per point gives a hover tooltip without extra JS.
+const CHART_SIZE = { width: 1100, height: 220 };
+
+function renderHistory(){
+  const g = chartGeometry(MANIFEST && MANIFEST.history, CHART_SIZE);
+  if(!g){
+    $("hist").innerHTML = '<div class="sub">History appears after the next scrape.</div>';
+    return;
+  }
+
+  const { width: w, height: h, pad } = g;
+  const grid = g.yTicks.map(t =>
+    `<line class="grid" x1="${pad.left}" x2="${w - pad.right}" y1="${t.y}" y2="${t.y}"/>` +
+    `<text x="${pad.left - 6}" y="${t.y + 4}" text-anchor="end">${esc(t.label)}</text>`).join("");
+  const xLabels = g.xLabels.map(l => `<text x="${l.x}" y="${h - 6}" text-anchor="${l.anchor}">${esc(l.label)}</text>`).join("");
+  const dots = g.points.map(p =>
+    `<circle cx="${p.x}" cy="${p.y}" r="2.5"><title>${esc(p.date)}: ${esc(p.total)} jobs</title></circle>`).join("");
+
+  $("hist").innerHTML = `<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="Open jobs per day">` +
+    `${grid}${xLabels}<path class="line" d="${g.path}"/>${dots}</svg>`;
 }
 
 // Compare the loaded snapshot against the newest snapshot strictly before its
@@ -115,5 +138,6 @@ $("clear").onclick = ()=>{kwFilter="";$("q").value="";$("fwt").value="";$("newon
 
 (async function init(){
   await loadManifest();   // sets MANIFEST + date picker
+  renderHistory();        // open jobs over time
   await load();           // loads latest, computes diff, renders
 })();

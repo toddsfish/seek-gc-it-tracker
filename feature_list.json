@@ -204,8 +204,13 @@
         "feat-003",
         "feat-004"
       ],
-      "status": "planned",
-      "evidence": []
+      "status": "done",
+      "evidence": [
+        "Playwright on temp copy with regenerated manifest: SVG with 158 points, tooltips '2026-07-01: 74 jobs' .. '2026-12-06: 50 jobs', y 0-80, 6 date labels; screenshot reviewed",
+        "Inline SVG built by app.js from lib.chartGeometry; no package.json, requirements.txt unchanged (requests only)",
+        "./init.sh OK: node --test 19 passed (lib.js 100%), pytest 77 passed (100% line+branch)",
+        "README documents manifest history; fallback 'History appears after the next scrape.' verified with history removed; console only favicon.ico 404"
+      ]
     }
   ]
 }

@@ -91,3 +91,46 @@ test("workTypes is sorted, unique, non-empty", () => {
   const jobs = [job(1, { work_type: "Part time" }), job(2), job(3, { work_type: "" }), job(4)];
   assert.deepEqual(lib.workTypes(jobs), ["Full time", "Part time"]);
 });
+
+// --- chartGeometry -----------------------------------------------------------
+const SIZE = { width: 448, height: 134 };   // inner area 400 x 100 after CHART_PAD
+const hist = (...pairs) => pairs.map(([date, total_jobs]) => ({ date, total_jobs }));
+
+test("chartGeometry needs at least 2 valid points", () => {
+  assert.equal(lib.chartGeometry(undefined, SIZE), null);
+  assert.equal(lib.chartGeometry(hist(["2026-12-01", 5]), SIZE), null);
+  assert.equal(lib.chartGeometry([null, { date: 1, total_jobs: 2 }, { date: "2026-12-02", total_jobs: "x" }], SIZE), null);
+});
+
+test("chartGeometry maps time to x (gaps kept) and count to y", () => {
+  // Unsorted input; 2026-12-02 missing → 12-03 sits at 2/3 of the width.
+  const g = lib.chartGeometry(hist(["2026-12-04", 40], ["2026-12-01", 20], ["2026-12-03", 0]), SIZE);
+  assert.deepEqual(g.points.map(p => [p.date, p.x, p.y, p.total]), [
+    ["2026-12-01", 36, 60, 20],
+    ["2026-12-03", 302.7, 110, 0],
+    ["2026-12-04", 436, 10, 40],
+  ]);
+  assert.equal(g.path, "M36,60L302.7,110L436,10");
+  assert.deepEqual(g.yTicks.map(t => t.label), ["0", "10", "20", "30", "40"]);
+  assert.deepEqual(g.yTicks.map(t => t.y), [110, 85, 60, 35, 10]);
+  assert.deepEqual(g.xLabels.map(l => l.label), ["2026-12-01", "2026-12-03", "2026-12-04"]);
+  assert.deepEqual(g.xLabels.map(l => l.anchor), ["start", "middle", "end"]);
+});
+
+test("chartGeometry rounds y max up and survives all-zero data", () => {
+  assert.equal(lib.chartGeometry(hist(["2026-12-01", 79], ["2026-12-02", 1]), SIZE).yTicks.at(-1).label, "80");
+  assert.equal(lib.chartGeometry(hist(["2026-12-01", 0], ["2026-12-02", 0]), SIZE).yTicks.at(-1).label, "10");
+});
+
+test("chartGeometry same-date points do not divide by zero", () => {
+  const g = lib.chartGeometry(hist(["2026-12-01", 5], ["2026-12-01", 6]), SIZE);
+  assert.deepEqual(g.points.map(p => p.x), [36, 36]);
+});
+
+test("chartGeometry spreads x labels across long histories", () => {
+  const days = Array.from({ length: 158 }, (_, i) => [new Date(Date.UTC(2026, 6, 1 + i)).toISOString().slice(0, 10), 50]);
+  const labels = lib.chartGeometry(hist(...days), SIZE).xLabels.map(l => l.label);
+  assert.equal(labels.length, 6);
+  assert.equal(labels[0], "2026-07-01");
+  assert.equal(labels.at(-1), "2026-12-05");
+});

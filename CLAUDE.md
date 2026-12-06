@@ -16,9 +16,10 @@ Before writing code:
 .github/workflows/scrape.yml  daily 20:00 UTC → scrape.py → commit data/
 scrape.py                     Seek search + GraphQL → data/latest.json, rotates prior day, writes manifest.json
 quality.py                    snapshot quality gate; scrape.main exits 1 before writing on failure
+history.py                    total_jobs per snapshot date → quality baseline + manifest history
 data/                         bot-owned snapshots (latest.json, <date>.json, manifest.json)
 index.html                    page shell, strict CSP, loads purify.min.js, lib.js, app.js
-lib.js                        pure page logic (filter, sort, diff, escape), unit tested
+lib.js                        pure page logic (filter, sort, diff, escape, chart geometry), unit tested
 app.js                        DOM + fetch only; calls TrackerLib from lib.js
 ```
 
@@ -29,7 +30,7 @@ app.js                        DOM + fetch only; calls TrackerLib from lib.js
 - **CSP**: no inline `<script>`, no external origins. Keep `script-src 'self'`.
 - **Untrusted HTML**: `job_description` must pass through DOMPurify before insertion.
 - **Scraper deps**: `requests` only. Adding a dependency needs user approval. Dev/test deps go in `requirements-dev.txt`.
-- **Tests**: unit tests must pass with 100% coverage: `scrape.py`, `quality.py`, `tools/` via pytest (`fail_under` in `pyproject.toml`); `lib.js` via `node --test` (thresholds in `init.sh`). New page logic goes in `lib.js`, not `app.js`. New behavior ships with tests; never lower the floor or add `# pragma: no cover` without user approval. No network in tests: use `FakeSession`.
+- **Tests**: unit tests must pass with 100% coverage: `scrape.py`, `quality.py`, `history.py`, `tools/` via pytest (`fail_under` in `pyproject.toml`); `lib.js` via `node --test` (thresholds in `init.sh`). New page logic goes in `lib.js`, not `app.js`. New behavior ships with tests; never lower the floor or add `# pragma: no cover` without user approval. No network in tests: use `FakeSession`.
 - **Data contract** (`latest.json` shape) changes → update README in the same commit; `app.js` must still read older dated snapshots.
 - Don't run a full scrape casually: it hits Seek. Use `--limit 10 --no-descriptions --out "$CLAUDE_JOB_DIR/tmp"` or similar.
 
