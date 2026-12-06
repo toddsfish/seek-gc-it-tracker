@@ -163,6 +163,49 @@
         "53 passed, 100% line+branch (scrape.py + quality.py)",
         "Replay of 157 snapshots flags exactly 2026-07-12, 07-25, 07-29"
       ]
+    },
+    {
+      "id": "feat-005",
+      "name": "Historical open-jobs graph",
+      "description": "Line graph of total_jobs per snapshot date on the main page",
+      "why": "The page shows one day at a time; the trend across 158+ daily snapshots is invisible.",
+      "scope": {
+        "in": [
+          "history.py (new): read total_jobs per dated snapshot",
+          "scrape.write_manifest: add history to manifest.json",
+          "quality.recent_totals: reuse history.py (no behavior change)",
+          "lib.js: chart geometry (pure)",
+          "app.js + index.html: render inline SVG panel, bump ?v=",
+          "tests, README (manifest contract), CLAUDE.md layout"
+        ],
+        "out": [
+          "chart/framework libraries or npm deps",
+          "fetching every dated snapshot from the page (~280 KB each)",
+          "hand-editing data/ (history appears after the next scrape)",
+          "click-to-load-snapshot interaction"
+        ]
+      },
+      "acceptance": [
+        "Main page renders an SVG line graph of total_jobs over time from historical snapshots",
+        "Built with browser SVG + std lib only; no new runtime or npm dependencies",
+        "All tests pass: ./init.sh OK with 100% coverage floors (pytest + node --test)",
+        "manifest.json history contract documented in README; page degrades gracefully when history is absent"
+      ],
+      "plan": [
+        "history.py: snapshot_totals(data_dir) -> {date: total_jobs} from dated files + latest.json",
+        "quality.recent_totals uses history.snapshot_totals",
+        "write_manifest adds history: [{date, total_jobs}] ascending",
+        "lib.js chartGeometry(history, size) -> points, line path, y ticks, x labels",
+        "app.js renders SVG (path, circles with <title> tooltips, axes) into a new panel; message when <2 points",
+        "Tests for history.py, write_manifest, chartGeometry; keep coverage 100%",
+        "Browser check: regenerate manifest into a temp copy of data/, serve, verify graph + console"
+      ],
+      "dependencies": [
+        "feat-003",
+        "feat-004"
+      ],
+      "status": "planned",
+      "evidence": []
     }
   ]
 }
