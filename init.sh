@@ -20,4 +20,7 @@ check "manifest.json valid"  python3 -m json.tool data/manifest.json /dev/null
 check "app.js cache-bust"    grep -qE 'src="app\.js\?v=[^"]+"' index.html
 check "purify cache-bust"    grep -qE 'src="purify\.min\.js\?v=[^"]+"' index.html
 
+# Unit tests; coverage floor (100%) set in pyproject.toml. Ephemeral env, no setup needed.
+check "unit tests + coverage" uv run --quiet --no-project --with-requirements requirements-dev.txt pytest -q
+
 echo "=== OK"

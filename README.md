@@ -47,7 +47,16 @@ python -m http.server                      # then open http://localhost:8000
 
 Flags: `--limit N`, `--no-descriptions`, `--out DIR`, `--delay SECONDS`.
 
-`./init.sh` runs offline checks (syntax, JSON validity, cache-bust tags). Agent workflow: `CLAUDE.md`.
+## Test
+
+```bash
+./init.sh                                  # syntax, JSON, cache-bust, unit tests (100% coverage floor)
+uv run --no-project --with-requirements requirements-dev.txt pre-commit install   # once per clone
+```
+
+Dev deps (`requirements-dev.txt`): `pytest>=8,<9`, `pytest-cov>=5,<7`, `pre-commit>=3,<5`.
+CI (`.github/workflows/test.yml`) runs `./init.sh` on PRs and non-data pushes to `main`.
+Agent workflow: `CLAUDE.md`.
 
 ## Automation
 

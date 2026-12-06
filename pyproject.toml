@@ -1,0 +1,10 @@
+# Tool config only; runtime deps live in requirements.txt.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--cov=scrape --cov-branch --cov-report=term-missing"
+
+[tool.coverage.report]
+fail_under = 100
+exclude_also = ['if __name__ == .__main__.:']

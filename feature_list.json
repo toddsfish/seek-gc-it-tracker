@@ -10,9 +10,17 @@
     },
     {
       "id": "feat-002",
-      "name": "PLACEHOLDER: next feature",
-      "description": "Replace with the next concrete behavior. Include: what changes, files in scope, how to verify.",
+      "name": "Unit test gate for scrape.py",
+      "description": "pytest suite, 100% line+branch coverage floor, enforced via init.sh, pre-commit hook and CI",
       "dependencies": ["feat-001"],
+      "status": "done",
+      "evidence": "35 passed, coverage 100% (174 stmts, 58 branches); floor fails at 87.93% (exit 1); pre-commit run --all-files Passed; ./init.sh OK (2026-12-06)"
+    },
+    {
+      "id": "feat-003",
+      "name": "Unit tests for app.js",
+      "description": "Extract pure logic (diff vs previous snapshot, keyword/pay formatting) from DOM code; node:test with c8 coverage floor; wire into init.sh",
+      "dependencies": ["feat-002"],
       "status": "not-started",
       "evidence": ""
     }

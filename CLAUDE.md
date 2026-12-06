@@ -26,7 +26,8 @@ app.js                        fetch manifest/latest, diff vs previous, render ta
 - **Bump `?v=N` in `index.html`** whenever `app.js` or `purify.min.js` changes (stale-asset bug, commit 05e784b).
 - **CSP**: no inline `<script>`, no external origins. Keep `script-src 'self'`.
 - **Untrusted HTML**: `job_description` must pass through DOMPurify before insertion.
-- **Scraper deps**: `requests` only. Adding a dependency needs user approval.
+- **Scraper deps**: `requests` only. Adding a dependency needs user approval. Dev/test deps go in `requirements-dev.txt`.
+- **Tests**: unit tests must pass with 100% line + branch coverage of `scrape.py` (`fail_under` in `pyproject.toml`). New behavior ships with tests; never lower the floor or add `# pragma: no cover` without user approval. No network in tests: use `FakeSession`.
 - **Data contract** (`latest.json` shape) changes → update README in the same commit; `app.js` must still read older dated snapshots.
 - Don't run a full scrape casually: it hits Seek. Use `--limit 10 --no-descriptions --out "$CLAUDE_JOB_DIR/tmp"` or similar.
 
@@ -54,6 +55,7 @@ A feature is done only when every applicable box holds.
 - [ ] An older dated snapshot (date selector) still renders.
 
 **`scrape.py` changed**
+- [ ] Tests added/updated in `tests/test_scrape.py`; coverage stays 100%.
 - [ ] `uv run python scrape.py --limit 10 --out "$CLAUDE_JOB_DIR/tmp"` exits 0.
 - [ ] Output `latest.json` keeps the README contract keys (`date`, `region`, `total_jobs`, `keywords`, `jobs`).
 
@@ -73,6 +75,9 @@ Update `progress.md` and `feature_list.json`, commit. Leave a clean tree that pa
 - `node --check app.js`
 - JSON validity of `data/latest.json`, `data/manifest.json`
 - `?v=` cache-bust present on `app.js` and `purify.min.js` script tags
+- `pytest` + coverage floor (ephemeral `uv` env, no setup)
+
+Enforced by a `pre-commit` hook (`.pre-commit-config.yaml`) and CI (`.github/workflows/test.yml`), both calling `./init.sh`.
 
 ## Escalation
 

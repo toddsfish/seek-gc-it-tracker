@@ -1,0 +1,10 @@
+# Install once per clone: uv run --no-project --with-requirements requirements-dev.txt pre-commit install
+repos:
+  - repo: local
+    hooks:
+      - id: init-sh
+        name: ./init.sh (checks + unit tests + coverage)
+        entry: ./init.sh
+        language: system
+        pass_filenames: false
+        always_run: true
