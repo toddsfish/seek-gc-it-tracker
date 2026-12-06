@@ -2,6 +2,13 @@
 
 Newest entry on top. Keep entries short.
 
+## 2026-12-06: feat-004 Runtime snapshot quality checks
+
+- Done: quality.py (volume, uniqueness, completeness, descriptions); scrape.main exits 1 before writing; tests/test_quality.py.
+- Evidence: 53 passed, 100% coverage; history replay flags only the 3 empty days.
+- Next: feat-003.
+- Risk: relative volume floor may trip on a genuine holiday dip → rerun or tune MIN_SHARE_OF_MEDIAN.
+
 ## 2026-12-06: feat-002 Unit test gate for scrape.py
 
 - Done: tests/test_scrape.py (FakeSession, no network), pyproject.toml coverage floor 100%, init.sh runs pytest, .pre-commit-config.yaml, .github/workflows/test.yml.

@@ -259,15 +259,24 @@ def run_main(monkeypatch, tmp_path, session, *flags):
 
 def test_main_with_descriptions(monkeypatch, tmp_path):
     session = FakeSession(
-        gets=[FakeResp(page([raw_job(1)], total=1))],
+        gets=[FakeResp(page([raw_job(1, listingDate="2026-12-01")], total=1))],
         posts=[FakeResp(gql({"content": "<p>d</p>"}))],
     )
-    snap = run_main(monkeypatch, tmp_path, session)
+    snap = run_main(monkeypatch, tmp_path, session, "--limit", "5")
     assert snap["jobs"][0]["job_description"] == "<p>d</p>"
     assert (tmp_path / "data" / "manifest.json").exists()
 
 
 def test_main_no_descriptions(monkeypatch, tmp_path):
-    session = FakeSession(gets=[FakeResp(page([raw_job(1)], total=1))])
-    snap = run_main(monkeypatch, tmp_path, session, "--no-descriptions")
+    session = FakeSession(gets=[FakeResp(page([raw_job(1, listingDate="2026-12-01")], total=1))])
+    snap = run_main(monkeypatch, tmp_path, session, "--no-descriptions", "--limit", "5")
     assert snap["jobs"][0]["job_description"] == ""
+
+
+def test_main_quality_failure_writes_nothing(monkeypatch, tmp_path):
+    # Uncapped run with 1 job is below the volume floor: exit 1, data/ untouched.
+    session = FakeSession(gets=[FakeResp(page([raw_job(1)], total=1))])
+    with pytest.raises(SystemExit) as exc:
+        run_main(monkeypatch, tmp_path, session, "--no-descriptions")
+    assert exc.value.code == 1
+    assert list((tmp_path / "data").iterdir()) == []

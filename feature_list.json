@@ -29,8 +29,8 @@
       "name": "Runtime snapshot quality checks",
       "description": "Validate the built snapshot before rotate/write; on failure exit 1 and write nothing (workflow fails, GitHub emails, no commit). Checks: volume (total_jobs >= 10 and >= 50% of 7-day median), completeness (job_title, posted_date, url fill-rate >= 95%), uniqueness (job_id), validity (README contract keys), description success rate >= 80% when fetched. Thresholds as named constants; hand-rolled, requests-only. Why: 0-job snapshots committed on 2026-07-12, 07-25, 07-29. Verify: unit tests per check (pass + fail), coverage stays 100%, run against data/2026-07-12.json fails.",
       "dependencies": ["feat-002"],
-      "status": "not-started",
-      "evidence": ""
+      "status": "done",
+      "evidence": "53 passed, coverage 100% (scrape.py + quality.py); replay of 157 historical snapshots flags exactly 2026-07-12, 07-25, 07-29 (total_jobs 0 < 10); uncapped 1-job main run exits 1 with data/ empty; ./init.sh OK (2026-12-06)"
     }
   ]
 }

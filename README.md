@@ -30,6 +30,20 @@ No database, no server. The scraper depends only on `requests`.
 Each day the previous `latest.json` is rotated to `data/<date>.json`, and
 `data/manifest.json` lists the available snapshot dates.
 
+### Quality gate
+
+Before anything is written, `quality.py` checks the new snapshot. Any failure → the
+scraper prints `! quality: ...`, exits `1`, writes nothing; the Action fails (GitHub
+emails the owner) and nothing is committed.
+
+| Check | Threshold | Skipped when |
+|---|---|---|
+| Volume, absolute | `total_jobs >= 10` | `--limit` |
+| Volume, relative | `>= 50%` of median of the last 7 snapshots | `--limit`, no history |
+| Uniqueness | no duplicate `job_id` | |
+| Completeness | `job_title`, `posted_date`, `url` filled on `>= 95%` of jobs | |
+| Descriptions | `job_description` filled on `>= 80%` of jobs | `--no-descriptions` |
+
 Keywords are the raw tokens of each job **title** (stopwords and seniority noise
 removed) — no curated tech list, no aliasing.
 
