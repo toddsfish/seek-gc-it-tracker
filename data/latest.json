@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-05T12:09:56.785570+10:00",
+  "scraped_at": "2026-12-06T11:21:28.487353+10:00",
   "total_jobs": 50,
   "keywords": [
     {
@@ -75,7 +75,7 @@
       "share": 0.06
     },
     {
-      "term": "solutions",
+      "term": "technology",
       "count": 2,
       "share": 0.04
     },
@@ -85,7 +85,7 @@
       "share": 0.04
     },
     {
-      "term": "technology",
+      "term": "solutions",
       "count": 2,
       "share": 0.04
     },
@@ -135,12 +135,17 @@
       "share": 0.02
     },
     {
+      "term": "programmer",
+      "count": 1,
+      "share": 0.02
+    },
+    {
       "term": "clinical",
       "count": 1,
       "share": 0.02
     },
     {
-      "term": "programmer",
+      "term": "application",
       "count": 1,
       "share": 0.02
     },
@@ -156,11 +161,6 @@
     },
     {
       "term": "stack",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "application",
       "count": 1,
       "share": 0.02
     },
