@@ -1,0 +1,261 @@
+{
+  "features": [
+    {
+      "id": "feat-001",
+      "name": "Agent harness",
+      "description": "CLAUDE.md, init.sh, feature_list.json, progress.md, session-handoff.md",
+      "why": "Agents had no startup path and no record of repo invariants (cache-bust, bot-owned data/).",
+      "scope": {
+        "in": [
+          "CLAUDE.md",
+          "init.sh",
+          "feature_list.json",
+          "progress.md",
+          "session-handoff.md",
+          "README.md"
+        ],
+        "out": [
+          "scrape.py",
+          "app.js",
+          "data/"
+        ]
+      },
+      "acceptance": [
+        "./init.sh runs syntax, JSON and cache-bust checks and exits non-zero on failure",
+        "harness-creator validator scores 100/100"
+      ],
+      "plan": [
+        "Scaffold with harness-creator",
+        "Tailor CLAUDE.md to repo invariants",
+        "Add cache-bust guard to init.sh"
+      ],
+      "dependencies": [],
+      "status": "done",
+      "evidence": [
+        "./init.sh OK (2026-12-06)",
+        "validate-harness.mjs: 100/100"
+      ]
+    },
+    {
+      "id": "feat-002",
+      "name": "Unit test gate for scrape.py",
+      "description": "pytest suite with 100% line+branch coverage floor, enforced via init.sh, pre-commit hook and CI",
+      "why": "Scraper changes had no regression check.",
+      "scope": {
+        "in": [
+          "tests/test_scrape.py",
+          "pyproject.toml",
+          "requirements-dev.txt",
+          "init.sh",
+          ".pre-commit-config.yaml",
+          ".github/workflows/test.yml"
+        ],
+        "out": [
+          "scrape.py behavior",
+          "app.js"
+        ]
+      },
+      "acceptance": [
+        "Tests pass without network access",
+        "Coverage of scrape.py is 100% line+branch and a drop fails the run",
+        "pre-commit hook and CI both run ./init.sh"
+      ],
+      "plan": [
+        "FakeSession test double",
+        "pytest-cov fail_under=100",
+        "Local pre-commit hook + one-job CI workflow"
+      ],
+      "dependencies": [
+        "feat-001"
+      ],
+      "status": "done",
+      "evidence": [
+        "35 passed; FakeSession replaces requests",
+        "100% (174 stmts, 58 branches); deselecting main tests fails at 87.93%, exit 1",
+        "pre-commit run --all-files Passed; test.yml runs ./init.sh"
+      ]
+    },
+    {
+      "id": "feat-003",
+      "name": "Unit tests for app.js",
+      "description": "Move pure page logic out of app.js into lib.js and unit test it with node:test at 100% coverage",
+      "why": "Page logic (new-since-previous diff, filtering, sorting, escaping) is untested; regressions only show in the browser.",
+      "scope": {
+        "in": [
+          "lib.js (new)",
+          "app.js (call lib.js, no behavior change)",
+          "index.html (load lib.js, bump ?v=)",
+          "tests/lib.test.js (new)",
+          "init.sh",
+          "CLAUDE.md",
+          "README.md"
+        ],
+        "out": [
+          "visual or behavior changes",
+          "DOM rendering code in app.js",
+          "npm dependencies",
+          "data/"
+        ]
+      },
+      "acceptance": [
+        "node --test passes with 100% line, branch and function coverage of lib.js (node built-in thresholds)",
+        "./init.sh runs the JS tests and the CSP-safe ?v= guard covers lib.js",
+        "Page renders in a browser with no console or CSP errors, including an older dated snapshot",
+        "No npm dependencies added"
+      ],
+      "plan": [
+        "lib.js: classic script exposing globalThis.TrackerLib, plus module.exports when loaded by node",
+        "Move esc, fdate, previous-date pick, new-job detection, job filter, sort and summary stats into lib.js",
+        "app.js: call TrackerLib; DOM code unchanged",
+        "index.html: load lib.js?v=1 before app.js, bump app.js to ?v=4",
+        "tests/lib.test.js with node:test; init.sh runs node --test with coverage thresholds",
+        "Browser check via local http.server: latest + older snapshot, console clean"
+      ],
+      "dependencies": [
+        "feat-002"
+      ],
+      "status": "done",
+      "evidence": [
+        "node --test: 14 passed, lib.js 100% lines/branches/functions; partial run fails at 66.67% lines, exit 1",
+        "./init.sh runs lib.js syntax, lib.js ?v= guard and node --test with thresholds; OK",
+        "Playwright: latest (50 rows, 0 new since 2026-12-05) and 2026-11-15 (58 rows, 1 new, 15 'engineer' hits) match Python-computed counts; console only favicon.ico 404 (pre-existing), no CSP errors",
+        "No package.json; node:test + node:assert built-ins only"
+      ]
+    },
+    {
+      "id": "feat-004",
+      "name": "Runtime snapshot quality checks",
+      "description": "Validate the built snapshot before rotate/write; on failure exit 1 and write nothing",
+      "why": "0-job snapshots were committed on 2026-07-12, 07-25, 07-29 when Seek requests failed silently.",
+      "scope": {
+        "in": [
+          "quality.py (new)",
+          "scrape.py main()",
+          "tests/test_quality.py",
+          "README.md",
+          "CLAUDE.md"
+        ],
+        "out": [
+          "workflow changes",
+          "new runtime dependencies",
+          "data/"
+        ]
+      },
+      "acceptance": [
+        "Volume, uniqueness, completeness, contract and description checks with named-constant thresholds",
+        "Failure exits 1 and leaves data/ untouched",
+        "Each check unit tested for pass and fail; coverage stays 100%",
+        "data/2026-07-12.json fails the gate; no false positives on other history"
+      ],
+      "plan": [
+        "Calibrate thresholds on 158 snapshots",
+        "quality.py check functions",
+        "Gate in scrape.main before rotate",
+        "Tests + history replay"
+      ],
+      "dependencies": [
+        "feat-002"
+      ],
+      "status": "done",
+      "evidence": [
+        "quality.py: MIN_JOBS, MIN_SHARE_OF_MEDIAN, MIN_FILL_RATE, MIN_DESC_RATE, REQUIRED_KEYS",
+        "test_main_quality_failure_writes_nothing: exit 1, data/ empty",
+        "53 passed, 100% line+branch (scrape.py + quality.py)",
+        "Replay of 157 snapshots flags exactly 2026-07-12, 07-25, 07-29"
+      ]
+    },
+    {
+      "id": "feat-005",
+      "name": "Historical open-jobs graph",
+      "description": "Line graph of total_jobs per snapshot date on the main page",
+      "why": "The page shows one day at a time; the trend across 158+ daily snapshots is invisible.",
+      "scope": {
+        "in": [
+          "history.py (new): read total_jobs per dated snapshot",
+          "scrape.write_manifest: add history to manifest.json",
+          "quality.recent_totals: reuse history.py (no behavior change)",
+          "lib.js: chart geometry (pure)",
+          "app.js + index.html: render inline SVG panel, bump ?v=",
+          "tests, README (manifest contract), CLAUDE.md layout"
+        ],
+        "out": [
+          "chart/framework libraries or npm deps",
+          "fetching every dated snapshot from the page (~280 KB each)",
+          "hand-editing data/ (history appears after the next scrape)",
+          "click-to-load-snapshot interaction"
+        ]
+      },
+      "acceptance": [
+        "Main page renders an SVG line graph of total_jobs over time from historical snapshots",
+        "Built with browser SVG + std lib only; no new runtime or npm dependencies",
+        "All tests pass: ./init.sh OK with 100% coverage floors (pytest + node --test)",
+        "manifest.json history contract documented in README; page degrades gracefully when history is absent"
+      ],
+      "plan": [
+        "history.py: snapshot_totals(data_dir) -> {date: total_jobs} from dated files + latest.json",
+        "quality.recent_totals uses history.snapshot_totals",
+        "write_manifest adds history: [{date, total_jobs}] ascending",
+        "lib.js chartGeometry(history, size) -> points, line path, y ticks, x labels",
+        "app.js renders SVG (path, circles with <title> tooltips, axes) into a new panel; message when <2 points",
+        "Tests for history.py, write_manifest, chartGeometry; keep coverage 100%",
+        "Browser check: regenerate manifest into a temp copy of data/, serve, verify graph + console"
+      ],
+      "dependencies": [
+        "feat-003",
+        "feat-004"
+      ],
+      "status": "done",
+      "evidence": [
+        "Playwright on temp copy with regenerated manifest: SVG with 158 points, tooltips '2026-07-01: 74 jobs' .. '2026-12-06: 50 jobs', y 0-80, 6 date labels; screenshot reviewed",
+        "Inline SVG built by app.js from lib.chartGeometry; no package.json, requirements.txt unchanged (requests only)",
+        "./init.sh OK: node --test 19 passed (lib.js 100%), pytest 77 passed (100% line+branch)",
+        "README documents manifest history; fallback 'History appears after the next scrape.' verified with history removed; console only favicon.ico 404"
+      ]
+    },
+    {
+      "id": "feat-006",
+      "name": "New ads per day",
+      "description": "Daily count of newly posted ads (ids not in the previous snapshot), charted as a 7-day rolling average",
+      "why": "New ads lead total open ads by about one ad lifetime (~28 days); the earliest same-sector signal of a turn in demand.",
+      "scope": {
+        "in": [
+          "history.py: snapshot_series with new_jobs per date",
+          "scrape.write_manifest: history entries gain new_jobs",
+          "lib.js: rollingMean; chartGeometry optional value key (default total_jobs, backward compatible)",
+          "app.js + index.html: second chart panel, shared SVG renderer, bump ?v=",
+          "tests, README manifest contract, CLAUDE.md"
+        ],
+        "out": [
+          "other trend series (seniority, subclass mix, early closes)",
+          "hand-editing data/",
+          "chart libraries or npm deps"
+        ]
+      },
+      "acceptance": [
+        "manifest history entries carry new_jobs: ids not in the previous non-empty snapshot; null for the first and for 0-job snapshots",
+        "Main page renders a 'New ads per day' SVG chart (7-day rolling average, tooltip shows daily count)",
+        "All tests pass: ./init.sh OK with 100% coverage floors (pytest + node --test)",
+        "README documents new_jobs and the failed-scrape rule"
+      ],
+      "plan": [
+        "history.py: _load ids + totals per date; snapshot_series(data_dir) -> [{date, total_jobs, new_jobs}] oldest first",
+        "snapshot_totals keeps its API (quality.py unchanged)",
+        "write_manifest uses snapshot_series",
+        "lib.js: rollingMean(values, window); chartGeometry(history, size, key='total_jobs')",
+        "app.js: svgChart(g, unit) shared by both panels; newAdsSeries -> chart",
+        "Tests: history zero-day/first-day rules, rolling mean edges, key param",
+        "Browser check on temp site copy with regenerated manifest; cross-check counts in Python"
+      ],
+      "dependencies": [
+        "feat-005"
+      ],
+      "status": "done",
+      "evidence": [
+        "Regenerated temp manifest: null on 2026-07-01, 07-12, 07-25, 07-29; 07-13 = 0 (not 62); monthly means match independent calc Jul-Nov (3.56, 2.48, 3.30, 2.29, 2.00)",
+        "Playwright: 'New ads per day' SVG with 154 points, tooltip '2026-12-06: 0 new (7-day avg 2)', y 0-10; open-jobs chart unchanged (158 points); console only favicon.ico 404",
+        "./init.sh OK: node --test 23 passed (lib.js 100%), pytest 80 passed (100% line+branch)",
+        "README manifest example + new_jobs/null/failed-scrape rule documented"
+      ]
+    }
+  ]
+}

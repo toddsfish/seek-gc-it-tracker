@@ -1,6 +1,6 @@
 "use strict";
-const esc = s => (s==null?"":String(s)).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
-const fdate = s => { if(!s) return ""; const d=new Date(s); return isNaN(d)?"":d.toISOString().slice(0,10); };
+// Pure logic lives in lib.js (unit tested); this file is DOM + fetch only.
+const { esc, fdate, prevDate, idSet, filterJobs, sortJobs, summary, workTypes, chartGeometry, newAdsSeries } = TrackerLib;
 // Descriptions are attacker-controlled HTML (from job advertisers). Sanitize
 // with DOMPurify before inserting into the DOM to prevent stored XSS.
 const clean = html => html ? DOMPurify.sanitize(html, {ALLOW_DATA_ATTR:false}) : "<em>no description</em>";
@@ -19,6 +19,40 @@ async function loadManifest(){
   }catch(e){ /* manifest optional */ }
 }
 
+// History charts: inline SVG from manifest.history (no chart library).
+// Native <title> per point gives a hover tooltip without extra JS.
+const CHART_SIZE = { width: 1100, height: 220 };
+const NO_HISTORY = '<div class="sub">History appears after the next scrape.</div>';
+
+// Geometry from lib.chartGeometry → SVG markup; tip(i, point) builds each tooltip.
+function svgChart(g, label, tip){
+  const { width: w, height: h, pad } = g;
+  const grid = g.yTicks.map(t =>
+    `<line class="grid" x1="${pad.left}" x2="${w - pad.right}" y1="${t.y}" y2="${t.y}"/>` +
+    `<text x="${pad.left - 6}" y="${t.y + 4}" text-anchor="end">${esc(t.label)}</text>`).join("");
+  const xLabels = g.xLabels.map(l => `<text x="${l.x}" y="${h - 6}" text-anchor="${l.anchor}">${esc(l.label)}</text>`).join("");
+  const dots = g.points.map((p, i) =>
+    `<circle cx="${p.x}" cy="${p.y}" r="2.5"><title>${esc(tip(i, p))}</title></circle>`).join("");
+
+  return `<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}">` +
+    `${grid}${xLabels}<path class="line" d="${g.path}"/>${dots}</svg>`;
+}
+
+function renderHistory(){
+  const history = MANIFEST && MANIFEST.history;
+
+  // Open jobs per day.
+  const open = chartGeometry(history, CHART_SIZE);
+  $("hist").innerHTML = open ? svgChart(open, "Open jobs per day", (i, p) => `${p.date}: ${p.total} jobs`) : NO_HISTORY;
+
+  // New ads per day, 7-day rolling average; tooltip adds the raw daily count.
+  const series = newAdsSeries(history);
+  const fresh = chartGeometry(series, CHART_SIZE, "avg_new");
+  $("newads").innerHTML = fresh
+    ? svgChart(fresh, "New ads per day", (i, p) => `${p.date}: ${series[i].new_jobs} new (7-day avg ${p.total})`)
+    : NO_HISTORY;
+}
+
 // Compare the loaded snapshot against the newest snapshot strictly before its
 // date. PREV_IDS = job ids seen previously; anything not in it is "new".
 // PREV_DATE is shown to the user so a skipped/weekend gap stays honest.
@@ -26,15 +60,14 @@ async function computeDiff(){
   PREV_IDS = null; PREV_DATE = null;
   try{
     if(!MANIFEST || !DATA) return;
-    const cand = (MANIFEST.dates||[]).filter(d => d < DATA.date).sort().reverse();
-    if(!cand.length) return;                    // no earlier snapshot yet
-    PREV_DATE = cand[0];
+    PREV_DATE = prevDate(MANIFEST.dates, DATA.date);
+    if(!PREV_DATE) return;                      // no earlier snapshot yet
     const prev = await (await fetch(`data/${encodeURIComponent(PREV_DATE)}.json`,{cache:"no-store"})).json();
-    PREV_IDS = new Set((prev.jobs||[]).map(j => String(j.job_id)));
+    PREV_IDS = idSet(prev.jobs);
   }catch(e){ PREV_IDS = null; PREV_DATE = null; }
 }
 
-const isNew = j => !!(PREV_IDS && !PREV_IDS.has(String(j.job_id)));
+const isNew = j => TrackerLib.isNew(j, PREV_IDS);
 
 async function load(url="data/latest.json"){
   try{
@@ -53,8 +86,7 @@ function render(){
   $("meta").textContent = `${d.region} · ${d.date} · ${d.total_jobs} jobs`;
 
   // cards
-  const cos = new Set(d.jobs.map(j=>j.business_name).filter(Boolean)).size;
-  const withPay = d.jobs.filter(j=>j.pay_range).length;
+  const { employers: cos, withPay } = summary(d.jobs);
   $("cards").innerHTML = [["Jobs",d.total_jobs],["Employers",cos],
     ["Keywords",d.keywords.length],["With pay label",withPay]]
     .map(([l,n])=>`<div class="card"><div class="n">${esc(n)}</div><div class="l">${esc(l)}</div></div>`).join("");
@@ -69,7 +101,7 @@ function render(){
   $("kw").querySelectorAll(".t").forEach(el=>el.onclick=()=>{kwFilter=el.dataset.w;$("q").value="";renderTable();});
 
   // work type filter
-  const wts = [...new Set(d.jobs.map(j=>j.work_type).filter(Boolean))].sort();
+  const wts = workTypes(d.jobs);
   $("fwt").innerHTML = '<option value="">All work types</option>' +
     wts.map(w=>`<option value="${esc(w)}">${esc(w)}</option>`).join("");
 
@@ -79,18 +111,8 @@ function render(){
 function renderTable(){
   const term = $("q").value.toLowerCase();
   const wt = $("fwt").value;
-  const newOnly = $("newonly").checked && !!PREV_IDS;
-  let rows = DATA.jobs.filter(j=>{
-    if(newOnly && !isNew(j)) return false;
-    if(kwFilter && !(j.keywords||[]).includes(kwFilter)) return false;
-    if(wt && j.work_type!==wt) return false;
-    if(term){
-      const hay = (j.job_title+" "+j.business_name+" "+j.area+" "+(j.suburb||"")+" "+(j.keywords||[]).join(" ")).toLowerCase();
-      if(!hay.includes(term)) return false;
-    }
-    return true;
-  });
-  rows.sort((a,b)=>{let x=a[sortK]||"",y=b[sortK]||"";return x<y?-sortDir:x>y?sortDir:0;});
+  const rows = filterJobs(DATA.jobs, { term, kw: kwFilter, workType: wt, newOnly: $("newonly").checked, prevIds: PREV_IDS });
+  sortJobs(rows, sortK, sortDir);
 
   const totalNew = PREV_IDS ? DATA.jobs.filter(isNew).length : 0;
   const diffTxt = PREV_IDS
@@ -127,5 +149,6 @@ $("clear").onclick = ()=>{kwFilter="";$("q").value="";$("fwt").value="";$("newon
 
 (async function init(){
   await loadManifest();   // sets MANIFEST + date picker
+  renderHistory();        // open jobs over time
   await load();           // loads latest, computes diff, renders
 })();

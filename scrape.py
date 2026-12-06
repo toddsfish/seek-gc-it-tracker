@@ -24,6 +24,9 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+import history
+import quality
+
 # --- Seek endpoints ---------------------------------------------------------
 SEARCH_URL = "https://www.seek.com.au/api/jobsearch/v5/search"
 GRAPHQL_URL = "https://www.seek.com.au/graphql"
@@ -238,6 +241,8 @@ def write_manifest(data_dir: Path, today: str):
         "latest_date": today,
         "region": REGION,
         "dates": sorted(dates, reverse=True),
+        # Per-day open and newly posted ad counts for the page's charts, oldest first.
+        "history": history.snapshot_series(data_dir),
     }
     (data_dir / "manifest.json").write_text(
         json.dumps(manifest, indent=2) + "\n", encoding="utf-8"
@@ -288,14 +293,24 @@ def main():
     jobs = scrape_jobs(session, limit=args.limit, delay=args.delay)
     print(f"  {len(jobs)} unique jobs", file=sys.stderr)
 
+    descriptions = quality.Descriptions.SKIPPED
     if not args.no_descriptions and jobs:
         print("Fetching descriptions ...", file=sys.stderr)
         backfill_descriptions(session, jobs, delay=max(args.delay, 0.6))
+        descriptions = quality.Descriptions.FETCHED
     else:
         for job in jobs.values():
             job["job_description"] = ""
 
     snapshot = build_snapshot(jobs, today)
+
+    # Quality gate: exit before touching data/ so a bad scrape is never committed.
+    history = quality.recent_totals(data_dir, today)
+    failures = quality.check_snapshot(snapshot, history, descriptions, limit=args.limit)
+    if failures:
+        for failure in failures:
+            print(f"  ! quality: {failure}", file=sys.stderr)
+        sys.exit(1)
 
     rotate_previous(data_dir, today)
     (data_dir / "latest.json").write_text(
