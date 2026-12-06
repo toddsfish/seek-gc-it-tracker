@@ -37,11 +37,30 @@ app.js                        fetch manifest/latest, diff vs previous, render ta
 
 ## Definition of Done
 
-A feature is done only when:
-- Behavior implemented, nothing outside its scope touched.
-- `./init.sh` passes.
-- UI changes verified in browser; scraper changes verified with a `--limit` run.
-- Evidence recorded in `feature_list.json`.
+A feature is done only when every applicable box holds.
+
+**Always**
+- [ ] Behavior matches the feature's `description`; no files outside its scope changed.
+- [ ] `./init.sh` passes.
+- [ ] `git diff --quiet HEAD -- data/` (no hand edits to bot-owned data).
+- [ ] README updated in the same commit if inputs, outputs, commands or the data contract changed.
+- [ ] Committed (Conventional Commits, via the commit-message skill).
+- [ ] `feature_list.json`: `status: "done"`, `evidence` names each check and its result.
+- [ ] `progress.md`: entry added (done, evidence, next, risks).
+
+**`app.js` / `index.html` / `purify.min.js` changed**
+- [ ] `?v=N` bumped for each changed asset.
+- [ ] Loaded at http://localhost:8000: renders, console has no errors or CSP violations.
+- [ ] An older dated snapshot (date selector) still renders.
+
+**`scrape.py` changed**
+- [ ] `uv run python scrape.py --limit 10 --out "$CLAUDE_JOB_DIR/tmp"` exits 0.
+- [ ] Output `latest.json` keeps the README contract keys (`date`, `region`, `total_jobs`, `keywords`, `jobs`).
+
+**`.github/workflows/` changed**
+- [ ] User approved the change before commit.
+
+Evidence example: `"./init.sh OK; browser OK, no console errors; 2026-11-15 snapshot renders"`.
 
 ## End of Session
 
