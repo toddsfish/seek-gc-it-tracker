@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "feat-001",
+      "name": "Agent harness",
+      "description": "CLAUDE.md, init.sh, feature_list.json, progress.md, session-handoff.md",
+      "dependencies": [],
+      "status": "done",
+      "evidence": "./init.sh passes (2026-12-06)"
+    },
+    {
+      "id": "feat-002",
+      "name": "PLACEHOLDER: next feature",
+      "description": "Replace with the next concrete behavior. Include: what changes, files in scope, how to verify.",
+      "dependencies": ["feat-001"],
+      "status": "not-started",
+      "evidence": ""
+    }
+  ]
+}

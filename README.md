@@ -47,6 +47,8 @@ python -m http.server                      # then open http://localhost:8000
 
 Flags: `--limit N`, `--no-descriptions`, `--out DIR`, `--delay SECONDS`.
 
+`./init.sh` runs offline checks (syntax, JSON validity, cache-bust tags). Agent workflow: `CLAUDE.md`.
+
 ## Automation
 
 `.github/workflows/scrape.yml` runs daily at 06:00 AEST (and on manual dispatch),
