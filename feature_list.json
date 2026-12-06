@@ -23,6 +23,14 @@
       "dependencies": ["feat-002"],
       "status": "not-started",
       "evidence": ""
+    },
+    {
+      "id": "feat-004",
+      "name": "Runtime snapshot quality checks",
+      "description": "Validate the built snapshot before rotate/write; on failure exit 1 and write nothing (workflow fails, GitHub emails, no commit). Checks: volume (total_jobs >= 10 and >= 50% of 7-day median), completeness (job_title, posted_date, url fill-rate >= 95%), uniqueness (job_id), validity (README contract keys), description success rate >= 80% when fetched. Thresholds as named constants; hand-rolled, requests-only. Why: 0-job snapshots committed on 2026-07-12, 07-25, 07-29. Verify: unit tests per check (pass + fail), coverage stays 100%, run against data/2026-07-12.json fails.",
+      "dependencies": ["feat-002"],
+      "status": "not-started",
+      "evidence": ""
     }
   ]
 }
