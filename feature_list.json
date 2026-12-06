@@ -211,6 +211,46 @@
         "./init.sh OK: node --test 19 passed (lib.js 100%), pytest 77 passed (100% line+branch)",
         "README documents manifest history; fallback 'History appears after the next scrape.' verified with history removed; console only favicon.ico 404"
       ]
+    },
+    {
+      "id": "feat-006",
+      "name": "New ads per day",
+      "description": "Daily count of newly posted ads (ids not in the previous snapshot), charted as a 7-day rolling average",
+      "why": "New ads lead total open ads by about one ad lifetime (~28 days); the earliest same-sector signal of a turn in demand.",
+      "scope": {
+        "in": [
+          "history.py: snapshot_series with new_jobs per date",
+          "scrape.write_manifest: history entries gain new_jobs",
+          "lib.js: rollingMean; chartGeometry optional value key (default total_jobs, backward compatible)",
+          "app.js + index.html: second chart panel, shared SVG renderer, bump ?v=",
+          "tests, README manifest contract, CLAUDE.md"
+        ],
+        "out": [
+          "other trend series (seniority, subclass mix, early closes)",
+          "hand-editing data/",
+          "chart libraries or npm deps"
+        ]
+      },
+      "acceptance": [
+        "manifest history entries carry new_jobs: ids not in the previous non-empty snapshot; null for the first and for 0-job snapshots",
+        "Main page renders a 'New ads per day' SVG chart (7-day rolling average, tooltip shows daily count)",
+        "All tests pass: ./init.sh OK with 100% coverage floors (pytest + node --test)",
+        "README documents new_jobs and the failed-scrape rule"
+      ],
+      "plan": [
+        "history.py: _load ids + totals per date; snapshot_series(data_dir) -> [{date, total_jobs, new_jobs}] oldest first",
+        "snapshot_totals keeps its API (quality.py unchanged)",
+        "write_manifest uses snapshot_series",
+        "lib.js: rollingMean(values, window); chartGeometry(history, size, key='total_jobs')",
+        "app.js: svgChart(g, unit) shared by both panels; newAdsSeries -> chart",
+        "Tests: history zero-day/first-day rules, rolling mean edges, key param",
+        "Browser check on temp site copy with regenerated manifest; cross-check counts in Python"
+      ],
+      "dependencies": [
+        "feat-005"
+      ],
+      "status": "planned",
+      "evidence": []
     }
   ]
 }
