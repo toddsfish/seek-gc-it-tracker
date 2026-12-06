@@ -15,6 +15,7 @@ check "scrape.py compiles"   python3 -m py_compile scrape.py
 check "app.js syntax"        node --check app.js
 check "latest.json valid"    python3 -m json.tool data/latest.json /dev/null
 check "manifest.json valid"  python3 -m json.tool data/manifest.json /dev/null
+check "feature lifecycle"    python3 tools/check_features.py
 
 # Stale-asset guard: script tags must carry a ?v= cache-bust (see commit 05e784b).
 check "app.js cache-bust"    grep -qE 'src="app\.js\?v=[^"]+"' index.html

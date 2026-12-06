@@ -64,7 +64,7 @@ Flags: `--limit N`, `--no-descriptions`, `--out DIR`, `--delay SECONDS`.
 ## Test
 
 ```bash
-./init.sh                                  # syntax, JSON, cache-bust, unit tests (100% coverage floor)
+./init.sh                                  # syntax, JSON, feature lifecycle, cache-bust, unit tests (100% coverage floor)
 uv run --no-project --with-requirements requirements-dev.txt pre-commit install   # once per clone
 ```
 
