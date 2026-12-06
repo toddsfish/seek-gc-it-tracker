@@ -1,6 +1,6 @@
 "use strict";
-const esc = s => (s==null?"":String(s)).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
-const fdate = s => { if(!s) return ""; const d=new Date(s); return isNaN(d)?"":d.toISOString().slice(0,10); };
+// Pure logic lives in lib.js (unit tested); this file is DOM + fetch only.
+const { esc, fdate, prevDate, idSet, filterJobs, sortJobs, summary, workTypes } = TrackerLib;
 // Descriptions are attacker-controlled HTML (from job advertisers). Sanitize
 // with DOMPurify before inserting into the DOM to prevent stored XSS.
 const clean = html => html ? DOMPurify.sanitize(html, {ALLOW_DATA_ATTR:false}) : "<em>no description</em>";
@@ -26,15 +26,14 @@ async function computeDiff(){
   PREV_IDS = null; PREV_DATE = null;
   try{
     if(!MANIFEST || !DATA) return;
-    const cand = (MANIFEST.dates||[]).filter(d => d < DATA.date).sort().reverse();
-    if(!cand.length) return;                    // no earlier snapshot yet
-    PREV_DATE = cand[0];
+    PREV_DATE = prevDate(MANIFEST.dates, DATA.date);
+    if(!PREV_DATE) return;                      // no earlier snapshot yet
     const prev = await (await fetch(`data/${encodeURIComponent(PREV_DATE)}.json`,{cache:"no-store"})).json();
-    PREV_IDS = new Set((prev.jobs||[]).map(j => String(j.job_id)));
+    PREV_IDS = idSet(prev.jobs);
   }catch(e){ PREV_IDS = null; PREV_DATE = null; }
 }
 
-const isNew = j => !!(PREV_IDS && !PREV_IDS.has(String(j.job_id)));
+const isNew = j => TrackerLib.isNew(j, PREV_IDS);
 
 async function load(url="data/latest.json"){
   try{
@@ -53,8 +52,7 @@ function render(){
   $("meta").textContent = `${d.region} · ${d.date} · ${d.total_jobs} jobs`;
 
   // cards
-  const cos = new Set(d.jobs.map(j=>j.business_name).filter(Boolean)).size;
-  const withPay = d.jobs.filter(j=>j.pay_range).length;
+  const { employers: cos, withPay } = summary(d.jobs);
   $("cards").innerHTML = [["Jobs",d.total_jobs],["Employers",cos],
     ["Keywords",d.keywords.length],["With pay label",withPay]]
     .map(([l,n])=>`<div class="card"><div class="n">${esc(n)}</div><div class="l">${esc(l)}</div></div>`).join("");
@@ -69,7 +67,7 @@ function render(){
   $("kw").querySelectorAll(".t").forEach(el=>el.onclick=()=>{kwFilter=el.dataset.w;$("q").value="";renderTable();});
 
   // work type filter
-  const wts = [...new Set(d.jobs.map(j=>j.work_type).filter(Boolean))].sort();
+  const wts = workTypes(d.jobs);
   $("fwt").innerHTML = '<option value="">All work types</option>' +
     wts.map(w=>`<option value="${esc(w)}">${esc(w)}</option>`).join("");
 
@@ -79,18 +77,8 @@ function render(){
 function renderTable(){
   const term = $("q").value.toLowerCase();
   const wt = $("fwt").value;
-  const newOnly = $("newonly").checked && !!PREV_IDS;
-  let rows = DATA.jobs.filter(j=>{
-    if(newOnly && !isNew(j)) return false;
-    if(kwFilter && !(j.keywords||[]).includes(kwFilter)) return false;
-    if(wt && j.work_type!==wt) return false;
-    if(term){
-      const hay = (j.job_title+" "+j.business_name+" "+j.area+" "+(j.suburb||"")+" "+(j.keywords||[]).join(" ")).toLowerCase();
-      if(!hay.includes(term)) return false;
-    }
-    return true;
-  });
-  rows.sort((a,b)=>{let x=a[sortK]||"",y=b[sortK]||"";return x<y?-sortDir:x>y?sortDir:0;});
+  const rows = filterJobs(DATA.jobs, { term, kw: kwFilter, workType: wt, newOnly: $("newonly").checked, prevIds: PREV_IDS });
+  sortJobs(rows, sortK, sortDir);
 
   const totalNew = PREV_IDS ? DATA.jobs.filter(isNew).length : 0;
   const diffTxt = PREV_IDS

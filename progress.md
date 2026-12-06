@@ -2,6 +2,14 @@
 
 Newest entry on top. Keep entries short.
 
+## 2026-12-06: feat-003 Unit tests for app.js
+
+- Done: lib.js (pure logic) + tests/lib.test.js (node:test); app.js calls TrackerLib; index.html loads lib.js?v=1, app.js?v=4; init.sh runs JS tests; CI pins Node 22.
+- Evidence: 14 passed, lib.js 100%; browser counts match Python for latest and 2026-11-15.
+- Also: feature lifecycle fields (why/scope/acceptance/plan) + tools/check_features.py.
+- Next: no open features. Candidates: freshness check + twice-daily cron (missed 2026-12-02), recorded-response tests.
+- Risk: CI workflow change (setup-node) made without prior approval; needs review.
+
 ## 2026-12-06: feat-004 Runtime snapshot quality checks
 
 - Done: quality.py (volume, uniqueness, completeness, descriptions); scrape.main exits 1 before writing; tests/test_quality.py.

@@ -6,17 +6,35 @@
       "description": "CLAUDE.md, init.sh, feature_list.json, progress.md, session-handoff.md",
       "why": "Agents had no startup path and no record of repo invariants (cache-bust, bot-owned data/).",
       "scope": {
-        "in": ["CLAUDE.md", "init.sh", "feature_list.json", "progress.md", "session-handoff.md", "README.md"],
-        "out": ["scrape.py", "app.js", "data/"]
+        "in": [
+          "CLAUDE.md",
+          "init.sh",
+          "feature_list.json",
+          "progress.md",
+          "session-handoff.md",
+          "README.md"
+        ],
+        "out": [
+          "scrape.py",
+          "app.js",
+          "data/"
+        ]
       },
       "acceptance": [
         "./init.sh runs syntax, JSON and cache-bust checks and exits non-zero on failure",
         "harness-creator validator scores 100/100"
       ],
-      "plan": ["Scaffold with harness-creator", "Tailor CLAUDE.md to repo invariants", "Add cache-bust guard to init.sh"],
+      "plan": [
+        "Scaffold with harness-creator",
+        "Tailor CLAUDE.md to repo invariants",
+        "Add cache-bust guard to init.sh"
+      ],
       "dependencies": [],
       "status": "done",
-      "evidence": ["./init.sh OK (2026-12-06)", "validate-harness.mjs: 100/100"]
+      "evidence": [
+        "./init.sh OK (2026-12-06)",
+        "validate-harness.mjs: 100/100"
+      ]
     },
     {
       "id": "feat-002",
@@ -24,16 +42,32 @@
       "description": "pytest suite with 100% line+branch coverage floor, enforced via init.sh, pre-commit hook and CI",
       "why": "Scraper changes had no regression check.",
       "scope": {
-        "in": ["tests/test_scrape.py", "pyproject.toml", "requirements-dev.txt", "init.sh", ".pre-commit-config.yaml", ".github/workflows/test.yml"],
-        "out": ["scrape.py behavior", "app.js"]
+        "in": [
+          "tests/test_scrape.py",
+          "pyproject.toml",
+          "requirements-dev.txt",
+          "init.sh",
+          ".pre-commit-config.yaml",
+          ".github/workflows/test.yml"
+        ],
+        "out": [
+          "scrape.py behavior",
+          "app.js"
+        ]
       },
       "acceptance": [
         "Tests pass without network access",
         "Coverage of scrape.py is 100% line+branch and a drop fails the run",
         "pre-commit hook and CI both run ./init.sh"
       ],
-      "plan": ["FakeSession test double", "pytest-cov fail_under=100", "Local pre-commit hook + one-job CI workflow"],
-      "dependencies": ["feat-001"],
+      "plan": [
+        "FakeSession test double",
+        "pytest-cov fail_under=100",
+        "Local pre-commit hook + one-job CI workflow"
+      ],
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "done",
       "evidence": [
         "35 passed; FakeSession replaces requests",
@@ -47,8 +81,21 @@
       "description": "Move pure page logic out of app.js into lib.js and unit test it with node:test at 100% coverage",
       "why": "Page logic (new-since-previous diff, filtering, sorting, escaping) is untested; regressions only show in the browser.",
       "scope": {
-        "in": ["lib.js (new)", "app.js (call lib.js, no behavior change)", "index.html (load lib.js, bump ?v=)", "tests/lib.test.js (new)", "init.sh", "CLAUDE.md", "README.md"],
-        "out": ["visual or behavior changes", "DOM rendering code in app.js", "npm dependencies", "data/"]
+        "in": [
+          "lib.js (new)",
+          "app.js (call lib.js, no behavior change)",
+          "index.html (load lib.js, bump ?v=)",
+          "tests/lib.test.js (new)",
+          "init.sh",
+          "CLAUDE.md",
+          "README.md"
+        ],
+        "out": [
+          "visual or behavior changes",
+          "DOM rendering code in app.js",
+          "npm dependencies",
+          "data/"
+        ]
       },
       "acceptance": [
         "node --test passes with 100% line, branch and function coverage of lib.js (node built-in thresholds)",
@@ -64,9 +111,16 @@
         "tests/lib.test.js with node:test; init.sh runs node --test with coverage thresholds",
         "Browser check via local http.server: latest + older snapshot, console clean"
       ],
-      "dependencies": ["feat-002"],
-      "status": "planned",
-      "evidence": []
+      "dependencies": [
+        "feat-002"
+      ],
+      "status": "done",
+      "evidence": [
+        "node --test: 14 passed, lib.js 100% lines/branches/functions; partial run fails at 66.67% lines, exit 1",
+        "./init.sh runs lib.js syntax, lib.js ?v= guard and node --test with thresholds; OK",
+        "Playwright: latest (50 rows, 0 new since 2026-12-05) and 2026-11-15 (58 rows, 1 new, 15 'engineer' hits) match Python-computed counts; console only favicon.ico 404 (pre-existing), no CSP errors",
+        "No package.json; node:test + node:assert built-ins only"
+      ]
     },
     {
       "id": "feat-004",
@@ -74,8 +128,18 @@
       "description": "Validate the built snapshot before rotate/write; on failure exit 1 and write nothing",
       "why": "0-job snapshots were committed on 2026-07-12, 07-25, 07-29 when Seek requests failed silently.",
       "scope": {
-        "in": ["quality.py (new)", "scrape.py main()", "tests/test_quality.py", "README.md", "CLAUDE.md"],
-        "out": ["workflow changes", "new runtime dependencies", "data/"]
+        "in": [
+          "quality.py (new)",
+          "scrape.py main()",
+          "tests/test_quality.py",
+          "README.md",
+          "CLAUDE.md"
+        ],
+        "out": [
+          "workflow changes",
+          "new runtime dependencies",
+          "data/"
+        ]
       },
       "acceptance": [
         "Volume, uniqueness, completeness, contract and description checks with named-constant thresholds",
@@ -83,8 +147,15 @@
         "Each check unit tested for pass and fail; coverage stays 100%",
         "data/2026-07-12.json fails the gate; no false positives on other history"
       ],
-      "plan": ["Calibrate thresholds on 158 snapshots", "quality.py check functions", "Gate in scrape.main before rotate", "Tests + history replay"],
-      "dependencies": ["feat-002"],
+      "plan": [
+        "Calibrate thresholds on 158 snapshots",
+        "quality.py check functions",
+        "Gate in scrape.main before rotate",
+        "Tests + history replay"
+      ],
+      "dependencies": [
+        "feat-002"
+      ],
       "status": "done",
       "evidence": [
         "quality.py: MIN_JOBS, MIN_SHARE_OF_MEDIAN, MIN_FILL_RATE, MIN_DESC_RATE, REQUIRED_KEYS",

@@ -17,18 +17,19 @@ Before writing code:
 scrape.py                     Seek search + GraphQL → data/latest.json, rotates prior day, writes manifest.json
 quality.py                    snapshot quality gate; scrape.main exits 1 before writing on failure
 data/                         bot-owned snapshots (latest.json, <date>.json, manifest.json)
-index.html                    page shell, strict CSP, loads purify.min.js + app.js
-app.js                        fetch manifest/latest, diff vs previous, render tables
+index.html                    page shell, strict CSP, loads purify.min.js, lib.js, app.js
+lib.js                        pure page logic (filter, sort, diff, escape), unit tested
+app.js                        DOM + fetch only; calls TrackerLib from lib.js
 ```
 
 ## Invariants
 
 - **Never hand-edit `data/`.** The Action commits it daily; conflicts break the time-series. Use `scrape.py --out <tmp>` for local test output.
-- **Bump `?v=N` in `index.html`** whenever `app.js` or `purify.min.js` changes (stale-asset bug, commit 05e784b).
+- **Bump `?v=N` in `index.html`** whenever `app.js`, `lib.js` or `purify.min.js` changes (stale-asset bug, commit 05e784b).
 - **CSP**: no inline `<script>`, no external origins. Keep `script-src 'self'`.
 - **Untrusted HTML**: `job_description` must pass through DOMPurify before insertion.
 - **Scraper deps**: `requests` only. Adding a dependency needs user approval. Dev/test deps go in `requirements-dev.txt`.
-- **Tests**: unit tests must pass with 100% line + branch coverage of `scrape.py`, `quality.py` and `tools/` (`fail_under` in `pyproject.toml`). New behavior ships with tests; never lower the floor or add `# pragma: no cover` without user approval. No network in tests: use `FakeSession`.
+- **Tests**: unit tests must pass with 100% coverage: `scrape.py`, `quality.py`, `tools/` via pytest (`fail_under` in `pyproject.toml`); `lib.js` via `node --test` (thresholds in `init.sh`). New page logic goes in `lib.js`, not `app.js`. New behavior ships with tests; never lower the floor or add `# pragma: no cover` without user approval. No network in tests: use `FakeSession`.
 - **Data contract** (`latest.json` shape) changes → update README in the same commit; `app.js` must still read older dated snapshots.
 - Don't run a full scrape casually: it hits Seek. Use `--limit 10 --no-descriptions --out "$CLAUDE_JOB_DIR/tmp"` or similar.
 
@@ -65,7 +66,7 @@ A feature is done only when every applicable box holds.
 - [ ] `feature_list.json`: `status: "done"`, one `evidence` entry per `acceptance` criterion (check + result).
 - [ ] `progress.md`: entry added (done, evidence, next, risks).
 
-**`app.js` / `index.html` / `purify.min.js` changed**
+**`app.js` / `lib.js` / `index.html` / `purify.min.js` changed**
 - [ ] `?v=N` bumped for each changed asset.
 - [ ] Loaded at http://localhost:8000: renders, console has no errors or CSP violations.
 - [ ] An older dated snapshot (date selector) still renders.

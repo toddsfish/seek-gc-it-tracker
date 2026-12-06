@@ -64,11 +64,11 @@ Flags: `--limit N`, `--no-descriptions`, `--out DIR`, `--delay SECONDS`.
 ## Test
 
 ```bash
-./init.sh                                  # syntax, JSON, feature lifecycle, cache-bust, unit tests (100% coverage floor)
+./init.sh                                  # syntax, JSON, feature lifecycle, cache-bust, pytest + node --test (100% coverage floors)
 uv run --no-project --with-requirements requirements-dev.txt pre-commit install   # once per clone
 ```
 
-Dev deps (`requirements-dev.txt`): `pytest>=8,<9`, `pytest-cov>=5,<7`, `pre-commit>=3,<5`.
+Dev deps (`requirements-dev.txt`): `pytest>=8,<9`, `pytest-cov>=5,<7`, `pre-commit>=3,<5`. JS tests: Node `>=22.8`, no npm deps.
 CI (`.github/workflows/test.yml`) runs `./init.sh` on PRs and non-data pushes to `main`.
 Agent workflow: `CLAUDE.md`.
 
