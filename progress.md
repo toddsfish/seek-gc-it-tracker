@@ -2,6 +2,12 @@
 
 Newest entry on top. Keep entries short.
 
+## 2026-12-07: feat-008 Hide isolated zero days
+
+- Done: lib.dropZeroAnomalies; open jobs chart uses it; lib.js?v=5, app.js?v=8.
+- Evidence: live data → 156 of 159 points, the 3 failed-scrape days hidden; 27 JS + 80 Python tests, 100%.
+- Open: feat-007 (manifest rebuild without scraping) logged, not started.
+
 ## 2026-12-06: feat-006 New ads per day
 
 - Done: history.snapshot_series (new_jobs); manifest history gains new_jobs; lib.rollingMean/newAdsSeries, chartGeometry key; app.js shared svgChart + second panel; lib.js?v=4, app.js?v=7.

@@ -117,6 +117,20 @@
     return { width, height, pad, points, path, yTicks, xLabels };
   };
 
+  // Drop isolated 0-job days (failed scrapes, e.g. 2026-07-12): a 0 whose every
+  // neighbour is non-zero. Runs of 2+ zeros are kept as a possible real reading.
+  // e.g. totals [62, 0, 60] → [62, 60]; [5, 0, 0, 4] unchanged. Display only.
+  const dropZeroAnomalies = history => {
+    const pts = (history || [])
+      .filter(h => h && Number.isFinite(h.total_jobs))
+      .sort((a, b) => (a.date < b.date ? -1 : 1));
+    return pts.filter((h, i) => {
+      if (h.total_jobs !== 0) { return true; }
+      const neighbours = [pts[i - 1], pts[i + 1]].filter(Boolean);
+      return neighbours.some(n => n.total_jobs === 0);
+    });
+  };
+
   // --- New ads per day: daily counts smoothed by a trailing rolling mean ---
   const NEW_ADS_WINDOW = 7;
 
@@ -135,7 +149,7 @@
   };
 
   const lib = { esc, fdate, prevDate, idSet, isNew, filterJobs, sortJobs, summary, workTypes, chartGeometry,
-    rollingMean, newAdsSeries };
+    rollingMean, newAdsSeries, dropZeroAnomalies };
   root.TrackerLib = lib;
   if (typeof module === "object") { module.exports = lib; }
 })(globalThis);

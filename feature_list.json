@@ -256,6 +256,76 @@
         "./init.sh OK: node --test 23 passed (lib.js 100%), pytest 80 passed (100% line+branch)",
         "README manifest example + new_jobs/null/failed-scrape rule documented"
       ]
+    },
+    {
+      "id": "feat-007",
+      "type": "bug",
+      "name": "Charts don't render on the live page",
+      "description": "After PR #1 merged, both chart panels on https://toddsfish.github.io/seek-gc-it-tracker/ show 'History appears after the next scrape.' instead of charts",
+      "why": "Live manifest.json (latest 2026-12-06) has no history field: only a full Seek scrape rewrites the manifest, so any manifest schema change ships dark until the next scheduled run (often hours late). Observed 2026-12-07 00:19 UTC via Playwright: lib.js?v=4 and app.js?v=7 loaded, table 50 rows, no JS errors (favicon.ico 404 only).",
+      "scope": {
+        "in": [
+          "scrape.py: rebuild manifest from existing data/ without scraping (e.g. --manifest-only)",
+          ".github/workflows/scrape.yml: workflow_dispatch input to run the rebuild as the bot (needs user approval)",
+          "tests, README, CLAUDE.md"
+        ],
+        "out": [
+          "hand-editing data/",
+          "chart rendering changes (rendering verified working on a regenerated manifest)",
+          "scrape schedule changes"
+        ]
+      },
+      "acceptance": [
+        "Live page renders both charts from existing snapshots without waiting for a scheduled scrape",
+        "manifest.json can be rebuilt from data/ with no Seek requests, committed by the Action (not by hand)",
+        "All tests pass: ./init.sh OK with 100% coverage floors"
+      ],
+      "plan": [],
+      "dependencies": [
+        "feat-006"
+      ],
+      "status": "not-started",
+      "evidence": []
+    },
+    {
+      "id": "feat-008",
+      "name": "Hide isolated zero days on the open jobs chart",
+      "description": "Exclude a 0-job day from the open jobs chart when no neighbouring day is also 0 (failed scrape, not a real reading)",
+      "why": "Failed scrapes on 2026-07-12, 07-25, 07-29 recorded 0 jobs; they plot as drops to 0 and distort the trend.",
+      "scope": {
+        "in": [
+          "lib.js: dropZeroAnomalies(history)",
+          "app.js: open jobs chart uses it; index.html ?v= bump",
+          "tests/lib.test.js, README"
+        ],
+        "out": [
+          "editing data/ or manifest.json (record stays faithful)",
+          "new ads chart (already skips failed scrapes via null new_jobs)",
+          "quality gate thresholds"
+        ]
+      },
+      "acceptance": [
+        "A 0-job day whose neighbours (previous/next in the series) are non-zero is not plotted; 2+ consecutive zeros are kept",
+        "Live data: 2026-07-12, 07-25, 07-29 absent from the open jobs chart; all other 156 days plotted",
+        "All tests pass: ./init.sh OK with 100% coverage floors",
+        "README documents the display rule"
+      ],
+      "plan": [
+        "lib.js dropZeroAnomalies: keep point unless total_jobs === 0 and every existing neighbour is > 0",
+        "app.js renderHistory: chartGeometry(dropZeroAnomalies(history), ...)",
+        "Tests: isolated middle zero, edge zeros, consecutive zeros, all zeros, empty/undefined",
+        "Browser check against current live data (temp copy); cross-check plotted dates"
+      ],
+      "dependencies": [
+        "feat-005"
+      ],
+      "status": "done",
+      "evidence": [
+        "tests/lib.test.js: isolated middle/edge zeros removed; [5,0,0,4] and [0,0] kept; sort + invalid entries handled",
+        "Playwright with live manifest (159 days): open jobs chart 156 points, none for 2026-07-12/07-25/07-29, no '0 jobs' tooltip; new ads chart unchanged (155)",
+        "./init.sh OK: node --test 27 passed (lib.js 100%), pytest 80 passed (100%)",
+        "README: display rule documented; manifest.json unchanged"
+      ]
     }
   ]
 }
