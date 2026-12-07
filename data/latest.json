@@ -1,368 +1,348 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-06T11:21:28.487353+10:00",
-  "total_jobs": 50,
+  "scraped_at": "2026-12-07T10:27:59.085034+10:00",
+  "total_jobs": 45,
   "keywords": [
     {
       "term": "engineer",
-      "count": 16,
-      "share": 0.32
+      "count": 14,
+      "share": 0.3111
     },
     {
       "term": "it",
-      "count": 12,
-      "share": 0.24
+      "count": 11,
+      "share": 0.2444
     },
     {
       "term": "systems",
       "count": 8,
-      "share": 0.16
+      "share": 0.1778
     },
     {
       "term": "support",
       "count": 8,
-      "share": 0.16
+      "share": 0.1778
     },
     {
       "term": "analyst",
       "count": 6,
-      "share": 0.12
+      "share": 0.1333
     },
     {
       "term": "software",
       "count": 6,
-      "share": 0.12
+      "share": 0.1333
     },
     {
       "term": "developer",
       "count": 5,
-      "share": 0.1
-    },
-    {
-      "term": "business",
-      "count": 4,
-      "share": 0.08
+      "share": 0.1111
     },
     {
       "term": "data",
       "count": 4,
-      "share": 0.08
+      "share": 0.0889
+    },
+    {
+      "term": "business",
+      "count": 3,
+      "share": 0.0667
     },
     {
       "term": "officer",
       "count": 3,
-      "share": 0.06
+      "share": 0.0667
     },
     {
       "term": "technician",
       "count": 3,
-      "share": 0.06
+      "share": 0.0667
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.06
-    },
-    {
-      "term": "administrator",
-      "count": 3,
-      "share": 0.06
+      "share": 0.0667
     },
     {
       "term": "security",
       "count": 3,
-      "share": 0.06
-    },
-    {
-      "term": "technology",
-      "count": 2,
-      "share": 0.04
+      "share": 0.0667
     },
     {
       "term": "architect",
       "count": 2,
-      "share": 0.04
+      "share": 0.0444
     },
     {
       "term": "solutions",
       "count": 2,
-      "share": 0.04
-    },
-    {
-      "term": "field",
-      "count": 2,
-      "share": 0.04
+      "share": 0.0444
     },
     {
       "term": "service",
       "count": 2,
-      "share": 0.04
+      "share": 0.0444
     },
     {
       "term": "desk",
       "count": 2,
-      "share": 0.04
+      "share": 0.0444
     },
     {
-      "term": "infrastructure",
+      "term": "administrator",
       "count": 2,
-      "share": 0.04
-    },
-    {
-      "term": "digital",
-      "count": 2,
-      "share": 0.04
+      "share": 0.0444
     },
     {
       "term": "cyber",
       "count": 2,
-      "share": 0.04
+      "share": 0.0444
     },
     {
       "term": "automation",
       "count": 2,
-      "share": 0.04
+      "share": 0.0444
+    },
+    {
+      "term": "technology",
+      "count": 1,
+      "share": 0.0222
     },
     {
       "term": "transformation",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "insights",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "clinical",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "application",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "stack",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "engineering",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "helpdesk",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
+    },
+    {
+      "term": "field",
+      "count": 1,
+      "share": 0.0222
     },
     {
       "term": "photocopier",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "pos",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "desktop",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "dispatch",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "demand",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "request",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "ict",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "intelligence",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
+    },
+    {
+      "term": "infrastructure",
+      "count": 1,
+      "share": 0.0222
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "pmo",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "coordinator",
       "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "partner",
-      "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "overnight",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "forensic",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "investigator",
-      "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "development",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "course",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "coach",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
+    },
+    {
+      "term": "overnight",
+      "count": 1,
+      "share": 0.0222
+    },
+    {
+      "term": "digital",
+      "count": 1,
+      "share": 0.0222
+    },
+    {
+      "term": "forensic",
+      "count": 1,
+      "share": 0.0222
+    },
+    {
+      "term": "investigator",
+      "count": 1,
+      "share": 0.0222
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "microsoft",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "scenic",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "rim",
-      "count": 1,
-      "share": 0.02
-    },
-    {
-      "term": "product",
-      "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "commerce",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.02
+      "share": 0.0222
     }
   ],
   "jobs": [
@@ -650,25 +630,6 @@
       ]
     },
     {
-      "job_id": "96135767",
-      "job_title": "Digital Business Partner",
-      "business_name": "City of Gold Coast",
-      "work_type": "Full time",
-      "job_type": "Programme & Project Management",
-      "pay_range": "",
-      "area": "Bundall, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/96135767",
-      "advertiser_id": "16652581",
-      "posted_date": "2026-11-26T02:34:39Z",
-      "job_description": "<ul> <li><strong>Full Time I 9 Day Fortnight I 36 Hours per week </strong></li> <li><strong>Salary: $111,401 to $117,924 per annum + superannuation </strong></li> <li> <strong>Position Brief</strong> - <a href=\"https://applynow.net.au/jobs/COG2325/assets/32986015\">Digital Business Partner</a> </li> </ul><p> </p><p> <strong>About the team</strong></p><p>The Chief Technology Office connects the City’s business needs with its digital and technology capabilities. The team works with leaders across the organisation, IT Architects, product teams and service teams to support technology planning, digital adoption and informed investment decisions. </p><p> </p><p><strong>About the role </strong></p><p>As a Digital Business Partner, you will build trusted relationships with senior leaders and develop a strong understanding of their business priorities, challenges and digital ambitions. <br>You will turn these insights into clear technology needs, contribute to future roadmaps and connect business areas with the right technology specialists. </p><p>This is a strategic business-facing role, rather than a traditional technology delivery position. <br>In this role, you will: </p><ul> <li>Act as a strategic liaison role between the department executives and technology functions, supporting the Chief Technology Office </li> <li>Build trusted relationships with executives, senior leaders and functional teams. </li> <li>Identify and shape early-stage concepts that support business needs and contribute to technology roadmaps. </li> <li>Work with IT Architects, product teams and service teams to connect business priorities with technology direction. </li> <li>Translate business insights into actionable technology insights. <br>Help business areas understand how enterprise platforms and services can support their goals. </li> <li>Support digital adoption by identifying capability gaps and coordinating suitable support. </li> <li>Maintain accurate records of stakeholder interactions, priorities and decisions using a customer relationship management or stakeholder engagement platform. </li> </ul><p> </p><p><strong>We’re looking for people who have: </strong></p><ul> <li>Experience in business relationship management, enterprise partnering, digital strategy or a similar position within a large or complex organisation. </li> <li>Strong business acumen and experience working with executives and senior leaders. </li> <li>The ability to build trust, influence decisions and communicate technical concepts in clear, clear, business-focused language. </li> <li>Experience facilitating business discovery sessions and contributing to digital or technology roadmaps. </li> <li>The ability to translate business priorities, challenges and opportunities into practical technology insights. </li> <li>Experience working across architecture, product, technology and service teams.</li> <li>Strong presentation, facilitation, documentation and organisational skills. </li> <li>The ability to manage competing priorities and deadlines. </li> <li>A Bachelor Degree in Information Technology, or at least five years’ demonstrated experience. </li> <li>managing and supporting the operational delivery of complex, business-critical applications. </li> </ul><p> </p><p>If you can build strong partnerships between business and technology and turn business direction into practical technology outcomes, we would like to hear from you. </p><p> </p><p><strong>Be part of shaping the Gold Coast’s future </strong></p><p>The Gold Coast is inspired by lifestyle and driven by opportunity. We are the second largest Council in Australia. </p><p>We care about being the most flexible government organisation in Australia. We have a range of benefits to help you create the right balance: </p><ul> <li>9-day fortnight </li> </ul><ul> <li>Flexible work arrangements to suit your lifestyle, including hybrid/work from home options, flexible working hours and locations </li> </ul><ul> <li>Personal and professional development courses </li> </ul><ul> <li>Access to 350+ fitness facilities through Fitness Passport </li> </ul><ul> <li>4 free confidential counselling sessions a year for you or an immediate family member </li> </ul><ul> <li>1 free nutritionist and financial advice session per year </li> </ul><p> </p><p>We pride ourselves on our shared mission of being a high-performing, customer-focused organisation which delivers value-for-money services to the community. </p><p> </p><p><strong>How to apply</strong></p><p>To submit your application, please click apply now and complete the application form. You will be required to upload your resume and a cover letter (no more than two pages) outlining how your skills, experience and personal attributes will enable you to be successful in this role. Please note that you may also be asked to provide relevant qualifications, where applicable.</p><p>Contact Person: Joana Al-Kassar </p><p>Contact Email:<a href=\"mailto:Jalkassar@goldcoast.qld.gov.au\">Jalkassar@goldcoast.qld.gov.au</a> </p><p>Closing Date: Sunday 6th of December 2026/11:59pm AEDT </p><p> </p><p>Our selection process may include a one-way video interview via Criteria, a face-to-face or virtual interview via Microsoft Teams, reference checks via Xref and additional checks including police checks, employment history checks, qualification checks, pre-employment medical reviews and drug and alcohol testing. </p><p>We’re committed to creating a diverse workplace and inclusive culture. We take pride in people who align with our high-performance principles. We believe that the diverse makeup of our workforce reflects the community we serve. We welcome applications from people of all backgrounds, experiences and identities, and encourage candidates to discuss any support or adjustments they may need throughout the recruitment process.</p>",
-      "keywords": [
-        "digital",
-        "business",
-        "partner"
-      ]
-    },
-    {
       "job_id": "96117106",
       "job_title": "Senior Digital Forensic Investigator",
       "business_name": "Solis Security",
@@ -819,7 +780,7 @@
       "url": "https://www.seek.com.au/job/96054406",
       "advertiser_id": "31306129",
       "posted_date": "2026-11-23T04:54:56Z",
-      "job_description": "<p><strong>ABOUT US</strong>&nbsp;</p><p>At Alpha Car Hire, we’re passionate about making road experiences easy and affordable through quality vehicles and exceptional customer service. As one of Australia’s leading independent car hire companies, we rely on connected systems to support our branch network. When those systems work well, our teams spend less time checking records or repeating tasks and more time looking after customers.&nbsp;</p><p><br></p><p><strong>ABOUT THE OPPORTUNITY</strong>&nbsp;</p><p>We’re seeking a senior&nbsp;Systems Integration Engineer (AI &amp; Automation)&nbsp;to take ownership of the systems, integrations and automations our branch and head office teams use every day. You’ll lead a small team of developers who report directly to you, while spending most of your time on hands-on development. This is a permanent, full-time hybrid role based at our modern office in Robina on the Gold Coast.</p><p>Your first priority will be to understand what’s already running, keep it reliable and improve it where it matters most. That might mean tracing a missing update across two systems, restoring the data and fixing the cause, or working alongside a branch team to automate a manual check and measure how much time it saves.</p><p>As a member of the senior leadership team (SLT), you’ll work directly with the CEO and functional leaders to decide where technology investment will have the greatest impact. You’ll have the autonomy to recommend what to improve, what to build and what can wait, balancing new initiatives with the security and reliability of live services.&nbsp;</p><p><br></p><p><strong>KEY RESPONSIBILITIES</strong>&nbsp;</p><ul><li><p>Monitor existing automations, investigate failures and prevent recurring issues. Work with teams to trial AI where it could reduce rework or improve decisions, measure the results and agree where human review is needed.</p></li><li><p>Maintain and enhance Alpha’s internal software, APIs and integrations. Trace faults across applications and external platforms, verify fixes in production and document changes so others can support them.</p></li><li><p>Own the reliability and security of cloud infrastructure and data services. Manage access and credentials, test backups and recovery procedures, and lead the response when a critical service is disrupted.</p></li><li><p>Keep operational and financial data accurate and timely. Use logs, SQL and reconciliation checks to find missing or duplicated records and correct the problem at its source.</p></li><li><p>Lead technical delivery by writing, reviewing and releasing software alongside your team. Use approved AI tools, set engineering standards and manage the team’s day-to-day priorities. Coach developers through code reviews and regular feedback, and bring in specialist providers where needed.</p></li><li><p>Shape the technology and AI roadmap with the CEO and SLT. Challenge assumptions, explain costs and risks, and report on delivery progress and whether each investment achieved its intended benefit.</p></li><li><p>Partner with branch and head office teams to understand how work gets done. Involve users in testing, support them through rollout and use their feedback to prioritise the next improvement.</p></li></ul><p><br></p><p><strong>QUALIFICATIONS &amp; EXPERIENCE</strong>&nbsp;</p><ul><li><p>Substantial hands-on software development experience, with examples of applications you’ve maintained and improved after they went live.</p></li><li><p>Strong JavaScript or TypeScript and Node.js skills, including experience connecting internal and third-party systems through REST APIs, webhooks and scheduled jobs. Experience with Next.js or React is also valuable.</p></li><li><p>Strong SQL skills in SQL Server or PostgreSQL, including investigating failed data transfers, reconciling records and checking that reports reflect the underlying data.</p></li><li><p>Practical experience supporting Azure-hosted applications and using Git, Docker and Azure DevOps pipelines to test, deploy and verify releases.</p></li><li><p>Experience using AI-assisted development tools in your own coding, with the judgement to review and test their output. Experience integrating AI services into business workflows is highly regarded.</p></li><li><p>Sound judgement around access, security, backups and recovery, and experience diagnosing incidents across connected services.</p></li><li><p>The ability to lead and develop a small team, coordinate external providers, explain technical choices to business leaders and show how your work improved a business outcome.</p></li><li><p>Graphic design skills, including the ability to create clear, engaging visuals for internal tools and communications, are desirable.</p></li></ul><p><br></p><p><strong>WHY ALPHA</strong>&nbsp;</p><p>You’ll work directly with the people who use the software and the leaders who decide what gets funded. You can raise a recurring problem with the CEO, recommend a practical fix and stay involved long enough to see whether it worked.&nbsp;</p><ul><li><p>Hybrid work with time at home and in our modern Robina office.&nbsp;</p></li><li><p>Company-paid accounts for approved AI tools and the opportunity to apply them to real business problems.&nbsp;</p></li><li><p>Access to our Employee Assistance Program (EAP).&nbsp;</p></li><li><p>Car hire discounts for you, your friends and your family.&nbsp;</p></li></ul><p>If you enjoy working out why systems fail, writing software that makes someone’s day easier and having a say in what gets built next, we’d love to hear from you! Apply through SEEK with your Cover Letter &amp; CV.&nbsp;</p>",
+      "job_description": "<p><strong>ABOUT US</strong>&nbsp;</p><p>At Alpha Car Hire, we’re passionate about making road experiences easy and affordable through quality vehicles and exceptional customer service. As one of Australia’s leading independent car hire companies, we rely on connected systems to support our branch network. When those systems work well, our teams spend less time checking records or repeating tasks and more time looking after customers.&nbsp;</p><p><br></p><p><strong>ABOUT THE OPPORTUNITY</strong>&nbsp;</p><p>We’re seeking a senior&nbsp;Systems Integration Engineer (AI &amp; Automation)&nbsp;to take ownership of the systems, integrations and automations our branch and head office teams use every day. You’ll lead a small team of developers who report directly to you, while spending most of your time on hands-on development. This is a permanent, full-time hybrid role based at our modern office in Robina on the Gold Coast.</p><p>Your first priority will be to understand what’s already running, keep it reliable and improve it where it matters most. That might mean tracing a missing update across two systems, restoring the data and fixing the cause, or working alongside a branch team to automate a manual check and measure how much time it saves.</p><p>As a member of the senior leadership team (SLT), you’ll work directly with the CEO and functional leaders to decide where technology investment will have the greatest impact. You’ll have the autonomy to recommend what to improve, what to build and what can wait, balancing new initiatives with the security and reliability of live services.&nbsp;</p><p><br></p><p><strong>KEY RESPONSIBILITIES</strong>&nbsp;</p><ul><li><p>Monitor existing automations, investigate failures and prevent recurring issues. Work with teams to trial AI where it could reduce rework or improve decisions, measure the results and agree where human review is needed.</p></li><li><p>Maintain and enhance Alpha’s internal software, APIs and integrations. Trace faults across applications and external platforms, verify fixes in production and document changes so others can support them.</p></li><li><p>Own the reliability and security of cloud infrastructure and data services. Manage access and credentials, test backups and recovery procedures, and lead the response when a critical service is disrupted.</p></li><li><p>Keep operational and financial data accurate and timely. Use logs, SQL and reconciliation checks to find missing or duplicated records and correct the problem at its source.</p></li><li><p>Lead technical delivery by writing, reviewing and releasing software alongside your team. Use approved AI tools, set engineering standards and manage the team’s day-to-day priorities. Coach developers through code reviews and regular feedback, and bring in specialist providers where needed.</p></li><li><p>Shape the technology and AI roadmap with the CEO and SLT. Challenge assumptions, explain costs and risks, and report on delivery progress and whether each investment achieved its intended benefit.</p></li><li><p>Partner with branch and head office teams to understand how work gets done. Involve users in testing, support them through rollout and use their feedback to prioritise the next improvement.</p></li></ul><p><br></p><p><strong>QUALIFICATIONS &amp; EXPERIENCE</strong>&nbsp;</p><ul><li><p>Substantial hands-on software development experience, with examples of applications you’ve maintained and improved after they went live.</p></li><li><p>Must have strong JavaScript or TypeScript, Node.js skills and Next.js, including experience connecting internal and third-party systems through REST APIs, webhooks and scheduled jobs. Experience with React is also valuable.</p></li><li><p>Strong SQL skills in SQL Server or PostgreSQL, including investigating failed data transfers, reconciling records and checking that reports reflect the underlying data.</p></li><li><p>Practical experience supporting Azure-hosted applications and using Git, Docker and Azure DevOps pipelines to test, deploy and verify releases.</p></li><li><p>Experience using AI-assisted development tools in your own coding, with the judgement to review and test their output. Experience integrating AI services into business workflows is highly regarded.</p></li><li><p>Sound judgement around access, security, backups and recovery, and experience diagnosing incidents across connected services.</p></li><li><p>The ability to lead and develop a small team, coordinate external providers, explain technical choices to business leaders and show how your work improved a business outcome.</p></li><li><p>Graphic design skills, including the ability to create clear, engaging visuals for internal tools and communications, are desirable.</p></li></ul><p><br></p><p><strong>WHY ALPHA</strong>&nbsp;</p><p>You’ll work directly with the people who use the software and the leaders who decide what gets funded. You can raise a recurring problem with the CEO, recommend a practical fix and stay involved long enough to see whether it worked.&nbsp;</p><ul><li><p>Hybrid work with time at home and in our modern Robina office.&nbsp;</p></li><li><p>Company-paid accounts for approved AI tools and the opportunity to apply them to real business problems.&nbsp;</p></li><li><p>Access to our Employee Assistance Program (EAP).&nbsp;</p></li><li><p>Car hire discounts for you, your friends and your family.&nbsp;</p></li></ul><p>If you enjoy working out why systems fail, writing software that makes someone’s day easier and having a say in what gets built next, we’d love to hear from you! Apply through SEEK with your Cover Letter &amp; CV.&nbsp;</p>",
       "keywords": [
         "systems",
         "integration",
@@ -1185,7 +1146,7 @@
       ]
     },
     {
-      "job_id": "95927738",
+      "job_id": "96319516",
       "job_title": "IT Service Desk Analyst",
       "business_name": "Stratco",
       "work_type": "Full time",
@@ -1193,7 +1154,7 @@
       "pay_range": "",
       "area": "Ormeau, Gold Coast QLD",
       "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95927738",
+      "url": "https://www.seek.com.au/job/96319516",
       "advertiser_id": "31313862",
       "posted_date": "2026-11-10T05:05:02Z",
       "job_description": "<ul>\n<li><strong>Supportive team that values initiative and collaboration </strong></li>\n<li><strong>A culture that recognises great work</strong></li>\n<li><strong>Ongoing career opportunities</strong></li>\n</ul>\n<p>When technology works, nobody notices. When it doesn't, you're the person everyone wants on speed dial.</p>\n<p>We're looking for an IT Service Desk Analyst who thrives on solving problems, delivering exceptional customer experiences, and keeping people productive when technology gets in the way. You'll be the trusted first point of contact for our users, turning frustrations into solutions and ensuring every interaction leaves a positive impression.</p>\n<p>This isn't just about resetting passwords and logging tickets. It's about being the face of IT, building trust, and making a genuine impact across Stratco.</p>\n<p>Stratco is an Australian-owned innovator, manufacturer, and marketer of quality building and renovation solutions. With sophisticated manufacturing facilities, retail stores, and professional trade representation throughout Australia and New Zealand, Stratco has supplied a comprehensive range of products to the building and construction industries, and home improvement and DIY markets for over 75 years.</p>\n<p>Your broader responsibilities will include:</p>\n<ul>\n<li>Manage and resolve helpdesk requests in a timely and effective manner</li>\n<li>Troubleshooting network, hardware, software, printer, mobile devices, etc. issues</li>\n<li>Maintain asset records and relevant documentation</li>\n<li>Provide high level support to various industry and custom applications</li>\n<li>Understanding of change, problem and release management principles&nbsp;</li>\n<li>Develop checklists for typical problems, recommend procedure &amp; controls for prevention</li>\n<li>Provide end user support to all Stratco sites nationally and internationally, some travel may be required</li>\n<li>Collaborate with team members, other business areas and projects as required</li>\n<li>Strict adherence to our critical safety rules &amp; contributing to a safe working environment</li>\n</ul>\n<p><strong>The individual</strong></p>\n<p>We're on the lookout for a \"can do\", customer focused individual that can demonstrate:&nbsp;</p>\n<ul>\n<li>Experience in an IT Service Desk, Helpdesk, Desktop Support, or similar technical support role.</li>\n<li>Applicable qualifications in an IT related discipline</li>\n<li>A passion to deliver outstanding customer service with the ability to build and support professional working relationships at all levels</li>\n<li>Highly developed time management, problem-solving and communication skills</li>\n<li>Experience configuring, administering Microsoft 365, Microsoft Server products including Active Directory and Exchange</li>\n<li>Knowledge of WAN/LAN, IP Networking, DHCP/DNS and general network principals</li>\n<li>Knowledge of Windows desktop, Windows server environments including current and previous generations</li>\n<li>ITIL certification desirable</li>\n</ul>\n<p><strong>Life at Stratco includes</strong>&nbsp;<br>Holistic Wellness &amp; Mental Health Support | 24/7 EAP to team members &amp; family&nbsp;|&nbsp;Flexible Working Arrangements |&nbsp;Team Member Discounts&nbsp;|&nbsp;Professional Development &amp; Career Growth | Competitive Remuneration |&nbsp;Positive Workplace Culture &amp; Inclusion&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;<br><strong>Our EVP&nbsp;</strong><br>At Stratco, manufacturing is our foundation, but our people are our future. We empower our team to grow and succeed, within an inclusive and collaborative environment, where every individual matters, and innovation thrives. We are committed to offering fulfilling and rewarding career paths, ongoing learning and development, and recognition for outstanding service. Join us and build the future&nbsp;you’ve&nbsp;always envisaged, while redefining outdoor living and improving the lifestyles of our customers.&nbsp;<br>We’re&nbsp;committed to fostering a workplace where&nbsp;everyone&nbsp;can thrive, understanding that careers evolve&nbsp;alongside&nbsp;life. Whether&nbsp;you’re&nbsp;advancing, reskilling, caregiving, or&nbsp;redefining&nbsp;you next&nbsp;chapter, at Stratco, we build roles that grow with you.&nbsp;</p>\n<p><br>At Stratco, Safety is paramount, and we take every measure to ensure our team members&nbsp;‘Return Home Safe’.&nbsp;<br>&nbsp;<br>To see more information about Stratco &amp; our careers please visit –&nbsp;stratco.com.au/careers&nbsp;</p>",
@@ -1242,80 +1203,6 @@
       "keywords": [
         "application",
         "developer"
-      ]
-    },
-    {
-      "job_id": "95745460",
-      "job_title": "Senior Field Engineer (Level 3)",
-      "business_name": "Acworth Recruitment",
-      "work_type": "Full time",
-      "job_type": "Networks & Systems Administration",
-      "pay_range": "",
-      "area": "Burleigh Heads, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95745460",
-      "advertiser_id": "36752432",
-      "posted_date": "2026-11-06T07:32:22Z",
-      "job_description": "<p><strong>About Ozdoc Solutions</strong></p><p>Ozdoc Solutions Partnership is Australia’s premier Medical IT provider, delivering customised technology solutions to meet the needs of today's demanding healthcare industry.</p><p><br></p><p>We design and implement the best combination of on-premise, hybrid and complete cloud systems, incorporating hardware, software and state-of-the-art digital solutions.</p><p><br></p><p>We are committed to excellence, growth, integrity and innovation, while always striving to be as human as possible — after all, our clients and our team are at the heart of everything we do.</p><p><br></p><p><strong>“We care for technology so you can care for people.”</strong></p><p><br></p><p><strong>About the Role</strong></p><p>We are on the hunt for the next great team member. &nbsp;</p><p><br></p><p>We’re looking for a super driven <strong>Senior Field Engineer</strong> ready for a change. You'll be a key asset to our Professional Services team and hands on with senior onsite and project work - covering exceptional service delivery of projects ranging from onsite server solutions, hosted server solutions, core networks, security services, modality, and advanced desktop deployments, you name it plus more.</p><p><br></p><p>We are looking for a candidate with extremely strong technical and customer service skills that wants to be challenged. This is a role with potential growth, a role where you will be pushed for delivery deadlines, held accountable and challenged on a day-to-day basis. A role that will require dedication and after-hours work to succeed, a role that will be ultimately rewarding for the right person.</p><p><br></p><p>You'll need a great can-do attitude, and love working directly with clients…..along with diligence, enthusiasm, willingness to go the extra mile, and desire to contribute to a team of professionals.</p><p><br></p><p>Show your skill and there is plenty of opportunity to move quickly and grow within our team!</p><p><br></p><p><strong>What Qualities are we looking for?&nbsp;&nbsp;</strong></p><ul><li><p>Exceptional skills in dealing with people</p></li><li><p>A positive and friendly attitude</p></li><li><p>Passionate about identifying and solving client issues</p></li><li><p>A creative approach in solving problems</p></li><li><p>Someone that takes ownership to completion</p></li><li><p>Most of all, a team player and willingness to help people grow.</p></li></ul><p><br></p><p><strong>What’s on Offer</strong></p><ul><li><p>A commencing salary of $85-$100K plus superannuation and a <strong>fully maintained company vehicle with private use</strong> included will be offered dependant on qualifications and experience (a higher salary may be offered to an <strong>exceptional </strong>candidate).</p></li><li><p>Additional after hours renumeration on top of base salary.</p></li></ul><ul><li><p>Proactive and supportive work environment</p></li><li><p>Up-to-date technology and equipment</p></li><li><p>Challenging work where you're always learning</p></li><li><p>Burleigh Heads location — work close to home</p></li><li><p>Flexible work options</p></li><li><p>Salary sacrifice plans</p></li><li><p>Employee referral program</p></li><li><p>Peer bonus program</p></li><li><p>Birthday gift voucher and the day off — yes, we don't work birthdays at Ozdoc !</p></li><li><p>Quarterly team-building events</p></li><li><p>Monthly team lunches</p></li></ul><p>The opportunity to have your ideas heard and make a genuine contribution</p><p><strong>&nbsp;</strong></p><p><strong>Want to join the Ozdoc team?</strong></p><p>If you are ready to <strong>continue your CAREER</strong> with an organisation that prides itself on intimacy with its customers and building a strong team, then send your application in now!</p><p><br></p><p>Applicants are asked to provide a current resume along with details/ evidence to support the above requirements of the role.</p><p><strong>&nbsp;</strong></p><p>Please note that only applicants meeting the criteria outlined above will be contacted as part of the short-listing process.</p>",
-      "keywords": [
-        "field",
-        "engineer"
-      ]
-    },
-    {
-      "job_id": "95744223",
-      "job_title": "Senior Infrastructure Engineer",
-      "business_name": "Gold Coast Convention & Exhibition Centre",
-      "work_type": "Full time",
-      "job_type": "Networks & Systems Administration",
-      "pay_range": "",
-      "area": "Broadbeach, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95744223",
-      "advertiser_id": "21889565",
-      "posted_date": "2026-11-06T06:49:26Z",
-      "job_description": "<p>Gold Coast Convention and Exhibition Centre (GCCEC) is looking for an experienced Senior Infrastructure Engineer with strong skills across Cisco networking and Microsoft enterprise technologies.</p>\n<br><p>This is a senior, hands-on technical role with responsibility for infrastructure architecture, engineering standards and the ongoing development of our technology environment.<br>\nYou'll work across enterprise networks, servers, cloud platforms, identity and security systems, while helping shape the future direction of infrastructure at GCCEC.<br>\nUnlike many traditional enterprise IT environments, our infrastructure must also support a busy calendar of conferences, exhibitions and major public events, each with different technical requirements.<br>\nPlease note that the position title for this role is known as Platform Engineering Lead internally.</p>\n\n<p>&nbsp;</p>\n\n<p><strong>WHAT YOU'LL BE DOING</strong><br>\nWorking closely with the IT Manager and our service operations teams, you'll be the senior technical authority for GCCEC's infrastructure environment.<br>\nYour responsibilities will include:</p>\n\n<ul>\n\t<li>Designing, implementing and improving our Cisco network infrastructure, including routing, switching, wireless and network security</li>\n\t<li>Engineering and maintaining Microsoft infrastructure, including Windows Server, Azure, Active Directory, Entra ID and Microsoft 365</li>\n\t<li>Leading infrastructure architecture, technical design and engineering standards across our on-premises and cloud environments</li>\n\t<li>Managing infrastructure resilience, capacity, backup, disaster recovery and the underlying data centre and network environment</li>\n\t<li>Providing senior technical expertise for complex incidents, infrastructure changes and major technology projects</li>\n\t<li>Mentoring other IT team members, improving technical documentation and building a more consistent, supportable technology environment</li>\n\t<li>An important part of this role is helping us modernise and standardise our infrastructure, reducing technical risk and making our systems easier to manage, maintain and support.</li>\n</ul>\n\n<p>You'll have the opportunity to influence technology decisions, contribute to infrastructure strategy and lead the engineering work needed to turn those decisions into reality.</p>\n\n<p>&nbsp;</p>\n\n<p><strong>ABOUT YOU</strong><br>\nWe're looking for an experienced infrastructure engineer who enjoys hands-on technical work but is equally comfortable thinking about architecture, design and long-term technology direction.<br>\nYour core technical experience will include:</p>\n\n<ul>\n\t<li>Strong experience with enterprise Cisco networking, including routing, switching and wireless</li>\n\t<li>Solid engineering experience across Microsoft technologies, particularly Windows Server, Azure, Active Directory and Microsoft 365</li>\n\t<li>Experience designing, implementing and supporting enterprise infrastructure with a focus on security, reliability and performance</li>\n\t<li>Strong troubleshooting skills and the ability to resolve complex infrastructure issues</li>\n\t<li>The ability to document technical solutions, establish standards and share knowledge with colleagues</li>\n</ul>\n\n<p>&nbsp;</p>\n\n<p>Additional experience that would be highly regarded includes:</p>\n\n<ul>\n\t<li>Microsoft Azure Local and hybrid cloud environments</li>\n\t<li>Palo Alto Networks firewalls and security technologies</li>\n\t<li>Microsoft Entra ID and enterprise endpoint management</li>\n\t<li>Enterprise backup, recovery and disaster recovery solutions</li>\n\t<li>Data centre infrastructure, including structured cabling, power and cooling systems</li>\n\t<li>Relevant Cisco, Microsoft or other professional certifications</li>\n</ul>\n\n<p>You don't need to have worked with every technology in our environment. We're most interested in someone with a strong engineering foundation, sound technical judgement and the ability to learn and adapt.</p>\n\n<p>Just as importantly, you'll be someone who takes ownership, communicates clearly and understands the value of documentation, knowledge sharing and good engineering practices.</p>\n\n<p><strong>A technology environment that's a little different</strong><br>\nAt GCCEC, infrastructure engineering is about more than keeping corporate systems running.<br>\nOur technology supports everything from everyday business operations through to major conferences, exhibitions and public events attracting thousands of visitors.<br>\nThat means working across conventional enterprise IT, complex networking, data centre infrastructure and the integration points between IT and professional audiovisual systems.<br>\nOur systems need to be reliable and secure, but also flexible enough to accommodate rapidly changing event requirements.<br>\nIt's a varied technical environment where you'll encounter interesting engineering challenges and see the operational impact of your work.</p>\n\n<p>&nbsp;</p>\n\n<p><strong>WHY JOIN GCCEC?</strong></p>\n\n<p>We're continuing to invest in our technology environment, with a focus on resilience, cybersecurity, infrastructure modernisation and better engineering practices.<br>\nAs our Senior Infrastructure Engineer, you'll have a genuine opportunity to influence technical decisions and help establish the standards and architecture that will guide our infrastructure over the coming years.<br>\nYou'll work with a small, collaborative IT team where your expertise will be valued, your contribution will be visible and you'll have the opportunity to work across a much broader technology environment than many conventional infrastructure roles.<br>\nIf you're an experienced engineer who enjoys solving complex problems, designing better systems and taking technical ownership, we'd love to hear from you.<br>\n&nbsp;</p>\n\n<p>We pride ourselves on our values of Community, Initiative, Respect, Teamwork and Welcoming. &nbsp;These values sit at the heart of how we work, how we treat our people, represent our business and deliver outstanding events. &nbsp;</p>\n\n<p>Plus, we offer the following people perks:</p>\n\n<ul>\n\t<li>Free undercover parking in the heart of Broadbeach</li>\n\t<li>Discounted onsite team member café</li>\n\t<li>Flexible work arrangements</li>\n\t<li>Paid parental leave</li>\n\t<li>Discounted food and beverage and accommodation at The Star Entertainment Group properties</li>\n\t<li>Access to health &amp; wellbeing programs</li>\n\t<li>Ongoing learning and development opportunities</li>\n\t<li>Reward &amp; Recognition Program</li>\n</ul>\n\n<p>Reaching Earthcheck Master Certification status we are an environmentally conscious and sustainability focused organisation that seeks to continuously educate, support and ensure our team members foster and understand the importance of our environmental stewardship.</p>\n\n<p>&nbsp;</p>\n\n<p>Full Australian working rights are required for this position in addition to a probity check.</p>\n\n<p>&nbsp;</p>\n\n<p><strong>The Gold Coast Convention and Exhibition Centre is part of The Star Entertainment Group.<br>\nTo apply, please upload your cover letter and resume.</strong><br>\n<br>\n&nbsp;</p>",
-      "keywords": [
-        "infrastructure",
-        "engineer"
-      ]
-    },
-    {
-      "job_id": "95739374",
-      "job_title": "IT Administrator - Scenic Rim",
-      "business_name": "GELITA Australia Pty Ltd",
-      "work_type": "Full time",
-      "job_type": "Team Leaders",
-      "pay_range": "",
-      "area": "Josephville, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95739374",
-      "advertiser_id": "55286989",
-      "posted_date": "2026-11-06T04:16:55Z",
-      "job_description": "<p><strong>IT ADMINISTRATOR</strong></p><p><strong>&nbsp;</strong></p><p><strong>Who We Are</strong></p><p><br></p><p>The GELITA Group is one of the world’s leading manufacturers of gelatine and collagen peptides and has more than 2,800 employees and 22 sites across six continents, including our head office based in Germany. Through our global presence, we foster unparalleled, systemic coverage of sectors aligned with our mission to improve quality of life from health and nutritional supplements markets to pharmaceutical and medical industries. In addition, our products offer a wide range of extremely exciting technical applications. We consciously focus on scientific research and developing natural solutions to complex problems. We live innovation and consistently follow our guiding principles of excellence, experience, and customer orientation.<br><br>The full-time position of IT Administrator&nbsp;is based at our manufacturing facility situated at Josephville, located approximately 90 km south of Brisbane.&nbsp; As this role is pivotal in the support of our manufacturing plant, the successful applicant will be required to attend the workplace at Josephville to provide this support. &nbsp;</p><p><br></p><p><strong>About the Role</strong></p><p><br></p><p>Reporting to the Head of Finance Australia locally and the Head of Global System Management &amp; Services globally, duties will include, but are not limited to:&nbsp;</p><p><br></p><ul><li><p>Administration, configuration, and management of the IT environment and regional infrastructure.&nbsp;</p></li><li><p>Identification of network capacity needs and management of network resources to ensure the provision of agreed customer support.</p></li><li><p>Conducting network troubleshooting to segregate and identify general network problems.</p></li><li><p>Selection, acquisition, installation, and maintenance of IT hardware and software.</p></li><li><p>Administration of Microsoft Active Directory, virtual environment(s), and communication systems (email, hardware as well as data connectivity)&nbsp;</p></li><li><p>Network / Intrusion / Data Security Administration and associated monitoring.&nbsp;</p></li><li><p>Direct as well as remote support of users including hardware / software, operating systems, and applications.&nbsp;</p></li><li><p>Support implementation / planning of upgrades, deletions, additions, and changes to support infrastructure.</p></li><li><p>Maintain and update documentation of procedures and configurations.</p></li><li><p>Coordinate, control, and monitor operations, implementations, and/or services of 3rd party suppliers.</p></li><li><p>Manage and support service desk related projects and incoming support requests.</p></li><li><p>Support of group security strategies</p></li><li><p>Keep current with technical developments, platforms, tools, technologies and issues to remain competitive</p></li><li><p>Planning and implementation of software and hardware as well as upgrades</p></li><li><p>Conduct user queries and surveys to support continuous improvement within the regional IT and IT processes.</p></li><li><p>Responsible for monitoring and managing data backups, security and tape rotation</p></li></ul><p><br></p><p><strong>About You</strong></p><p><br></p><p>The successful applicant will be able to cope with a varied workload, be a good team player with a proactive attitude, be responsible and reliable, and be able to prioritise and take ownership of all tasks given. The candidate must be professional and courteous as well as adopt a flexible approach to their work.</p><p><br></p><p>Minimum 5 years of previous work experience in IT administration, IT operations and support, network and technical services, and/or software application development would be desirable. Formal qualifications in Information technology, computer science, or another cognate discipline would also be advantageous. In addition, capability across the following areas would be highly regarded:</p><ul><li><p>Proficient English communication skills to enable effective interaction as part of an international team.</p></li><li><p>Ability to negotiate with users under pressure while delivering professional services in a timely manner.</p></li><li><p>Ability to travel domestically and internationally where required.</p></li><li><p>Knowledge / experience in the use of VMWare, SCCM, and/or Veeam, Network Switches</p></li></ul><p><br></p><p><strong><em>Equal Opportunity Employer</em></strong></p><p><br></p><p>GELITA is proudly an equal opportunity employer. The GELITA management principles are based on common values. Communication and trust are the pillars on which our teams act. This philosophy enables us to engage and retain the very best employees.<br><br>&nbsp;</p><p>If you are interested in joining the GELITA team, applications with cover letter can be emailed to our Specialist HR, <a href=\"mailto:hannah.stephan@gelita.com\">hannah.stephan@gelita.com</a></p><p><br></p>",
-      "keywords": [
-        "it",
-        "administrator",
-        "scenic",
-        "rim"
-      ]
-    },
-    {
-      "job_id": "95731410",
-      "job_title": "Head of Product & Technology",
-      "business_name": "Aged Care Reviews Pty Ltd",
-      "work_type": "Full time",
-      "job_type": "Team Leaders",
-      "pay_range": "$150,000 – $170,000 per year",
-      "area": "Southport, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95731410",
-      "advertiser_id": "31529275",
-      "posted_date": "2026-11-06T00:40:55Z",
-      "job_description": "<h2><strong>🚀 Responsibilities:&nbsp;</strong></h2><ul><li><p><strong>Translate Business Needs into Delivery:</strong> Work directly with Client Services, Provider Growth, Marketing and Finance to turn business problems into clear requirements, user stories and acceptance criteria, then make sure they ship.</p></li><li><p><strong>Lead the Team:</strong> Lead, coach and unblock a team of five across engineering and IT support. Review code, set standards and step into the Laravel and React codebase when needed.</p></li><li><p><strong>Own the Product Roadmap:</strong> Turn the priorities set by the Executive Director and CEO into delivery, propose trade-offs, and change course quickly when the business needs it.</p></li><li><p><strong>AI &amp; Automation:</strong> Deliver AI features, integrations and workflow automation that reduce manual effort, as part of our AI Roadmap.</p></li><li><p><strong>Keep Things Running:</strong> Act as senior escalation for incidents across cloud, networking, Microsoft 365 and contact centre telephony (3CX, SIP, SMS) supporting teams in Australia, Fiji and the Philippines. Own security, suppliers and budgets.<br></p></li></ul><h2><strong>🏢 Company Profile: </strong>&nbsp;</h2><p>Aged Care Decisions is passionate about helping people in need, empowering them in their health care experiences. Our services encompass placement care, service provider matching, cutting-edge technology solutions, and a comprehensive consumer review website. We’ve since launched Care Decisions, bringing the same model to Australians navigating the NDIS.</p><p>Find out more about our company: https://agedcaredecisions.com.au/about/</p><p>Read what clients and families say about us: https://g.page/r/CTbfWRSCdvPpEBA</p><p>In December 2022, Aged Care Decisions was backed by growth-focused private equity firm Fortitude Investment Partners (FIP). Since then, the business has continued to grow rapidly, while ensuring best practice in all areas of the business.</p><p><strong>This is not a CTO role. We want a hands-on technical leader who is close to the code, easy to approach, light on process, and happy to change priorities when the business needs it. Someone who makes things simpler, not more complicated, and turns business problems into working solutions that help families find care faster.</strong></p><p>You’ll work closely with growth-focused founders and the backing of a private equity firm, executing against our FY27–FY28 growth plan. This role reports to the Executive Director, transitioning to the CEO in the short to medium term, and leads the Product, Engineering and IT team.<br></p><h2><strong>📋 Requirements:</strong>&nbsp;</h2><ul><li><p><strong>Business Translation:</strong> Proven ability to turn business problems into clear requirements and user stories, and to explain trade-offs to non-technical people.</p></li><li><p><strong>Team Leadership:</strong> 3+ years leading a small team of developers and/or IT support, as a tech lead, engineering manager or similar.</p></li><li><p><strong>Current Technical Skills:</strong> 10+ years in software engineering. Current on PHP/Laravel, React, REST APIs and CI/CD, and credible in a code review. Not someone whose hands-on coding stopped years ago.</p></li><li><p><strong>AI &amp; Automation:</strong> Has delivered AI or workflow automation features into production.</p></li><li><p><strong>Infrastructure &amp; Security:</strong> Practical networking, AWS/Azure, Microsoft 365 and security skills. Comfortable leading incident response.</p></li><li><p><strong>Culture:</strong> Hands-on, low-ego, accessible and flexible. Prefers shipping to process, reports and frameworks.</p></li><li><p><strong>Highly Regarded:</strong> Engineering management at a SaaS or scale-up, or leading an in-house dev and IT team at a services business. Legacy modernisation (CodeIgniter), 3CX/telephony, Power BI, offshore teams, and aged care, NDIS or marketplace experience.</p></li></ul><p><br></p><h2>🛠️ <strong>Our Tech Stack:</strong></h2><p>PHP/Laravel, React and legacy CodeIgniter · REST APIs, MySQL, PostgreSQL · AWS and Azure · Docker, CI/CD, Bitbucket · Jira and Confluence · Microsoft 365 and Power BI · 3CX, SIP, SMS<br></p><h2><strong>🤝 Relationships:</strong>&nbsp;</h2><ul><li><p><strong>Internal:</strong> Lead the Product, Engineering and IT team. Work closely with the Executive Director, CEO, Client Services, Provider Growth, Marketing and Finance.</p></li><li><p><strong>External:</strong> Manage technology suppliers, vendors and security partners.</p><p><br></p></li></ul><h2><strong>✉️ Apply:</strong></h2><p><strong>Join our leadership team, own the technology behind Australia’s largest aged care and NDIS placement service, and make a real difference for families. Apply now to be part of our journey!</strong></p><p>This role is based full time in our Southport office on the Gold Coast. Remote work is not available.</p><p>Please apply through the Apply link, and include a cover letter and CV addressed to:</p><p>Ken Ray – Co-Founder &amp; Executive Director</p><p><strong>Closing date for applications – Friday 4 December 2026</strong></p>",
-      "keywords": [
-        "product",
-        "technology"
       ]
     }
   ]
