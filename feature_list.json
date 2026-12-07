@@ -256,6 +256,36 @@
         "./init.sh OK: node --test 23 passed (lib.js 100%), pytest 80 passed (100% line+branch)",
         "README manifest example + new_jobs/null/failed-scrape rule documented"
       ]
+    },
+    {
+      "id": "feat-007",
+      "type": "bug",
+      "name": "Charts don't render on the live page",
+      "description": "After PR #1 merged, both chart panels on https://toddsfish.github.io/seek-gc-it-tracker/ show 'History appears after the next scrape.' instead of charts",
+      "why": "Live manifest.json (latest 2026-12-06) has no history field: only a full Seek scrape rewrites the manifest, so any manifest schema change ships dark until the next scheduled run (often hours late). Observed 2026-12-07 00:19 UTC via Playwright: lib.js?v=4 and app.js?v=7 loaded, table 50 rows, no JS errors (favicon.ico 404 only).",
+      "scope": {
+        "in": [
+          "scrape.py: rebuild manifest from existing data/ without scraping (e.g. --manifest-only)",
+          ".github/workflows/scrape.yml: workflow_dispatch input to run the rebuild as the bot (needs user approval)",
+          "tests, README, CLAUDE.md"
+        ],
+        "out": [
+          "hand-editing data/",
+          "chart rendering changes (rendering verified working on a regenerated manifest)",
+          "scrape schedule changes"
+        ]
+      },
+      "acceptance": [
+        "Live page renders both charts from existing snapshots without waiting for a scheduled scrape",
+        "manifest.json can be rebuilt from data/ with no Seek requests, committed by the Action (not by hand)",
+        "All tests pass: ./init.sh OK with 100% coverage floors"
+      ],
+      "plan": [],
+      "dependencies": [
+        "feat-006"
+      ],
+      "status": "not-started",
+      "evidence": []
     }
   ]
 }
