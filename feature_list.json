@@ -286,6 +286,41 @@
       ],
       "status": "not-started",
       "evidence": []
+    },
+    {
+      "id": "feat-008",
+      "name": "Hide isolated zero days on the open jobs chart",
+      "description": "Exclude a 0-job day from the open jobs chart when no neighbouring day is also 0 (failed scrape, not a real reading)",
+      "why": "Failed scrapes on 2026-07-12, 07-25, 07-29 recorded 0 jobs; they plot as drops to 0 and distort the trend.",
+      "scope": {
+        "in": [
+          "lib.js: dropZeroAnomalies(history)",
+          "app.js: open jobs chart uses it; index.html ?v= bump",
+          "tests/lib.test.js, README"
+        ],
+        "out": [
+          "editing data/ or manifest.json (record stays faithful)",
+          "new ads chart (already skips failed scrapes via null new_jobs)",
+          "quality gate thresholds"
+        ]
+      },
+      "acceptance": [
+        "A 0-job day whose neighbours (previous/next in the series) are non-zero is not plotted; 2+ consecutive zeros are kept",
+        "Live data: 2026-07-12, 07-25, 07-29 absent from the open jobs chart; all other 156 days plotted",
+        "All tests pass: ./init.sh OK with 100% coverage floors",
+        "README documents the display rule"
+      ],
+      "plan": [
+        "lib.js dropZeroAnomalies: keep point unless total_jobs === 0 and every existing neighbour is > 0",
+        "app.js renderHistory: chartGeometry(dropZeroAnomalies(history), ...)",
+        "Tests: isolated middle zero, edge zeros, consecutive zeros, all zeros, empty/undefined",
+        "Browser check against current live data (temp copy); cross-check plotted dates"
+      ],
+      "dependencies": [
+        "feat-005"
+      ],
+      "status": "planned",
+      "evidence": []
     }
   ]
 }
