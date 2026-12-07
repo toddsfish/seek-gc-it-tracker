@@ -41,7 +41,9 @@ page's history graph (inline SVG, no chart library):
 `history` is oldest first. `new_jobs` = job ids absent from the previous non-empty
 snapshot; `null` for the first snapshot and for 0-job (failed) scrapes, which are also
 skipped as the comparison baseline. The page charts open jobs and a 7-day average of
-`new_jobs`. Until a scrape writes `history`, it shows "History appears after the next scrape."
+`new_jobs`. The open jobs chart hides isolated 0-job days (a 0 with no 0 neighbour =
+failed scrape); runs of 2+ zeros are shown. `manifest.json` keeps every day as recorded.
+Until a scrape writes `history`, it shows "History appears after the next scrape."
 
 ### Quality gate
 

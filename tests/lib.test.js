@@ -161,6 +161,31 @@ test("newAdsSeries defaults to a 7-day window", () => {
   assert.equal(lib.newAdsSeries(h).at(-1).avg_new, 0);   // day 1 has left the window
 });
 
+// --- dropZeroAnomalies -------------------------------------------------------
+const totals = h => h.map(p => p.total_jobs);
+const days = (...vals) => vals.map((v, i) => ({ date: `2026-07-${String(10 + i)}`, total_jobs: v }));
+
+test("dropZeroAnomalies removes an isolated zero between non-zero days", () => {
+  assert.deepEqual(totals(lib.dropZeroAnomalies(days(62, 0, 60))), [62, 60]);
+});
+
+test("dropZeroAnomalies removes isolated zeros at either edge", () => {
+  assert.deepEqual(totals(lib.dropZeroAnomalies(days(0, 50, 51, 0))), [50, 51]);
+  assert.deepEqual(lib.dropZeroAnomalies(days(0)), []);
+});
+
+test("dropZeroAnomalies keeps runs of consecutive zeros", () => {
+  assert.deepEqual(totals(lib.dropZeroAnomalies(days(5, 0, 0, 4))), [5, 0, 0, 4]);
+  assert.deepEqual(totals(lib.dropZeroAnomalies(days(0, 0))), [0, 0]);
+});
+
+test("dropZeroAnomalies sorts by date and skips invalid entries", () => {
+  const h = [{ date: "2026-07-12", total_jobs: 60 }, null, { date: "2026-07-10", total_jobs: 62 },
+    { date: "2026-07-11", total_jobs: 0 }, { date: "2026-07-13", total_jobs: "x" }];
+  assert.deepEqual(lib.dropZeroAnomalies(h).map(p => p.date), ["2026-07-10", "2026-07-12"]);
+  assert.deepEqual(lib.dropZeroAnomalies(undefined), []);
+});
+
 test("chartGeometry spreads x labels across long histories", () => {
   const days = Array.from({ length: 158 }, (_, i) => [new Date(Date.UTC(2026, 6, 1 + i)).toISOString().slice(0, 10), 50]);
   const labels = lib.chartGeometry(hist(...days), SIZE).xLabels.map(l => l.label);

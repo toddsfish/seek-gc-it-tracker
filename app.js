@@ -1,6 +1,7 @@
 "use strict";
 // Pure logic lives in lib.js (unit tested); this file is DOM + fetch only.
-const { esc, fdate, prevDate, idSet, filterJobs, sortJobs, summary, workTypes, chartGeometry, newAdsSeries } = TrackerLib;
+const { esc, fdate, prevDate, idSet, filterJobs, sortJobs, summary, workTypes, chartGeometry, newAdsSeries,
+  dropZeroAnomalies } = TrackerLib;
 // Descriptions are attacker-controlled HTML (from job advertisers). Sanitize
 // with DOMPurify before inserting into the DOM to prevent stored XSS.
 const clean = html => html ? DOMPurify.sanitize(html, {ALLOW_DATA_ATTR:false}) : "<em>no description</em>";
@@ -41,8 +42,8 @@ function svgChart(g, label, tip){
 function renderHistory(){
   const history = MANIFEST && MANIFEST.history;
 
-  // Open jobs per day.
-  const open = chartGeometry(history, CHART_SIZE);
+  // Open jobs per day; isolated 0-job days are failed scrapes, not readings.
+  const open = chartGeometry(dropZeroAnomalies(history), CHART_SIZE);
   $("hist").innerHTML = open ? svgChart(open, "Open jobs per day", (i, p) => `${p.date}: ${p.total} jobs`) : NO_HISTORY;
 
   // New ads per day, 7-day rolling average; tooltip adds the raw daily count.

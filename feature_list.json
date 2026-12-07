@@ -319,8 +319,13 @@
       "dependencies": [
         "feat-005"
       ],
-      "status": "planned",
-      "evidence": []
+      "status": "done",
+      "evidence": [
+        "tests/lib.test.js: isolated middle/edge zeros removed; [5,0,0,4] and [0,0] kept; sort + invalid entries handled",
+        "Playwright with live manifest (159 days): open jobs chart 156 points, none for 2026-07-12/07-25/07-29, no '0 jobs' tooltip; new ads chart unchanged (155)",
+        "./init.sh OK: node --test 27 passed (lib.js 100%), pytest 80 passed (100%)",
+        "README: display rule documented; manifest.json unchanged"
+      ]
     }
   ]
 }
