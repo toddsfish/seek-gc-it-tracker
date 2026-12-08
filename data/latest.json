@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-07T11:36:42.501489+10:00",
+  "scraped_at": "2026-12-08T16:36:37.557200+10:00",
   "total_jobs": 45,
   "keywords": [
     {
       "term": "engineer",
-      "count": 14,
-      "share": 0.3111
+      "count": 15,
+      "share": 0.3333
     },
     {
       "term": "it",
@@ -70,11 +70,6 @@
       "share": 0.0667
     },
     {
-      "term": "architect",
-      "count": 2,
-      "share": 0.0444
-    },
-    {
       "term": "solutions",
       "count": 2,
       "share": 0.0444
@@ -105,7 +100,7 @@
       "share": 0.0444
     },
     {
-      "term": "technology",
+      "term": "architect",
       "count": 1,
       "share": 0.0222
     },
@@ -151,6 +146,11 @@
     },
     {
       "term": "services",
+      "count": 1,
+      "share": 0.0222
+    },
+    {
+      "term": "devops",
       "count": 1,
       "share": 0.0222
     },
@@ -255,6 +255,11 @@
       "share": 0.0222
     },
     {
+      "term": "overnight",
+      "count": 1,
+      "share": 0.0222
+    },
+    {
       "term": "development",
       "count": 1,
       "share": 0.0222
@@ -266,11 +271,6 @@
     },
     {
       "term": "coach",
-      "count": 1,
-      "share": 0.0222
-    },
-    {
-      "term": "overnight",
       "count": 1,
       "share": 0.0222
     },
@@ -346,6 +346,24 @@
     }
   ],
   "jobs": [
+    {
+      "job_id": "96344622",
+      "job_title": "DevOps Engineer",
+      "business_name": "Aster Home Care",
+      "work_type": "Full time",
+      "job_type": "Engineering - Software",
+      "pay_range": "",
+      "area": "Miami, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96344622",
+      "advertiser_id": "45848280",
+      "posted_date": "2026-12-07T22:55:10Z",
+      "job_description": "Tired of sprint ceremonies, Jira tickets and layers of sign-off before you can touch a server? At Aster, you won't be lost in process. We're looking for a hands-on DevOps Engineer who wants real autonomy, ownership of infrastructure end-to-end and the satisfaction of building something that actually runs.<br><br> <strong>About Us:</strong><br> Aster Home Care was built by nurses who got tired of the frustrations they saw in the sector, so they created something better. We're a Northern NSW &amp; Southeast QLD based community nursing provider that is genuinely run by nurses, for nurses. Our team delivers exceptional 24/7 care to clients in their own homes, and the people leading that work are the same ones shaping how it's done. At Aster, everything we do is guided by our BRAVE values, and we look for people who live them too.<br><br><strong>B</strong> – Bold Decisions <strong>R</strong> – Remember &amp; Respect <strong>A</strong> – Anchored in Excellence<strong> V</strong> – Value Each Other <strong>E</strong> – Elevate Our Team<br><br> <strong>About the Role:</strong><br> As our DevOps Engineer, you'll manage our VPS and dedicated server fleet directly, working closely with our software engineers to keep applications secure, performant and highly available. You'll also get hands-on with the codebase itself scripts, APIs, and deployment tooling. <br><br>This includes:<br> <ul> <li>Provisioning, configuring and maintaining VPS and dedicated servers across multiple hosting providers</li> <li>Monitoring system health, resource usage and performance and applying OS updates, security patches and configuration changes in a controlled manner</li> <li>Implementing and maintaining backup and disaster recovery procedures</li> <li>Writing and maintaining Bash scripts to automate deployments, backups and system maintenance</li> <li>Developing and enhancing internal tools and services using TypeScript, and streamlining CI/CD pipelines</li> <li>Hardening systems to meet medical software security requirements, managing access controls, encryption and audit logging, and keeping infrastructure aligned with relevant compliance frameworks</li> <li>Working closely with software engineers to support deployments, troubleshoot production issues, and provide technical input into architecture and scaling decisions</li> </ul> <strong>Why Join Aster Home Care?<br></strong><br> You'll have ownership of your domain, direct access to the engineering team and the autonomy to make infrastructure decisions rather than wait for sign-off. You won't be one of many in a large ops team buried in process; you'll be the person who makes the infrastructure actually work.<br><br> In addition to a competitive package, you'll enjoy a generous birthday bonus, employee referral incentives and access to our Employee Assistance Program (EAP).<br><br> <strong>Role Requirements:<br><br></strong>You will require relevant experience and skills including:<br> <ul> <li>Must be based in Australia, ideally on the East Coast (Brisbane, Sydney or Gold Coast preferred)</li> <li>Strong experience with Linux server administration (Debian preferred)</li> <li>Proven track record managing VPS and dedicated servers in production</li> <li>Proficiency in Bash scripting and automation</li> <li>Practical experience with TypeScript for backend tooling or API development</li> <li>Familiarity with containerisation (Docker, Docker Compose, or similar)</li> <li>Solid understanding of networking, firewalls, DNS, and SSL/TLS</li> <li>Experience implementing security best practices for production systems</li> <li>Ability to self-manage, prioritise, and deliver without constant oversight</li> </ul> Desirable (but not essential):<br> <ul> <li>Experience in the medical, health tech, or other compliance-heavy industries</li> <li>Familiarity with database management (MongoDB, PostgreSQL, ClickHouse, etc.)</li> <li>Knowledge of CI/CD systems (GitHub Actions, GitLab CI, etc.)</li> <li>Comfort working with Traefik or other reverse proxies</li> </ul> Hit \"Apply\" now or email <a href=\"mailto:recruitment@asterhomecare.com.au\">recruitment@asterhomecare.com.au</a>, we'd love to have a conversation.<br><br>Please note we are not able to sponsor therefore you must be based in Australia with valid working rights.",
+      "keywords": [
+        "devops",
+        "engineer"
+      ]
+    },
     {
       "job_id": "96301619",
       "job_title": "IT Systems Analyst",
@@ -713,24 +731,6 @@
       ]
     },
     {
-      "job_id": "96079092",
-      "job_title": "Technology Architect",
-      "business_name": "Gold Coast Hospital & Health Service",
-      "work_type": "Full time",
-      "job_type": "Architects",
-      "pay_range": "$144,315 - $154,879 per annum + 12.75% super",
-      "area": "Southport, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/96079092",
-      "advertiser_id": "32285403",
-      "posted_date": "2026-11-24T02:44:23Z",
-      "job_description": "<p><strong>This frontline support role provides essential support enabling the development and delivery of frontline services, programs and outcomes.</strong></p>\n<p><strong>The Role </strong></p>\n<p>An opportunity has become available for a <strong>Technology Architect </strong>to join <strong>Gold Coast Health </strong>(GCH) where the focus of our 14 000-strong team is on providing world-class health care to people living in the Gold Coast, and northern New South Wales region of Australia.</p>\n<p><strong>You will </strong></p>\n<ul>\n<li>Lead the analysis of the current technology environment to detect deficiencies, legacy, and technical debt and recommend solutions</li>\n<li>Drive digital innovation by leveraging innovative new technologies and approaches to renovate, extend, and transform the existing core technology base</li>\n<li>Consult on application or infrastructure development projects</li>\n<li>Provide advice to delegates and solution architects of high risk, high value investments</li>\n</ul>\n<p><strong>About you </strong></p>\n<p>To be successful in this position you will require:</p>\n<ul>\n<li>While not mandatory, a relevant qualification in Enterprise Architecture and demonstrated skills and experience listed below would be well regarded.</li>\n<li>Proven experience in developing, contributing to, and reviewing architectural strategies, mandated principles (standards) and roadmaps that meet the strategic requirements of the health system. (SFIA Skill: STPL - Enterprise architecture level 6).</li>\n<li>Ability to provide specialist advice relating to enterprise technology architecture, influencing the broader architecture, ICT planning and any investment activities. (SFIA Skill: CNSL – Consultancy level 5) (NHS: Effective and strategic influencing).</li>\n<li>Proven ability to develop and manage stakeholder relationships, facilitate open communication, and capture and disseminate information. (SFIA Skill: RLMT – Stakeholder relationship management level 5) (NHS: Collaborative Working).</li>\n<li>Declaration of serious discipline history must be disclosed</li>\n<li>Criminal History Screening will be required for new employees (GCH will cover cost)</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<ul>\n<li>Flexible work options</li>\n<li>Career Development</li>\n<li>Salary Packaging</li>\n<li>Modern Facilities</li>\n<li>Diverse Work Culture</li>\n<li>Research Opportunities</li>\n<li>12.75% super</li>\n<li>17.5% leave loading</li>\n</ul>\n<p><strong>Salary </strong></p>\n<ul>\n<li>Temporary full time (up to twelve months, with the possibility of extension)</li>\n<li>Base salary ranging from $144,315 - $154,879 per annum</li>\n</ul>\n<p><strong>About Us </strong></p>\n<p>DHI is responsible for enhancing efficiency and service delivery improvements to optimise Health Service performance. It also oversees strategic partnerships that help the Health Service implement alternative models of service delivery, ensuring value for money, and driving improvements in performance, and innovation.</p>\n<p><strong>About Gold Coast Health</strong></p>\n<ul>\n<li>Nationally and internationally recognised location for innovative medical research and health care</li>\n<li>Annual operating budget exceeding $1.5 billion</li>\n<li>More than 1100 beds across three hospitals - Gold Coast University Hospital, Robina Hospital, Varsity Lakes Hospital and Robina and Southport Health Precincts</li>\n<li>Secondary and tertiary health services across more than 20 facilities</li>\n<li>Opportunity to combine professional advancement, job satisfaction and relaxation into one fulfilling lifestyle</li>\n<li>A workplace culture that encourages people to bring their whole selves to work so that they can perform at their best</li>\n<li>Committed to reflecting the diversity of the Gold Coast community and ensuring each staff member is included and feels like they belong</li>\n</ul>\n<p><strong>How to Apply</strong></p>\n<p>Click APPLY to submit your application by <strong><em>Monday, 7 December 2026</em></strong></p>\n<p><em>Gold Coast Health is committed to providing an accessible, inclusive work environment. Please contact the nominated person if you require any reasonable adjustments throughout this recruitment process. </em></p>\n<p><strong>Job Ad reference:</strong> GC697634</p>\n<p><em>Please note: no third-party applications will be accepted. </em></p>",
-      "keywords": [
-        "technology",
-        "architect"
-      ]
-    },
-    {
       "job_id": "96062408",
       "job_title": "Change Manager",
       "business_name": "Feros Care",
@@ -774,7 +774,7 @@
       "business_name": "ALPHA HR Pty Ltd",
       "work_type": "Full time",
       "job_type": "Other",
-      "pay_range": "$120 - $130K per annum + Super",
+      "pay_range": "$120 - $130K + Super & Incentive Bonus",
       "area": "Robina, Gold Coast QLD",
       "region": "Gold Coast",
       "url": "https://www.seek.com.au/job/96054406",
