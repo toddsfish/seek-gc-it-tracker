@@ -1,348 +1,343 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-08T16:36:37.557200+10:00",
-  "total_jobs": 45,
+  "scraped_at": "2026-12-09T14:26:58.480073+10:00",
+  "total_jobs": 43,
   "keywords": [
     {
       "term": "engineer",
       "count": 15,
-      "share": 0.3333
+      "share": 0.3488
     },
     {
       "term": "it",
       "count": 11,
-      "share": 0.2444
-    },
-    {
-      "term": "systems",
-      "count": 8,
-      "share": 0.1778
+      "share": 0.2558
     },
     {
       "term": "support",
       "count": 8,
-      "share": 0.1778
+      "share": 0.186
     },
     {
-      "term": "analyst",
-      "count": 6,
-      "share": 0.1333
+      "term": "systems",
+      "count": 7,
+      "share": 0.1628
     },
     {
       "term": "software",
       "count": 6,
-      "share": 0.1333
+      "share": 0.1395
     },
     {
-      "term": "developer",
+      "term": "analyst",
       "count": 5,
-      "share": 0.1111
+      "share": 0.1163
     },
     {
       "term": "data",
       "count": 4,
-      "share": 0.0889
+      "share": 0.093
+    },
+    {
+      "term": "developer",
+      "count": 4,
+      "share": 0.093
     },
     {
       "term": "business",
       "count": 3,
-      "share": 0.0667
+      "share": 0.0698
     },
     {
       "term": "officer",
       "count": 3,
-      "share": 0.0667
+      "share": 0.0698
     },
     {
       "term": "technician",
       "count": 3,
-      "share": 0.0667
+      "share": 0.0698
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.0667
+      "share": 0.0698
     },
     {
       "term": "security",
       "count": 3,
-      "share": 0.0667
+      "share": 0.0698
     },
     {
       "term": "solutions",
       "count": 2,
-      "share": 0.0444
+      "share": 0.0465
     },
     {
       "term": "service",
       "count": 2,
-      "share": 0.0444
+      "share": 0.0465
     },
     {
       "term": "desk",
       "count": 2,
-      "share": 0.0444
+      "share": 0.0465
     },
     {
       "term": "administrator",
       "count": 2,
-      "share": 0.0444
+      "share": 0.0465
     },
     {
       "term": "cyber",
       "count": 2,
-      "share": 0.0444
+      "share": 0.0465
     },
     {
       "term": "automation",
       "count": 2,
-      "share": 0.0444
+      "share": 0.0465
     },
     {
       "term": "architect",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "transformation",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "insights",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "clinical",
       "count": 1,
-      "share": 0.0222
-    },
-    {
-      "term": "application",
-      "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "stack",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "devops",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "engineering",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "helpdesk",
       "count": 1,
-      "share": 0.0222
-    },
-    {
-      "term": "field",
-      "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "photocopier",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "pos",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
+    },
+    {
+      "term": "field",
+      "count": 1,
+      "share": 0.0233
     },
     {
       "term": "desktop",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "dispatch",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "demand",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "request",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "ict",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "intelligence",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "infrastructure",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "pmo",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "coordinator",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "overnight",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "development",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "course",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "coach",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "digital",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "forensic",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "investigator",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "microsoft",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "commerce",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.0222
+      "share": 0.0233
     }
   ],
   "jobs": [
@@ -921,24 +916,6 @@
       ]
     },
     {
-      "job_id": "95945570",
-      "job_title": "Systems Analyst",
-      "business_name": "Nu-Pure Beverages",
-      "work_type": "Full time",
-      "job_type": "Business/Systems Analysts",
-      "pay_range": "",
-      "area": "Stapylton, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95945570",
-      "advertiser_id": "27274625",
-      "posted_date": "2026-11-17T07:07:42Z",
-      "job_description": "<div><strong>Support and improve the systems that keep our business moving</strong></div>\n<div>&nbsp;</div>\n<div>Nu-Pure Beverages is looking for a practical, customer-focused <strong>Systems Analyst</strong> to join our IT team at our Stapylton Head Office.</div>\n<div>&nbsp;</div>\n<div>Reporting to the <strong>IT Operations and Support Lead</strong>, you'll support our ERP and enterprise business systems, troubleshoot issues, deliver system improvements and work closely with people across the business to help them get the most out of our technology.&nbsp;</div>\n<div>&nbsp;</div>\n<div>This is a great opportunity for someone who enjoys solving problems, improving how systems work and translating business needs into practical solutions.</div>\n<div>&nbsp;</div>\n<div><strong>What you'll be doing</strong></div>\n<ul>\n<li>Provide functional support for our ERP and other enterprise business systems</li>\n<li>Investigate system issues, identify root causes and coordinate solutions</li>\n<li>Manage application support requests through to resolution</li>\n<li>Work with stakeholders to understand and document business requirements</li>\n<li>Identify opportunities to improve processes through technology</li>\n<li>Assist with system configuration, enhancements and implementations</li>\n<li>Coordinate and support system testing and User Acceptance Testing (UAT)</li>\n<li>Develop user guides, procedures and training materials</li>\n<li>Deliver system training and support to end users</li>\n<li>Identify recurring issues and recommend sustainable solutions</li>\n<li>Support the adoption of new systems, functionality and processes</li>\n</ul>\n<div><strong>About you</strong></div>\n<div>You'll be someone who takes ownership, enjoys getting to the bottom of problems and can communicate confidently with both technical and non-technical stakeholders.</div>\n<div>Ideally, you'll bring:</div>\n<ul>\n<li>Experience supporting ERP, enterprise applications or business systems</li>\n<li>Strong analytical, troubleshooting and problem-solving skills</li>\n<li>Experience gathering and documenting business requirements</li>\n<li>Experience with system testing and UAT</li>\n<li>Strong stakeholder management and customer service skills</li>\n<li>The ability to translate business requirements into practical system solutions</li>\n<li>Strong written and verbal communication skills</li>\n<li>Experience developing system documentation, user guides or training materials</li>\n<li>A relevant tertiary qualification or equivalent demonstrated experience</li>\n</ul>\n<div><strong>Experience with Oracle Fusion Cloud ERP or Oracle ERP will be highly regarded</strong>, along with experience in manufacturing, FMCG or another operational environment.&nbsp;</div>\n<div>&nbsp;</div>\n<div><strong>Why join Nu-Pure?</strong></div>\n<div>You'll join an Australian manufacturing business where technology directly impacts day-to-day operations. You'll have the opportunity to work across different areas of the business, build strong relationships with stakeholders and contribute to the ongoing improvement of our enterprise systems.</div>\n<div>&nbsp;</div>\n<div>The role is based at our <strong>Stapylton Head Office</strong>, with some travel to other Nu-Pure sites as required. The PD specifically calls for the ability to travel between sites when needed.&nbsp;</div>\n<div>&nbsp;</div>\n<div><strong>What's on offer?</strong></div>\n<ul>\n<li>Permanent full-time opportunity</li>\n<li>Head Office-based role in Stapylton</li>\n<li>Broad exposure to enterprise systems across an operational manufacturing business</li>\n<li>Opportunity to contribute to system improvements and how technology is used across the business</li>\n</ul>\n<div>If you're looking for a hands-on Systems Analyst role where you can solve problems, improve systems and work closely with the people who use them every day, <strong>we'd love to hear from you.</strong></div>\n<div>&nbsp;</div>\n<div>Apply now with your resume.</div>",
-      "keywords": [
-        "systems",
-        "analyst"
-      ]
-    },
-    {
       "job_id": "95944238",
       "job_title": "Systems Analyst",
       "business_name": "Auto Parts Supply",
@@ -1185,24 +1162,6 @@
         "development",
         "course",
         "coach"
-      ]
-    },
-    {
-      "job_id": "95778066",
-      "job_title": "Senior Application Developer",
-      "business_name": "Southern Cross University",
-      "work_type": "Full time",
-      "job_type": "Developers/Programmers",
-      "pay_range": "$108,361 - $117,660 plus 17% Superannuation",
-      "area": "Bilinga, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95778066",
-      "advertiser_id": "15012749",
-      "posted_date": "2026-11-09T06:08:34Z",
-      "job_description": "<p><strong>Be Bold. Belong. Be More.</strong></p>\n<p>At Southern Cross University, we do things differently, and so can you.</p>\n<p>A career with us is more than you might expect. Yes, it’s about the heart, connectedness and community you’d hope for in a regional university. But there’s also so much more. Our game changing <a href=\"https://www.scu.edu.au/southern-cross-model/\" target=\"_self\">Southern Cross Model</a> brings a deeper, focused learning experience and our research is deeply connected to our regions, making a difference on a global scale. This is your chance to help us build something new and meaningful for our students, our communities and your career. To drive change, make a real impact, and thrive in a place as unique as you.</p>\n<p>You can be good anywhere. Here, you can be great.</p>\n<p><strong>Your opportunity</strong></p>\n<p>Southern Cross University is continuing to transform how technology supports teaching, learning and research. As Senior Application Developer – Jira, you'll take technical ownership of our Jira environment, the platform our Technology Services teams rely on to plan, track and deliver their work.</p>\n<p>This is a specialist role for a Jira expert who knows how to make an enterprise platform work harder. You'll own configuration, workflows, automation, integrations, governance and continuous improvement, while ensuring Jira remains secure, reliable, scalable and aligned to the needs of our delivery teams.</p>\n<p>You'll work across the broader Atlassian and technology ecosystem, using your technical expertise to connect platforms, automate processes and create dashboards and tools that give teams and leaders greater visibility of delivery.</p>\n<p>You'll also be the person others turn to for complex problems, technical guidance and better ways of working. Working closely with agile teams, developers, business process specialists and senior stakeholders, you'll translate business needs into smart, sustainable platform solutions.</p>\n<p>You will make an impact by:</p>\n<ul>\n<li>Specialist in Jira configuration, workflows, permissions, automation and governance</li>\n<li>Building integrations and automations across Jira and connected platforms</li>\n<li>Creating dashboards and reporting, that improve delivery visibility</li>\n<li>Leading platform upgrades, migrations, performance and continuous improvement</li>\n<li>Providing expert support, training and technical guidance to delivery teams</li>\n<li>Specialist in enterprise portfolio systems such as Academic Work Tool and others</li>\n</ul>\n<p><strong>What you will bring</strong></p>\n<p>You are a specialist and enterprise technology problem-solver who understands that great platform administration goes well beyond configuration.</p>\n<p>You will have hands-on experience managing Jira and enterprise technologies at scale and a strong understanding of how workflows, automation, permissions, integrations and reporting come together to support agile delivery. You're equally comfortable getting into the technical detail and working with stakeholders to understand what they actually need.</p>\n<p>You enjoy taking ownership of a platform, challenging inefficient processes and finding ways to automate or simplify them. You can see the connections between systems and understand how a change in one part of the technology environment can affect another.</p>\n<p>Most importantly, you bring the judgement to balance flexibility with governance, user experience with security, and immediate requirements with longer-term platform sustainability.</p>\n<p>To succeed in this role, you will also need:</p>\n<ul>\n<li>Proven experience administering and developing Jira at enterprise scale</li>\n<li>Strong Jira automation, workflow, dashboard and integration capabilities</li>\n<li>Experience with REST APIs, scripting or similar integration technologies</li>\n<li>Knowledge of Atlassian platforms and enterprise identity/security environments</li>\n<li>Strong stakeholder skills and experience working in agile technology teams</li>\n</ul>\n<p>Experience with Jira Software and Jira Service Management, Confluence, Bitbucket/GitHub, ScriptRunner, Azure DevOps, SSO/SAML and Microsoft technologies will be highly regarded.</p>\n<p>Experience working with enterprise or higher education technology environments will also be advantageous.</p>\n<p><strong>Why Southern Cross University</strong></p>\n<p>SCU is proudly a regional university, young, small and vibrant. That means you’ll find more exposure, opportunity and ownership - to grow, achieve and build a career that means more. And you’ll do it alongside passionate people and leaders who go the extra mile to help you succeed.&nbsp;A career with us is about more than just work. It’s about place, community and the life you want to live. With three main campuses at the <a href=\"https://www.scu.edu.au/experience/explore-our-campuses/gold-coast/\" target=\"_self\">Gold Coast</a>, <a href=\"https://www.scu.edu.au/experience/explore-our-campuses/coffs-harbour/\" target=\"_self\">Coffs Harbour</a> and the <a href=\"https://www.scu.edu.au/experience/explore-our-campuses/lismore/\" target=\"_self\">Northern Rivers</a> region of NSW, we’re integral to all these wonderful communities. Find your place and be more in this beautiful part of the world.</p>\n<p>Your opportunity is:</p>\n<ul>\n<li>Full-time, continuing (permanent)</li>\n<li>Located at Gold Coast, QLD 4225. Relocation assistance is available, making it easier to join our regional communities</li>\n<li>HEW Level 7. The base salary ranges from $108,361 - $117,660 per annum, plus 17% employer’s contribution to superannuation. The total remuneration package is up to $137,662.</li>\n</ul>\n<p>You will enjoy a range of perks designed to support your wellbeing, growth and work-life balance. For more information on our benefits and what it’s like to work at SCU, visit <a href=\"https://www.scu.edu.au/about/jobs-at-southern-cross/why-work-at-southern-cross-university/\" target=\"_self\">Why work at Southern Cross University?</a></p>\n<p><strong>Be more with Southern Cross University today</strong></p>\n<p>Southern Cross University values potential as much as experience. If you do not meet all the listed requirements but are excited about the role and confident you can contribute, we encourage you to apply or reach out for more information.</p>\n<p>To view the full position advertisement and details of the application process, please click on the APPLY button where you will be redirected to the Southern Cross University website.</p>\n<p><strong>Applications close 11.30pm AEST 8 December 2026.</strong></p>\n<p>Eligible applicants must have Australian or New Zealand citizenship, Australian permanent residency or current working rights in Australia for the entire duration of the appointment. &nbsp;Employer visa sponsorship is not available for this position.</p>\n<p>Applicants must apply online and attach a CV and cover letter. The cover letter must clearly address each selection criterion in the position description. Information to support you prepare your application is available on our <a href=\"https://www.scu.edu.au/about/jobsscu/vacancies/applying-for-a-position/\" target=\"_self\">website.</a></p>\n<p><em>Southern Cross University celebrates the rich diversity of our regions and international community. We are committed to creating an inclusive workplace that welcomes and values people of all backgrounds. We encourage applications from people of all genders, ethnicities, ages, languages, sexual orientations, and people with disabilities. We are dedicated to providing reasonable adjustments to our recruitment process to ensure every candidate can fully participate.&nbsp;For any support through the recruitment process reach out to </em><a href=\"mailto:jobs@scu.edu.au\" target=\"_self\"><em>jobs@scu.edu.au.</em></a></p>\n<p><strong>#LI-VC1</strong></p>\n<p><strong>#GC</strong></p>\n",
-      "keywords": [
-        "application",
-        "developer"
       ]
     }
   ]
