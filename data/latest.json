@@ -1,346 +1,365 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-09T14:26:58.480073+10:00",
-  "total_jobs": 43,
+  "scraped_at": "2026-12-10T18:40:18.048876+10:00",
+  "total_jobs": 44,
   "keywords": [
     {
       "term": "engineer",
       "count": 15,
-      "share": 0.3488
+      "share": 0.3409
     },
     {
       "term": "it",
       "count": 11,
-      "share": 0.2558
+      "share": 0.25
     },
     {
       "term": "support",
-      "count": 8,
-      "share": 0.186
+      "count": 9,
+      "share": 0.2045
     },
     {
       "term": "systems",
       "count": 7,
-      "share": 0.1628
+      "share": 0.1591
     },
     {
       "term": "software",
-      "count": 6,
-      "share": 0.1395
+      "count": 7,
+      "share": 0.1591
     },
     {
       "term": "analyst",
-      "count": 5,
-      "share": 0.1163
+      "count": 6,
+      "share": 0.1364
     },
     {
       "term": "data",
       "count": 4,
-      "share": 0.093
+      "share": 0.0909
     },
     {
       "term": "developer",
       "count": 4,
-      "share": 0.093
+      "share": 0.0909
     },
     {
       "term": "business",
       "count": 3,
-      "share": 0.0698
+      "share": 0.0682
     },
     {
       "term": "officer",
       "count": 3,
-      "share": 0.0698
+      "share": 0.0682
     },
     {
       "term": "technician",
       "count": 3,
-      "share": 0.0698
+      "share": 0.0682
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.0698
+      "share": 0.0682
     },
     {
       "term": "security",
       "count": 3,
-      "share": 0.0698
+      "share": 0.0682
     },
     {
       "term": "solutions",
       "count": 2,
-      "share": 0.0465
+      "share": 0.0455
+    },
+    {
+      "term": "stack",
+      "count": 2,
+      "share": 0.0455
     },
     {
       "term": "service",
       "count": 2,
-      "share": 0.0465
+      "share": 0.0455
     },
     {
       "term": "desk",
       "count": 2,
-      "share": 0.0465
+      "share": 0.0455
     },
     {
       "term": "administrator",
       "count": 2,
-      "share": 0.0465
+      "share": 0.0455
     },
     {
       "term": "cyber",
       "count": 2,
-      "share": 0.0465
+      "share": 0.0455
     },
     {
       "term": "automation",
       "count": 2,
-      "share": 0.0465
+      "share": 0.0455
     },
     {
       "term": "architect",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "transformation",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "insights",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "clinical",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.0233
-    },
-    {
-      "term": "stack",
-      "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "devops",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "engineering",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
+    },
+    {
+      "term": "i.t",
+      "count": 1,
+      "share": 0.0227
     },
     {
       "term": "helpdesk",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "photocopier",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "pos",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "field",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "desktop",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "dispatch",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "demand",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "request",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "ict",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "intelligence",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "infrastructure",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "pmo",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "coordinator",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "overnight",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "development",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "course",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "coach",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "digital",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "forensic",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "investigator",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "microsoft",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.0233
-    },
-    {
-      "term": "commerce",
-      "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.0233
+      "share": 0.0227
     }
   ],
   "jobs": [
+    {
+      "job_id": "96377108",
+      "job_title": "I.T Support Analyst (Level 1)",
+      "business_name": "Ringers Western",
+      "work_type": "Full time",
+      "job_type": "Help Desk & IT Support",
+      "pay_range": "",
+      "area": "Helensvale, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96377108",
+      "advertiser_id": "62403670",
+      "posted_date": "2026-12-09T05:18:27Z",
+      "job_description": "<p><strong>About the role</strong><br>Ringers Western is growing, and so is our technology team! We’re looking for a hands-on IT Support Analyst (Level 1) who enjoys solving problems, helping people and making day-to-day technology work better! You’ll be the first point of contact for technology support across head office, the distribution centre and our retail stores.<br></p><p><strong>What you'll be doing</strong></p><ul><li><p>Triage incoming tickets, prioritise them by business impact and respond within agreed service levels</p></li><li><p>Own routine Level 1 tickets from first contact to closure.</p></li><li><p>Troubleshoot methodically, keep people updated, verify that fixes work and document the outcome</p></li><li><p>Carry out first-line checks and escalate complex issues, including point-of-sale or network faults</p></li><li><p>Follow documented procedures for reported phishing emails and promptly escalate suspected security incidents</p></li><li><p>Set up, enrol and support laptops, mobile devices and store hardware</p></li><li><p>Carry out IT onboarding and offboarding, including account, access and device changes, using approved requests and documented procedures</p></li><li><p>Work with the Infrastructure, Security &amp; Support Lead to spot recurring issues and improve how we deliver support</p></li><li><p>Document common fixes and write practical how-to guides</p></li><li><p>Assist with new store rollouts by preparing equipment, completing setup and testing</p></li></ul><p><strong>What we're looking for</strong></p><ul><li><p>Hands-on experience in IT support, whether through a service desk, internal IT team or an equivalent practical environment.</p></li><li><p>Strong IT fundamentals, with the ability to troubleshoot common hardware, software, application and connectivity issues.</p></li><li><p>Experience using a ticketing system to manage incidents and service requests, prioritise competing demands and work within agreed service levels.</p></li><li><p>A strong attention to detail when following procedures, documenting solutions and keeping users informed of progress.</p></li><li><p>A proactive approach, with the ability to take ownership of issues, follow them through to resolution and escalate when appropriate.</p></li><li><p>Clear communication skills and the ability to work effectively with people at different levels of technical understanding.</p></li><li><p>The ability to work independently while contributing positively to a wider team.</p></li><li><p>Experience supporting a multi-site retail environment across stores, head office and distribution centres or warehouses would be highly regarded.</p></li><li><p>Retail technology such as point of sale, store hardware and connectivity also highly desirable</p></li><li><p>Experience with Google Workspace administration, device management across macOS, Windows or iOS, basic network troubleshooting, and ITIL 4 Foundation certification or knowledge of IT service management practices would be highly regarded..<br></p></li></ul><p><strong>Why Ringers Western?</strong></p><ul><li><p>Join a close-knit technology team that takes pride in doing things properly and shares what it learns</p></li><li><p>Get day-to-day support and direct mentoring</p></li><li><p>Build towards Level 2 support, with opportunities to develop your skills in infrastructure and security</p></li><li><p>Get hands-on experience across a range of technologies, including device management, networking, point of sale, e-commerce and warehouse systems</p></li><li><p>Enjoy a generous staff discounts for Ringers Western apparell!</p></li><li><p>We’ll provide a laptop and the tools you need for the role</p></li></ul><p><strong>If you're passionate about technology, enjoy solving problems and have a knack for turning data and systems into practical business solutions, we'd love to hear from you!</strong></p><p><br></p>",
+      "keywords": [
+        "i.t",
+        "support",
+        "analyst"
+      ]
+    },
     {
       "job_id": "96344622",
       "job_title": "DevOps Engineer",
@@ -606,24 +625,6 @@
       ]
     },
     {
-      "job_id": "96141294",
-      "job_title": "E-commerce Developer",
-      "business_name": "Eco Tan",
-      "work_type": "Full time",
-      "job_type": "Web Development & Production",
-      "pay_range": "",
-      "area": "Burleigh Heads, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/96141294",
-      "advertiser_id": "27825532",
-      "posted_date": "2026-11-26T05:02:28Z",
-      "job_description": "<p>E-commerce Developer | Luxury Clean Beauty | Burleigh Heads</p><ul><li><p>Very attractive salary + work from home Fridays</p></li><li><p>Own the online stores of a leading Australian beauty brand across six regions</p></li><li><p>Monday to Friday, 8am–4pm, on the beautiful Gold Coast<br><br>Own the online experience of Australia's leading luxury organic beauty brand. Full-time in Burleigh Heads, with work from home Fridays.</p></li></ul><hr><p><strong>About Us</strong></p><p>Eco By Sonya is Australia's industry leader in luxury organic skincare, bodycare, tanning and clean makeup. Customers around the world love our brand, and our HQ is minutes from one of the best beaches on the Gold Coast. We're fast-paced, high-energy and passionate about what we create, and we're looking for a talented E-commerce Developer to join our incredible team.</p><p><strong>The Role</strong></p><p>This is a hands-on role where your work goes live and makes a difference straight away. You'll own our six regional Shopify storefronts: keeping them fast, beautiful and converting, building the tech behind our retention program, and making sure our marketing runs on accurate data. If you're technical, stylish and love seeing your work move the numbers, this is for you.</p><p><strong>What you'll be doing</strong></p><p><em>Shopify, across all regions (AU, NZ, US, UK, EU and Canada)</em></p><ul><li><p>Managing, troubleshooting and improving our storefronts with confidence</p></li><li><p>Fixing bugs, checkout issues and app issues quickly</p></li><li><p>Optimising site speed, Core Web Vitals, UX and conversion</p></li><li><p>Handling theme edits, page builds, product setup, launches and sale events</p></li></ul><p><em>Retention and loyalty</em></p><ul><li><p>Building and maintaining the technical side of our retention program: customer accounts, loyalty and membership, and affiliate programs</p></li><li><p>Setting up and managing lifecycle automations, such as Klaviyo flows</p></li><li><p>Managing the data and integrations that connect it all</p></li></ul><p><em>Integrations and tracking</em></p><ul><li><p>Owning Meta Pixel and Conversions API, GA4 and Google Tag Manager</p></li><li><p>Managing product catalogue feeds for Meta and Google</p></li><li><p>Making sure our paid media runs on accurate, reliable data</p></li></ul><p><em>Design and build</em></p><ul><li><p>Turning creative into polished, on-brand pages without heavy back and forth with design and marketing</p></li><li><p>Raising our visual standard online so every page feels premium</p></li></ul><p><strong>What you'll bring</strong></p><ul><li><p>Strong, proven Shopify experience: themes, apps, checkout and performance</p></li><li><p>Proficiency in Liquid, HTML, CSS and JavaScript</p></li><li><p>Hands-on experience with Meta Pixel, Conversions API, GA4, GTM and product feeds</p></li><li><p>Experience with Klaviyo and loyalty, membership or affiliate platforms</p></li><li><p>A strong design eye. You're stylish and detail-driven, and your pages look as good as they perform</p></li><li><p>A collaborative style and the ability to explain technical things clearly to non-technical people</p></li><li><p>A can-do attitude and a drive to keep improving things</p></li><li><p>Beauty, skincare or lifestyle brand experience (a bonus)</p></li><li><p>General IT and break/fix skills (highly regarded)</p></li></ul><p><strong>Ready to make your mark?</strong></p><p>Apply now with your resume, a short cover letter and&nbsp;<strong>links to sites you've built or worked on</strong>. Tell us what your role was on each. Applications without portfolio links won't be considered.</p>",
-      "keywords": [
-        "commerce",
-        "developer"
-      ]
-    },
-    {
       "job_id": "96140299",
       "job_title": "IT Support Officer",
       "business_name": "Beaulieu of Australia",
@@ -682,6 +683,25 @@
         "dispatch",
         "demand",
         "request"
+      ]
+    },
+    {
+      "job_id": "96085323",
+      "job_title": "Full Stack Software Developer",
+      "business_name": "SB Recruitment Pty Ltd",
+      "work_type": "Full time",
+      "job_type": "Developers/Programmers",
+      "pay_range": "Salary negotiable depending on experience",
+      "area": "Miami, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96085323",
+      "advertiser_id": "25844743",
+      "posted_date": "2026-11-24T05:26:05Z",
+      "job_description": "<strong>The Company...</strong><br>Our client is a highly regarded Australian business with an established market presence, strong industry reputation, and an expanding technology function. As they continue to invest in digital transformation, they are seeking a Software Developer to join their close knit team and play a key role in delivering critical applications and platform enhancements.<br>This is an opportunity to work on meaningful projects, influence technical direction, and have genuine ownership of the solutions you build.<br><br><strong>The Role...</strong><br>As a Software Developer, you'll work across a modern technology stack, contributing to both new development and the ongoing evolution of core business systems.<br><br>Key responsibilities include:<br> <ul> <li>Designing, building and maintaining full stack applications using React and modern backend technologies</li> <li>Developing and supporting custom APIs, an in house CRM platform, and new Point of Sale (POS) functionality</li> <li>Building serverless, event driven solutions leveraging Azure Functions and cloud native services</li> <li>Contributing to the ongoing development and optimisation of CRM data structures and architecture</li> <li>Taking ownership of projects and technical decisions, with the autonomy to recommend and implement best practice solutions</li> <li>Collaborating closely with a small, highly engaged internal technology team</li> </ul> <strong>About You...</strong><br>To be successful in this role, you will bring:<br> <ul> <li>Commercial experience as a Full Stack Developer or Backend Developer</li> <li>Strong JavaScript and TypeScript skills, along with hands on experience building modern React applications (React 18, Vite)</li> <li>The ability to work across the full development lifecycle, from user interface through to backend services and data</li> <li>Strong Python development experience</li> <li>Experience building serverless or event driven applications using Azure Functions or equivalent AWS or GCP services</li> <li>Knowledge of OAuth2 and token based authentication, with MSAL and Microsoft Entra ID experience highly regarded</li> <li>Experience working with Git, pull request workflows, and ideally Azure DevOps</li> <li>A pragmatic, solutions focused approach with strong communication skills and a commitment to writing clean, maintainable code</li> </ul> <strong>What's On Offer...</strong> <ul> <li>Genuine ownership and autonomy in a collaborative environment</li> <li>Exposure to modern cloud and serverless technologies</li> <li>The opportunity to influence architecture and technical direction</li> <li>A stable and growing Australian business investing in technology</li> <li>Long term career growth within a supportive team culture</li> </ul> <strong>How to Apply...</strong><br>This position is based full time onsite at the company's Gold Coast office. Please only apply if you are able to commit to working onsite five days per week.<br>To apply, click the Apply button or contact Jenny Quigley at SB Recruitment on <a href=\"tel:02 9002 5005\">02 9002 5005</a> for a confidential discussion.",
+      "keywords": [
+        "stack",
+        "software",
+        "developer"
       ]
     },
     {
