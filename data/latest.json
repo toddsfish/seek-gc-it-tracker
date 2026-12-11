@@ -1,346 +1,381 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-10T18:40:18.048876+10:00",
-  "total_jobs": 44,
+  "scraped_at": "2026-12-11T19:55:33.761172+10:00",
+  "total_jobs": 43,
   "keywords": [
     {
       "term": "engineer",
-      "count": 15,
-      "share": 0.3409
+      "count": 13,
+      "share": 0.3023
     },
     {
       "term": "it",
       "count": 11,
-      "share": 0.25
+      "share": 0.2558
     },
     {
       "term": "support",
       "count": 9,
-      "share": 0.2045
+      "share": 0.2093
     },
     {
       "term": "systems",
       "count": 7,
-      "share": 0.1591
-    },
-    {
-      "term": "software",
-      "count": 7,
-      "share": 0.1591
+      "share": 0.1628
     },
     {
       "term": "analyst",
       "count": 6,
-      "share": 0.1364
+      "share": 0.1395
+    },
+    {
+      "term": "developer",
+      "count": 6,
+      "share": 0.1395
+    },
+    {
+      "term": "software",
+      "count": 6,
+      "share": 0.1395
     },
     {
       "term": "data",
       "count": 4,
-      "share": 0.0909
-    },
-    {
-      "term": "developer",
-      "count": 4,
-      "share": 0.0909
+      "share": 0.093
     },
     {
       "term": "business",
       "count": 3,
-      "share": 0.0682
+      "share": 0.0698
     },
     {
       "term": "officer",
       "count": 3,
-      "share": 0.0682
+      "share": 0.0698
     },
     {
       "term": "technician",
       "count": 3,
-      "share": 0.0682
+      "share": 0.0698
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.0682
-    },
-    {
-      "term": "security",
-      "count": 3,
-      "share": 0.0682
+      "share": 0.0698
     },
     {
       "term": "solutions",
       "count": 2,
-      "share": 0.0455
+      "share": 0.0465
     },
     {
       "term": "stack",
       "count": 2,
-      "share": 0.0455
+      "share": 0.0465
+    },
+    {
+      "term": "engineering",
+      "count": 2,
+      "share": 0.0465
+    },
+    {
+      "term": "microsoft",
+      "count": 2,
+      "share": 0.0465
     },
     {
       "term": "service",
       "count": 2,
-      "share": 0.0455
+      "share": 0.0465
     },
     {
       "term": "desk",
       "count": 2,
-      "share": 0.0455
+      "share": 0.0465
     },
     {
       "term": "administrator",
       "count": 2,
-      "share": 0.0455
+      "share": 0.0465
     },
     {
-      "term": "cyber",
+      "term": "security",
       "count": 2,
-      "share": 0.0455
+      "share": 0.0465
     },
     {
       "term": "automation",
       "count": 2,
-      "share": 0.0455
+      "share": 0.0465
     },
     {
       "term": "architect",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "transformation",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "insights",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "clinical",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
+    },
+    {
+      "term": "bi",
+      "count": 1,
+      "share": 0.0233
+    },
+    {
+      "term": "fabric",
+      "count": 1,
+      "share": 0.0233
+    },
+    {
+      "term": "month",
+      "count": 1,
+      "share": 0.0233
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.0227
-    },
-    {
-      "term": "devops",
-      "count": 1,
-      "share": 0.0227
-    },
-    {
-      "term": "engineering",
-      "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "i.t",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "helpdesk",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "photocopier",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "pos",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "field",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "desktop",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "dispatch",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "demand",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "request",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "ict",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "intelligence",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "infrastructure",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "pmo",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "coordinator",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
+    },
+    {
+      "term": "cyber",
+      "count": 1,
+      "share": 0.0233
     },
     {
       "term": "overnight",
       "count": 1,
-      "share": 0.0227
-    },
-    {
-      "term": "development",
-      "count": 1,
-      "share": 0.0227
-    },
-    {
-      "term": "course",
-      "count": 1,
-      "share": 0.0227
-    },
-    {
-      "term": "coach",
-      "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "digital",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "forensic",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "investigator",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.0227
-    },
-    {
-      "term": "microsoft",
-      "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.0227
+      "share": 0.0233
     }
   ],
   "jobs": [
+    {
+      "job_id": "96415177",
+      "job_title": "Developer",
+      "business_name": "City of Gold Coast",
+      "work_type": "Full time",
+      "job_type": "Developers/Programmers",
+      "pay_range": "$111,401 – $117,924 p/a plus super",
+      "area": "Bundall, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96415177",
+      "advertiser_id": "16652581",
+      "posted_date": "2026-12-11T00:51:14Z",
+      "job_description": "<ul><li><p><strong>Full Time | 9-day fortnight | 36 hours per week</strong></p></li><li><p><strong>Salary: </strong>From $111,401 - $117,924 per annum plus Superannuation</p></li><li><p><strong>Position Brief</strong> - <a href=\"https://applynow.net.au/jobs/COG2352/assets/33092734\" target=\"_blank\">Developer</a></p></li></ul><p></p><p><strong>About the team</strong></p><p>The Chief Technology Office at the City of Gold Coast supports the technology, systems and digital services that enable our employees to deliver services to the community.</p><p>Our AI and Application Development team works across the organisation to design, develop and support software solutions that meet the City's business needs. The team works closely with business areas and technology specialists to turn requirments and ideas into reliable, secure and practical software solutions.</p><p>This role provides the opportunity to work across established and emerging technologyes, including AI-enabled solutions, cloud platorms and modern software development practices.</p><p></p><p><strong>About the role</strong></p><p>We're looking for an experience Developer who can work autonomously and take ownership of the full development lifecycle, turning business requirements into practical solutions, from initial concept and solution design through to development, testing and successful deployment into production.</p><p>Working closely with business stakeholders and technology specialists, you'll translate business needs into reliable, secure and maintainable applications.</p><p>As a Developer, you'll play a key role in the development, implementation and maintenance of the City's software systems.</p><ul><li><p>Managing end-to-end software development, from understanding business requirements and designing technical solutions through to development, testing and production deployment. </p></li><li><p>Designing, developing and maintaining software applications using technologies such as .NET, Python, Flutter and Node.js.</p></li><li><p>Writing clean, efficient and maintainable code that supports long-term application performance and reliability.</p></li><li><p>Troubleshooting, debugging and resolving technical issues throughout the development lifecycle.</p></li><li><p>Contributing to an AI embedded software development process to accelerate coding, testing, and documentation.</p></li><li><p>Using modern development tools, version control and CI/CD practices to support efficient and reliable software delivery.</p></li><li><p>Collaborating with stakeholders and technical teams to deliver solutions that meet business requirements.</p></li></ul><p></p><p><strong>We’re looking for people who have:</strong></p><p><strong>Essential Experience:</strong></p><ul><li><p>A bachelor's degree in Information Technology or equivalent, together with relevant experience.</p></li><li><p>Demonstrated experience working autonomously across the full software development lifecycle, from understanding business requirements and designing solutions through to development, testing and deployment into production.</p></li><li><p>Strong software development skills using technologies such as .NET, Python, Node.js or similar, with the ability to develop reliable, secure and maintainable applications.</p></li><li><p>Experience working with modern development practices and tools, including version control, AI, CI/CD pipelines and cloud-based platforms.</p></li><li><p>Strong problem-solving and communication skills, with the ability to work collaboratively with business stakeholders and technical teams to deliver practical solutions.</p></li></ul><p><strong>Highly Regarded:</strong></p><ul><li><p>Experience developing or integrating AI-enabled solutions, including generative AI, large language models (LLMs) and agent-based capabilities.</p></li><li><p>Experience using AI-assisted development tools</p></li></ul><p>Experience with Microsoft Azure, GitLab CI/CD or similar platforms</p><p><strong>Be part of shaping the Gold Coast’s future</strong></p><p>The Gold Coast is inspired by lifestyle and driven by opportunity. We are the second largest Council in Australia.</p><p>We care about being the most flexible government organisation in Australia. We have a range of benefits to help you create the right balance:</p><ul><li><p>9-day fortnight</p></li></ul><ul><li><p>Flexible work arrangements to suit your lifestyle, including hybrid/work from home options, flexible working hours and locations</p></li></ul><ul><li><p>Personal and professional development courses</p></li></ul><ul><li><p>Access to 350+ fitness facilities through Fitness Passport</p></li></ul><ul><li><p>4 free confidential counselling sessions a year for you or an immediate family member</p></li></ul><ul><li><p>1 free nutritionist and financial advice session per year</p></li></ul><p></p><p>We pride ourselves on our shared mission of being a high-performing, customer-focused organisation which delivers value-for-money services to the community.</p><p><strong>How to apply</strong><br>To submit your application, please click apply now and complete the application form. You will be required to upload your resume and a cover letter (no more than two pages) outlining how your skills, experience and personal attributes will enable you to be successful in this role. Please note that you may also be asked to provide relevant qualifications, where applicable.</p><p><strong>Contact Person</strong> Ashley Shannon</p><p><strong>Contact Email</strong> <a href=\"mailto:ashannon@goldcoast.qld.gov.au\">ashannon@goldcoast.qld.gov.au</a></p><p><strong>Closing Date</strong> Tuesday 29th December 2026 /11:59pm AEDT</p><p></p><p>Our selection process may include a one-way video interview via Criteria, a face-to-face or virtual interview via Microsoft Teams, reference checks via Xref and additional checks including police checks, employment history checks, qualification checks, pre-employment medical reviews and drug and alcohol testing.</p><p><em>We’re committed to creating a diverse workplace and inclusive culture. We take pride in people who align with our high-performance principles. We believe that the diverse makeup of our workforce reflects the community we serve. We welcome applications from people of all backgrounds, experiences and identities, and encourage candidates to discuss any support or adjustments they may need throughout the recruitment process.</em></p>",
+      "keywords": [
+        "developer"
+      ]
+    },
+    {
+      "job_id": "96413169",
+      "job_title": "BI Developer - Data Engineering / Microsoft Fabric (6-Month Contract)",
+      "business_name": "Shred-X",
+      "work_type": "Contract/Temp",
+      "job_type": "Developers/Programmers",
+      "pay_range": "",
+      "area": "Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96413169",
+      "advertiser_id": "21275137",
+      "posted_date": "2026-12-10T22:25:05Z",
+      "job_description": "<p><strong>Shape the Future of Data &amp; Reporting at Shred-X</strong></p><p>Are you an experienced BI Developer with data engineering and Microsoft Fabric experience who enjoys transforming data into meaningful business insights? Do you thrive on building modern analytics solutions, mentoring others, and driving continuous improvement?</p><p>Shred-X, part of the Freightways Group, one of Australasia's largest logistics and information management organisations, is seeking a highly capable BI Developer with data engineering and Microsoft Fabric experience to join our team on an initial 6-month contract.</p><p>This is an exciting opportunity to play a key role in evolving our data and reporting ecosystem, helping the business make smarter decisions through scalable data platforms, modern reporting solutions, and best-practice analytics.</p><p>If you're passionate about data engineering, Microsoft Fabric, Power BI, and enabling organisations to become truly data-driven, we'd love to hear from you.</p><p><strong>About the Role</strong></p><p>As our BI Developer - data engineer and Microsoft Fabric, you'll be responsible for designing and delivering modern data and reporting solutions while supporting the development of internal BI capability. This is a hands-on role where you'll work closely with stakeholders across the business to deliver impactful insights and enhance our analytics platform.</p><p><strong>Key Responsibilities</strong></p><ul> <li>Design, develop, and maintain Microsoft Fabric solutions, including Lakehouses, Data Warehouses, Data Pipelines, and Semantic Models</li> <li>Build and deploy high-quality Power BI dashboards and reports that provide clear, actionable business insights</li> <li>Partner with business stakeholders to understand reporting requirements and translate them into effective analytics solutions</li> <li>Develop and optimise data pipelines to ensure data quality, performance, reliability, and scalability</li> <li>Support and maintain the existing SSAS environment where required</li> <li>Mentor and support internal developers, promoting best practices in BI development, data modelling, and reporting</li> <li>Create and maintain technical documentation, standards, and governance frameworks</li> <li>Drive adoption of modern analytics and data engineering practices across the organisation</li> </ul><p><strong>About You</strong></p><p>You are a technically strong BI developer with experience in data engineering and Microsoft Fabric who combines hands-on development expertise with a passion for coaching and collaboration.</p><p><strong>Essential Skills &amp; Experience</strong></p><ul> <li>Proven experience delivering enterprise reporting and analytics solutions using Microsoft Fabric and Power BI</li> <li>Strong SQL development skills and expertise in dimensional and analytical data modelling</li> <li>Experience working with:</li> <ul> <li>Microsoft Fabric Data Factory</li> <li>Data Pipelines and Copy Jobs</li> <li>Lakehouses and Data Warehousing</li> <li>Medallion Architecture (Bronze, Silver, Gold)</li> <li>Power BI Semantic Models and DAX</li> <li>PySpark (Python), Spark SQL, and T-SQL</li> </ul> <li>Strong understanding of data governance, performance optimisation, and data quality principles</li> <li>Experience working with legacy reporting environments, including SQL Server Analysis Services (SSAS)</li> <li>Excellent stakeholder engagement, communication, and problem-solving skills</li> <li>Demonstrated experience mentoring or supporting other developers</li> </ul><p><strong>Desirable</strong></p><ul> <li>Experience within logistics, transport, document management, secure destruction, or similar operational industries</li> <li>Exposure to large-scale enterprise data environments</li> <li>Experience contributing to BI strategy, standards, and capability uplift initiatives</li> </ul><p><strong>Why Join Shred-X?</strong></p><p>At Shred-X, you'll have the opportunity to make a genuine impact while working with a respected national organisation committed to sustainability, security, and continuous improvement.</p><p><strong>We Offer</strong></p><ul> <li>The opportunity to shape and influence the future of data and analytics within the business</li> <li>A supportive and collaborative environment where knowledge sharing is encouraged</li> <li>Exposure to modern Microsoft data technologies and enterprise-scale projects</li> <li>The backing of the Freightways Group, a leading Australasian organisation</li> <li>An initial 6-month contract with strong potential for extension</li> <li>The chance to leave a lasting legacy through capability development and improved business intelligence outcomes</li> </ul><p><strong>Apply Now</strong></p><p>If you're ready to help transform the way data is used across Shred-X and build the next generation of reporting and analytics capabilities, we'd love to hear from you. Apply today and be part of our data-driven future.</p><p>We're proud to be an equal opportunity employer and welcome applicants from diverse backgrounds, experiences, and perspectives. </p>",
+      "keywords": [
+        "bi",
+        "developer",
+        "data",
+        "engineering",
+        "microsoft",
+        "fabric",
+        "month"
+      ]
+    },
     {
       "job_id": "96377108",
       "job_title": "I.T Support Analyst (Level 1)",
@@ -358,24 +393,6 @@
         "i.t",
         "support",
         "analyst"
-      ]
-    },
-    {
-      "job_id": "96344622",
-      "job_title": "DevOps Engineer",
-      "business_name": "Aster Home Care",
-      "work_type": "Full time",
-      "job_type": "Engineering - Software",
-      "pay_range": "",
-      "area": "Miami, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/96344622",
-      "advertiser_id": "45848280",
-      "posted_date": "2026-12-07T22:55:10Z",
-      "job_description": "Tired of sprint ceremonies, Jira tickets and layers of sign-off before you can touch a server? At Aster, you won't be lost in process. We're looking for a hands-on DevOps Engineer who wants real autonomy, ownership of infrastructure end-to-end and the satisfaction of building something that actually runs.<br><br> <strong>About Us:</strong><br> Aster Home Care was built by nurses who got tired of the frustrations they saw in the sector, so they created something better. We're a Northern NSW &amp; Southeast QLD based community nursing provider that is genuinely run by nurses, for nurses. Our team delivers exceptional 24/7 care to clients in their own homes, and the people leading that work are the same ones shaping how it's done. At Aster, everything we do is guided by our BRAVE values, and we look for people who live them too.<br><br><strong>B</strong> – Bold Decisions <strong>R</strong> – Remember &amp; Respect <strong>A</strong> – Anchored in Excellence<strong> V</strong> – Value Each Other <strong>E</strong> – Elevate Our Team<br><br> <strong>About the Role:</strong><br> As our DevOps Engineer, you'll manage our VPS and dedicated server fleet directly, working closely with our software engineers to keep applications secure, performant and highly available. You'll also get hands-on with the codebase itself scripts, APIs, and deployment tooling. <br><br>This includes:<br> <ul> <li>Provisioning, configuring and maintaining VPS and dedicated servers across multiple hosting providers</li> <li>Monitoring system health, resource usage and performance and applying OS updates, security patches and configuration changes in a controlled manner</li> <li>Implementing and maintaining backup and disaster recovery procedures</li> <li>Writing and maintaining Bash scripts to automate deployments, backups and system maintenance</li> <li>Developing and enhancing internal tools and services using TypeScript, and streamlining CI/CD pipelines</li> <li>Hardening systems to meet medical software security requirements, managing access controls, encryption and audit logging, and keeping infrastructure aligned with relevant compliance frameworks</li> <li>Working closely with software engineers to support deployments, troubleshoot production issues, and provide technical input into architecture and scaling decisions</li> </ul> <strong>Why Join Aster Home Care?<br></strong><br> You'll have ownership of your domain, direct access to the engineering team and the autonomy to make infrastructure decisions rather than wait for sign-off. You won't be one of many in a large ops team buried in process; you'll be the person who makes the infrastructure actually work.<br><br> In addition to a competitive package, you'll enjoy a generous birthday bonus, employee referral incentives and access to our Employee Assistance Program (EAP).<br><br> <strong>Role Requirements:<br><br></strong>You will require relevant experience and skills including:<br> <ul> <li>Must be based in Australia, ideally on the East Coast (Brisbane, Sydney or Gold Coast preferred)</li> <li>Strong experience with Linux server administration (Debian preferred)</li> <li>Proven track record managing VPS and dedicated servers in production</li> <li>Proficiency in Bash scripting and automation</li> <li>Practical experience with TypeScript for backend tooling or API development</li> <li>Familiarity with containerisation (Docker, Docker Compose, or similar)</li> <li>Solid understanding of networking, firewalls, DNS, and SSL/TLS</li> <li>Experience implementing security best practices for production systems</li> <li>Ability to self-manage, prioritise, and deliver without constant oversight</li> </ul> Desirable (but not essential):<br> <ul> <li>Experience in the medical, health tech, or other compliance-heavy industries</li> <li>Familiarity with database management (MongoDB, PostgreSQL, ClickHouse, etc.)</li> <li>Knowledge of CI/CD systems (GitHub Actions, GitLab CI, etc.)</li> <li>Comfort working with Traefik or other reverse proxies</li> </ul> Hit \"Apply\" now or email <a href=\"mailto:recruitment@asterhomecare.com.au\">recruitment@asterhomecare.com.au</a>, we'd love to have a conversation.<br><br>Please note we are not able to sponsor therefore you must be based in Australia with valid working rights.",
-      "keywords": [
-        "devops",
-        "engineer"
       ]
     },
     {
@@ -1125,24 +1142,6 @@
       ]
     },
     {
-      "job_id": "95817441",
-      "job_title": "Data Engineer",
-      "business_name": "Hays | Technology",
-      "work_type": "Full time",
-      "job_type": "Engineering - Software",
-      "pay_range": "Daily rate",
-      "area": "Coolangatta, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95817441",
-      "advertiser_id": "29308243",
-      "posted_date": "2026-11-11T00:30:34Z",
-      "job_description": "<p>Looking for Data Engineer - Gold Coast based - Coolangatta<br><br></p><strong>About the Role:</strong><br><strong>Project Description: Data Platform / Snowflake Transformation - Requirement</strong><br><ul><li>The organisation is currently undertaking a large-scale data platform transformation, working alongside a third-party implementation/vendor partner.</li><li>They are looking to bring in experienced contract resources to supplement the vendor team and internal capability, particularly around the technical strategy and delivery of the new data environment.</li><li>The initial requirement is likely to be around four roles, although two are immediate priorities.</li><li>They are looking for people who can start within the next 2-3 weeks.</li><li>Initial contracts will be for 6 months, with the potential for the right individuals to move into permanent positions longer term.</li><li>The vendor is ready to commence, so these resources are needed quickly to work alongside the vendor and help shape and execute the data strategy.</li><li><strong>Key experience require</strong><strong>d: </strong><ul><li>Strong experience delivering large-scale data platform / data transformation programs.</li><li>Proven experience migrating legacy SQL databases into a modern Enterprise Data Warehouse (EDW) environment.</li><li>Strong Snowflake experience, with Snowflake sitting at the centre of the target data architecture.</li><li>Experience designing and/or delivering data ingestion pipelines.</li><li>Experience with cloud-hosted data solutions, ideally across Azure or AWS.</li><li>Comfortable working closely with third-party vendors/consultancies, internal stakeholders and technical teams.</li><li>They need senior, hands-on people rather than junior resources. Someone who can come in, understand the environment quickly and contribute to both the strategy and delivery rather than needing significant direction.</li></ul></li></ul><strong>Data Engineer skill requirement: </strong><br>The Data Engineer builds the pipelines and data structures that move data from the legacy environment into Snowflake and make it usable.<br><ul><li>Extracting data from legacy SQL databases</li><li>Designing and building ingestion pipelines</li><li>ETL/ELT development</li><li>Transforming and loading data into Snowflake</li><li>SQL development</li><li>Data modelling and EDW structures</li><li>Data quality and reconciliation</li><li>Pipeline orchestration</li><li>Performance optimisation</li><li>Potentially tools such as DBT, Azure Data Factory, Databricks, Airflow or Snowflake-native tooling, depending on their chosen architecture</li></ul> <br><strong>What you need to do now:</strong><br>If you're interested in this role, click 'APPLY NOW' to forward an up-to-date copy of your CV, or call now (Himanshu Gupta - <a href=\"tel:+61 (07) 3243 3014\">+61 (07) 3243 3014</a> / <a href=\"mailto:Himanshu.Gupta@Hays.com.au\">Himanshu.Gupta@Hays.com.au</a><br>If this job isn't quite right for you, but you are looking for a new position, please contact us for a confidential discussion about your career.<br>",
-      "keywords": [
-        "data",
-        "engineer"
-      ]
-    },
-    {
       "job_id": "96319516",
       "job_title": "IT Service Desk Analyst",
       "business_name": "Stratco",
@@ -1160,28 +1159,6 @@
         "service",
         "desk",
         "analyst"
-      ]
-    },
-    {
-      "job_id": "95790328",
-      "job_title": "Cyber Security and/or Software Development Course Coach",
-      "business_name": "Equinim College of Technology",
-      "work_type": "Part time",
-      "job_type": "Security",
-      "pay_range": "$45 per hour",
-      "area": "Southport, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95790328",
-      "advertiser_id": "62661973",
-      "posted_date": "2026-11-10T00:38:44Z",
-      "job_description": "<p>Are you a fun, passionate &amp; caring person looking to develop your training skills in a positive, flexible environment?</p><p>We are looking for enthusiastic and people-focused individuals that love to share their knowledge and skills with others. Candidates will have great communication skills with a diverse scope of people and willingness to learn and serve students towards a greater understanding.&nbsp;This role is remote and is suited for people all across Australia.</p><p><br></p><p><strong>Application Information:</strong></p><p>To apply for this role, you must:</p><ol><li><p>Provide a resume and short cover letter highlighting your experience, knowledge, and skills relevant to this role. (Submit this via Seek)</p></li><li><p>Create and send a short video (no longer that 1-2 minutes) answering the question \"What do you think makes a GREAT coach?\" - Please include the link to this video into your cover letter - It can be completed via Loom or any other shareable video format. <strong>Please note, applications with a video submission will be prioritised due to the online nature of the role.</strong></p></li></ol><p><br></p><p><br><strong>Job Role:</strong><br>Provide education and training to students via <strong>Online Course Coaching.</strong></p><p>Being a Course Coach involves:</p><ul><li><p>Tutoring and teaching adult learners. This is done by having consistent communication with students via Zoom calls, phone or written communication.</p></li><li><p>General support and connection with students about course questions, the industry and study requirements.</p></li><li><p>Scheduling and time management skills are required for a successful candidate.</p></li><li><p>Working with a passionate team to ensure student success.</p></li></ul><p><br></p><p>We are currently hiring course coaches with Cyber Security skills and experience or Full Stack Web Development skills. If you meet either one of these skills please apply below!<br><br></p><p><strong>Skills Needed Cyber:</strong></p><ul><li><p>Experience with Cyber Security Systems and Tools (Basic Cloudflare, AWS, Wireshark, Virtual Machines)</p></li><li><p>Strong understanding of Cyber Security foundations</p></li><li><p>Industry experience is preferred although anyone with general industry experience and a fantastic attitude will be considered!</p></li></ul><p><br></p><p><strong>Skills Needed Web Development:</strong></p><ul><li><p>Experience in Full Stack Web Development</p></li><li><p>Proficiency with at least 2 programming languages (HTML, CSS, JavaScript, Python)</p></li><li><p>Experience with Github and SQL or similar database programing</p></li><li><p>Experience with Blockchain and AI / ML is preferred</p></li></ul><p><br></p><p><strong>Universal Training Skills:</strong></p><ul><li><p>Strong English Communication Skills</p></li><li><p>Computer with appropriate microphone and camera settings to host a zoom call</p></li><li><p>Flexible availability to communicate with students</p></li><li><p>Valid TAE (training and assessment) qualification - if you do not have this, be willing to obtain the qualification.</p></li><li><p>A positive, upbeat and enthusiastic attitude&nbsp;<br>&nbsp;</p></li></ul><p><strong>Salary</strong>:</p><p>This is a part-time role. The part-time rate for a Course Coach for this particular role is $45 per hour. Successful candidates will be doing 10 hours per week.</p><p>This job is dependent on student availability and self-autonomy for scheduling. Hours are averaged across the week, with hours being dependent on student availability.</p><p><br></p><p><strong>About Us</strong></p><p>We are a Vocational Education and Training Organisation who's team has been operating for over 10 years in this space. We make sure to always focus on delivering quality materials, practical training and always aim to find new ways that can raise the bar across different industries. What sets us apart is our commitment to and incredible student experience whilst studying.</p><p><br></p><p>We work together; listening and challenging to create a supportive work environment whereby everyone works together and is equal.<br></p><p>We are hiring ASAP so if you think this role suits you, we would love to get in touch with you.<br></p><p>Work with us, to work together, and as a team let's inspire the next round of industry leaders!</p>",
-      "keywords": [
-        "cyber",
-        "security",
-        "software",
-        "development",
-        "course",
-        "coach"
       ]
     }
   ]
