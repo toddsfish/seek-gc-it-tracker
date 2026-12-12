@@ -1,338 +1,333 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-11T19:55:33.761172+10:00",
-  "total_jobs": 43,
+  "scraped_at": "2026-12-12T20:21:56.865743+10:00",
+  "total_jobs": 40,
   "keywords": [
     {
       "term": "engineer",
-      "count": 13,
-      "share": 0.3023
+      "count": 12,
+      "share": 0.3
     },
     {
       "term": "it",
-      "count": 11,
-      "share": 0.2558
+      "count": 8,
+      "share": 0.2
     },
     {
       "term": "support",
-      "count": 9,
-      "share": 0.2093
+      "count": 7,
+      "share": 0.175
     },
     {
       "term": "systems",
-      "count": 7,
-      "share": 0.1628
+      "count": 6,
+      "share": 0.15
     },
     {
       "term": "analyst",
       "count": 6,
-      "share": 0.1395
+      "share": 0.15
     },
     {
       "term": "developer",
       "count": 6,
-      "share": 0.1395
+      "share": 0.15
     },
     {
       "term": "software",
       "count": 6,
-      "share": 0.1395
+      "share": 0.15
     },
     {
       "term": "data",
       "count": 4,
-      "share": 0.093
-    },
-    {
-      "term": "business",
-      "count": 3,
-      "share": 0.0698
+      "share": 0.1
     },
     {
       "term": "officer",
       "count": 3,
-      "share": 0.0698
+      "share": 0.075
     },
     {
       "term": "technician",
       "count": 3,
-      "share": 0.0698
+      "share": 0.075
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.0698
+      "share": 0.075
     },
     {
       "term": "solutions",
       "count": 2,
-      "share": 0.0465
+      "share": 0.05
+    },
+    {
+      "term": "business",
+      "count": 2,
+      "share": 0.05
     },
     {
       "term": "stack",
       "count": 2,
-      "share": 0.0465
+      "share": 0.05
     },
     {
       "term": "engineering",
       "count": 2,
-      "share": 0.0465
+      "share": 0.05
     },
     {
       "term": "microsoft",
       "count": 2,
-      "share": 0.0465
+      "share": 0.05
     },
     {
       "term": "service",
       "count": 2,
-      "share": 0.0465
+      "share": 0.05
     },
     {
       "term": "desk",
       "count": 2,
-      "share": 0.0465
+      "share": 0.05
     },
     {
       "term": "administrator",
       "count": 2,
-      "share": 0.0465
+      "share": 0.05
     },
     {
       "term": "security",
       "count": 2,
-      "share": 0.0465
+      "share": 0.05
     },
     {
       "term": "automation",
       "count": 2,
-      "share": 0.0465
+      "share": 0.05
     },
     {
       "term": "architect",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "transformation",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "insights",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "clinical",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "bi",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "fabric",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "month",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "i.t",
       "count": 1,
-      "share": 0.0233
-    },
-    {
-      "term": "helpdesk",
-      "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "photocopier",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "pos",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "field",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "desktop",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "dispatch",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "demand",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "request",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "ict",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "intelligence",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "infrastructure",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "pmo",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "coordinator",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "cyber",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "overnight",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "digital",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "forensic",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "investigator",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.0233
+      "share": 0.025
     }
   ],
   "jobs": [
@@ -1082,63 +1077,6 @@
         "photocopier",
         "pos",
         "technician"
-      ]
-    },
-    {
-      "job_id": "95825504",
-      "job_title": "Head of IT & Business Systems",
-      "business_name": "TANK STREAM DESIGN PTY LTD",
-      "work_type": "Full time",
-      "job_type": "Management",
-      "pay_range": "",
-      "area": "Burleigh Heads, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95825504",
-      "advertiser_id": "24020841",
-      "posted_date": "2026-11-11T04:33:03Z",
-      "job_description": "<p><strong>About us</strong></p><p>Born and bred on the Gold Coast, our company designs and develops unique lifestyle apparel, headwear, sunglasses and accessories for quality retailers around the world. Our market leading brands are designed and developed by our talented in-house team with an eye for quality, attention to detail and a passion for the outdoor lifestyle.</p><p>From humble beginnings, we have experienced continuous growth over the last 25 years. We are now stocked in retailers all over Australia, Japan, New Zealand, the Caribbean, Canada and the USA. We have established an excellent reputation for innovative and quality products that our retailers and consumers love equally.</p><p><br></p><p><strong>Role Summary</strong></p><p>The <strong>Head of IT &amp; Business Systems</strong> is responsible for leading the growth and implementation of the company’s technology strategy and enhancing business systems to support growth, efficiency, and innovation. This role oversees the design, implementation, security, and optimisation of all IT infrastructure and business applications, ensuring systems are reliable, scalable, and aligned with business objectives.</p><p>The role partners with Department Heads to identify and implement technology solutions that improve processes, drive operational efficiencies, and support cross-departmental collaboration. It is accountable for application development, system integrations, data management, and continuous improvement of IT tools, ensuring that technology enables informed decision-making and supports both strategic and operational goals. As a forward-thinking leader, you will be highly proficient in using Artificial Intelligence (AI) to streamline and enhance business systems, championing the adoption of AI technologies across the organisation to uncover opportunities for automation, smarter decision-making, and structural efficiency.</p><p>Project management is a key aspect of this role, including planning, executing, and delivering technology initiatives on time and within budget. The Head of IT &amp; Business Systems also manages vendor relationships, IT budgets, and ensures compliance with internal standards and best practices.</p><p><br></p><p><strong>Key Responsibilities</strong></p><p><strong>Technology Strategy</strong></p><ul><li><p>Ensure IT initiatives support overall company strategy and drive growth.</p></li><li><p>Drive innovation and adoption of emerging technologies, including AI, to maintain competitive advantage.</p></li><li><p>Develop and maintain the IT roadmap.</p></li><li><p>Oversee planning and delivery of IT projects, ensuring alignment with strategic priorities.</p></li></ul><p><strong>AI, Automation &amp; Innovation</strong></p><ul><li><p>Leverage deep proficiency in AI to evaluate, pilot, and embed intelligent tools that streamline workflows and enhance existing business systems.</p></li><li><p>Identify operational bottlenecks and deploy AI-driven automation (e.g., machine learning, predictive analytics, generative AI) to eliminate manual processes.</p></li><li><p>Establish frameworks and best practices for the ethical, secure, and effective use of AI tools across the organization.</p></li></ul><p><strong>Business Systems &amp; Applications</strong></p><ul><li><p>Lead the development, improvement, and integration of business systems and applications (ERP, CRM, POS, BI, PLM, etc.).</p></li><li><p>Ensure applications are integrated seamlessly across departments, improving workflow and data accuracy with a continuous improvement mindset.</p></li><li><p>Evaluate and implement new technology solutions to enhance business processes and support decision-making.</p></li><li><p>Oversee data warehouse strategy, analytics tools, and system enhancements.</p></li><li><p>Manage projects related to system upgrades, integrations, and new application implementations.</p></li></ul><p><strong>IT Operations</strong></p><ul><li><p>Enhance efficiency, reliability, and scalability of infrastructure and business systems.</p></li><li><p>Maintain IT uptime and infrastructure reliability through day-to-day monitoring and maintenance.</p></li><li><p>Manage internal and external IT vendors to maintain service levels and cost efficiency.</p></li><li><p>Implement backup, disaster recovery, and business continuity plans.</p></li><li><p>Provide onboarding and offboarding functionality across IT systems and security.</p></li><li><p>Work closely with service providers to ensure hardware is fit for purpose and suitable for a global business structure.</p></li></ul><p><strong>Cross-Department Collaboration &amp; Efficiency</strong></p><ul><li><p>Partner with Department Heads to identify and implement opportunities to drive operational efficiencies through technology.</p></li><li><p>Translate business requirements into IT solutions, managing projects, timelines, and budgets.</p></li><li><p>Ensure applications are fully utilized and understood by teams to maximize functionality.</p></li><li><p>Provide technology guidance and training to staff to ensure adoption of systems and processes.</p></li></ul><p><strong>Governance &amp; Security</strong></p><ul><li><p>Establish IT policies, standards, and governance frameworks.</p></li><li><p>Manage IT budgets and ensure cost-effective technology investments.</p></li><li><p>With third-party assistance, oversee cybersecurity initiatives, including risk assessments, user governance, IT policies, and incident response.</p></li></ul><p><br></p><p><strong>About You:</strong></p><p>The ideal candidate will possess a strong analytical mindset, excellent communication skills, and a deep understanding of IT strategy, business systems, infrastructure management, and technology-driven process improvement. Of course, your leadership extends to coaching and developing teams and nurturing high-performance cultures. You will possess a passion for leadership and an innate drive for success.</p><p><br></p><p><strong>Qualifications &amp; Experience</strong></p><ul><li><p>Bachelor’s degree in Computer Science, Information Technology, Business Information Systems, or a related field; MBA or relevant post-grad preferred.</p></li><li><p>Proven track record in a senior IT leadership role (e.g., Head of IT, IT Director, or Business Systems Manager), ideally within a scaling or global business structure.</p></li><li><p>Strong hands-on experience managing and integrating enterprise business systems such as ERP, CRM, POS, BI, and PLM.</p></li><li><p>Demonstrated experience successfully auditing, piloting, and deploying AI solutions or machine learning models to optimise business operations.</p></li><li><p>Deep practical knowledge of modern AI tools, predictive analytics, generative AI, and robotic process automation (RPA) to drive business efficiency.</p></li><li><p>Solid understanding of data warehousing, data governance, and business intelligence tools to enable data-driven decision-making.</p></li><li><p>Proven success leading complex, cross-departmental technology projects on time and within budget using structured methodologies.</p></li><li><p>Firm grasp of cybersecurity principles, risk assessments, and compliance frameworks, including the specific data privacy implications of utilizing AI.</p></li><li><p>Strong commercial acumen with experience negotiating vendor SLAs and managing comprehensive IT budgets.</p></li><li><p>Exceptional communication skills with the ability to translate complex AI and IT concepts into actionable business strategies for non-technical Department Heads.</p></li></ul><p><br></p><p><strong>For You:</strong></p><p>We offer a highly competitive salary.</p><p>As a valued member of our team, you'll play a pivotal role in our company's success and you will be part of a collaborative and passionate team.</p><p>We're a genuine, rapidly growing, business in a vibrant Burleigh Heads location with bright, clean, sunny offices. We are deeply invested in our staff's well-being, and we actively support environmental initiatives.</p><p>We prioritise work-life balance and prioritise the personal well-being of our employees. Moreover, we're committed to fostering growth and development opportunities, both personally and professionally, and we have a culture of nurturing talent from within. If you possess the skills and experience to drive strategic initiatives and optimise our commercial performance, we invite you to apply for this exciting opportunity.</p><p>Our great company culture is rooted in our core values.</p><p>We warmly welcome people from a wide range of backgrounds that love adventure, design, nature and enabling our customers to enjoy their life more. People like you, help us get better daily.</p>",
-      "keywords": [
-        "it",
-        "business",
-        "systems"
-      ]
-    },
-    {
-      "job_id": "95823928",
-      "job_title": "IT Support Engineer",
-      "business_name": "Neteffects",
-      "work_type": "Full time",
-      "job_type": "Help Desk & IT Support",
-      "pay_range": "",
-      "area": "Ashmore, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95823928",
-      "advertiser_id": "35973684",
-      "posted_date": "2026-11-11T03:48:09Z",
-      "job_description": "<p><strong>Looking for an IT role where you can actually build your skills, work with great technology and have some freedom in how you get the job done?</strong></p><p>Neteffects is looking for an enthusiastic <strong>Support Engineer</strong> to join our growing team.</p><p>Based on the Gold Coast, Neteffects has been providing IT consulting, managed services and technology support to organisations in Australia and around the world for more than 26 years.</p><p>With continued growth and expansion, we're looking for another great person to join our team.</p><p>This is a <strong>full-time position</strong>, preferably based on the Gold Coast, with the opportunity to work across a diverse range of customer environments, technologies and projects.</p><p><strong>The Role</strong></p><p>As a Support Engineer, you'll be part of the team responsible for supporting and managing our customers' technology environments.</p><p>This isn't a role where we expect you to know everything from day one. <strong>Training and support will be provided</strong>, with the aim of developing your skills and progressively involving you in more complex support, implementation projects and the ongoing management of customer networks.</p><p>Depending on your experience, your day could include:</p><ul><li><p>Troubleshooting Windows desktop and application issues</p></li><li><p>Supporting Microsoft 365, Teams, SharePoint and OneDrive</p></li><li><p>Managing user accounts, permissions, MFA and Microsoft Entra ID</p></li><li><p>Supporting Windows Server and Active Directory environments</p></li><li><p>Troubleshooting networks, switches, Wi-Fi, firewalls and VPNs</p></li><li><p>Assisting with Microsoft Azure and cloud environments</p></li><li><p>Supporting Microsoft Intune and managed endpoints</p></li><li><p>Monitoring and maintaining customer systems</p></li><li><p>Managing patching, software deployment and endpoint security</p></li><li><p>Troubleshooting backup and recovery issues</p></li><li><p>Working with virtualised server environments</p></li><li><p>Using remote monitoring, management and ticketing platforms</p></li><li><p>Providing remote and onsite customer support</p></li><li><p>Assisting senior engineers with infrastructure, cloud and security projects</p></li><li><p>Maintaining accurate technical documentation</p></li></ul><p>Our engineers work across desktop, Microsoft 365, device, application, network and infrastructure troubleshooting, with experienced senior engineers available for escalation of more complex cloud, identity, security and infrastructure issues.</p><p><strong>Technologies You'll Work With</strong></p><p>Neteffects works across a wide range of technologies and vendors, including:</p><ul><li><p>Microsoft 365</p></li><li><p>Microsoft Azure</p></li><li><p>Microsoft Entra ID</p></li><li><p>Microsoft Intune</p></li><li><p>Windows Server</p></li><li><p>Cisco</p></li><li><p>Cisco Meraki</p></li><li><p>AWS</p></li><li><p>Veeam</p></li><li><p>ConnectWise</p></li><li><p>Lenovo</p></li><li><p>Endpoint and cybersecurity technologies</p></li><li><p>Hyper-V and VMware</p></li><li><p>Networking, switching, firewalls and wireless infrastructure</p></li></ul><p>The breadth of the role is significant. Current Neteffects work includes technologies and projects involving Intune, Purview, Conditional Access, Exchange Online, certificate services, domain controllers, virtual machines, switching and firewall infrastructure.</p><p><strong>What We're Looking For</strong></p><p>We're interested in people who are genuinely enthusiastic about technology and want to continue developing their skills.</p><p>You don't need to tick every box.</p><p>Experience in any of the following would be advantageous:</p><ul><li><p>Microsoft 365 or Microsoft environments</p></li><li><p>Windows desktops and servers</p></li><li><p>Active Directory and Entra ID</p></li><li><p>Cisco or Meraki networking</p></li><li><p>Azure or AWS</p></li><li><p>Firewalls, switching, Wi-Fi and VPNs</p></li><li><p>Veeam or other backup platforms</p></li><li><p>RMM and ticketing platforms</p></li><li><p>PowerShell</p></li><li><p>MSP or IT service provider environments</p></li></ul><p>A relevant <strong>degree, Microsoft certification or Cisco certification</strong> would be advantageous, but practical skills, attitude and your ability to learn are equally important.</p><p><strong>More Than Technical Skills</strong></p><p>We're looking for someone who:</p><ul><li><p>Enjoys solving problems</p></li><li><p>Takes ownership rather than simply passing problems on</p></li><li><p>Provides exceptional customer service</p></li><li><p>Communicates well with technical and non-technical people</p></li><li><p>Can manage their own workload and priorities</p></li><li><p>Isn't afraid to ask questions when they don't know something</p></li><li><p>Enjoys learning new technologies</p></li><li><p>Works well as part of a team</p></li><li><p>Takes pride in doing things properly</p></li><li><p>Wants to build a long-term career in IT</p></li></ul><p>Most importantly, we're looking for someone with the <strong>right attitude</strong>.</p><p>Technology can be taught. Curiosity, responsibility and a genuine desire to help customers are much harder to teach.</p><p><strong>Why Neteffects?</strong></p><p>We've always believed that talented people do their best work when they're trusted to do their jobs.</p><p>Our workplace and approach to employment have previously attracted coverage from the <strong>Gold Coast Bulletin, The Australian and American Workplace Magazine</strong>.</p><p>We pride ourselves on creating an enjoyable workplace where people are given flexibility and responsibility.</p><p><strong>Your workday is yours to manage.</strong></p><p>We don't believe in hiring smart people and then unnecessarily telling them how to do their jobs. We want our engineers to take ownership of their work, manage their time responsibly and focus on delivering excellent outcomes for our customers.</p><p>We also offer:</p><ul><li><p>Above-average remuneration</p></li><li><p>A generous bonus and commission system</p></li><li><p>Flexible working arrangements</p></li><li><p>Training and professional development</p></li><li><p>Exposure to a broad range of technologies</p></li><li><p>Opportunities to work on implementation projects</p></li><li><p>Direct access to experienced senior engineers</p></li><li><p>Opportunities to develop into cloud, infrastructure, networking and cybersecurity roles</p></li><li><p>A diverse range of customers and technical environments</p></li></ul><p><strong>Build Your Career With Us</strong></p><p>You won't be restricted to answering the same support calls every day.</p><p>As your experience develops, we'll look to involve you in increasingly complex work across <strong>Microsoft 365, Azure, networking, infrastructure, identity, cybersecurity, backup and cloud technologies</strong>.</p><p>Neteffects' existing service model spans end-user support through to Microsoft 365, Azure, cybersecurity, networking and infrastructure engineering.</p><p>If you're exceptional at what you do, provide <strong>spectacular customer service</strong>, enjoy technology and want to work somewhere that gives you the freedom and opportunity to grow, <strong>we want to hear from you.</strong></p><p><strong>Apply Now</strong></p><p>Send us your CV along with a short introduction telling us about yourself, your current experience and the areas of technology that interest you.</p><p><strong>Neteffects</strong><br><em>Managed IT | Cloud | Infrastructure | Cybersecurity</em></p>",
-      "keywords": [
-        "it",
-        "support",
-        "engineer"
-      ]
-    },
-    {
-      "job_id": "95823629",
-      "job_title": "IT Graduate - Helpdesk Support",
-      "business_name": "Neteffects",
-      "work_type": "Full time",
-      "job_type": "Help Desk & IT Support",
-      "pay_range": "",
-      "area": "Ashmore, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95823629",
-      "advertiser_id": "35973684",
-      "posted_date": "2026-11-11T03:41:18Z",
-      "job_description": "<p>Just finished your IT studies and ready to start your career? Looking for a role where you'll learn from experienced engineers, work with real technology and actually grow?</p><p>Neteffects is looking for an enthusiastic <strong>IT Graduate</strong> to join our helpdesk team in a <strong>Level 1 Support</strong> role.</p><p>Based on the Gold Coast, Neteffects has been providing IT consulting, managed services and technology support to organisations in Australia and around the world for more than 26 years.</p><p>With continued growth and expansion, we're looking for a motivated graduate who wants to build a long-term career in IT.</p><p>This is a <strong>full-time position</strong>, preferably based on the Gold Coast, and is an ideal first step for someone who has recently completed (or is about to complete) a degree, diploma or certification in IT.</p><p><strong>The Role</strong></p><p>As a Level 1 Helpdesk Support Technician, you'll be the first point of contact for our customers when they need help with their technology. You'll log, troubleshoot and resolve everyday IT issues, and escalate more complex problems to our senior engineers.</p><p>We don't expect you to know everything from day one. <strong>Full training and support will be provided</strong>, and you'll work alongside experienced engineers who are happy to share what they know. As your skills and confidence grow, you'll progressively take on more technical work.</p><p>Your day could include:</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Answering support calls, emails and tickets from customers</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Logging, prioritising and updating tickets in our ticketing system</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Troubleshooting Windows desktop, laptop and application issues</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Helping users with Microsoft 365, Outlook, Teams, SharePoint and OneDrive</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Password resets, account unlocks and MFA set-up</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Creating and updating user accounts and basic permissions</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Setting up new computers, phones and peripherals for customers</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Troubleshooting printers, basic network and Wi-Fi connectivity issues</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Installing and updating software</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Providing remote support, with occasional onsite visits</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Escalating more complex issues to senior engineers, and learning from how they resolve them</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Keeping clear notes and maintaining accurate technical documentation</p><p>You'll always have experienced senior engineers available for escalation, so you're never left on your own with a problem you can't solve.</p><p><strong>Technologies You'll Learn</strong></p><p>Neteffects works across a wide range of technologies and vendors. In this role you'll get hands-on exposure to:</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Microsoft 365 and Exchange Online</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Microsoft Entra ID and Active Directory</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Microsoft Intune</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Windows 10/11 and Windows Server</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ConnectWise and remote monitoring and management tools</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Lenovo hardware</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cisco and Cisco Meraki networking</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Veeam backup</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Microsoft Azure and AWS</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Endpoint and cybersecurity technologies</p><p>You won't be expected to be an expert in these from the start. This is where you'll build the practical experience that's hard to get from study alone.</p><p><strong>What We're Looking For</strong></p><p>We're interested in people who are genuinely enthusiastic about technology and keen to learn.</p><p>You don't need commercial experience, and you don't need to tick every box.</p><p>Any of the following would be a bonus:</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A recently completed degree, diploma or TAFE qualification in IT</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Entry-level certifications such as Microsoft 365 Fundamentals, CompTIA A+ or Cisco CCNA (or currently studying towards one)</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Basic knowledge of Windows and Microsoft 365</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An understanding of networking fundamentals (IP addressing, DNS, DHCP, Wi-Fi)</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Experience from an internship, work placement, part-time IT role or volunteer work</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Home lab projects, building your own PCs or tinkering with technology in your own time</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Any customer service experience (retail, hospitality and call centre roles all count)</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A current driver's license</p><p>Practical curiosity, attitude and your ability to learn matter more to us than your résumé.</p><p><strong>More Than Technical Skills</strong></p><p>We're looking for someone who:</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Enjoys solving problems and figuring out how things work</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Is friendly, patient and enjoys helping people</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Provides exceptional customer service</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Communicates clearly with non-technical people</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Takes ownership of tickets and follows them through</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Can stay organised and manage their own workload</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Isn't afraid to ask questions when they don't know something</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Is eager to learn new technologies</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Works well as part of a team</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Takes pride in doing things properly</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Wants to build a long-term career in IT</p><p>Most importantly, we're looking for someone with the <strong>right attitude</strong>.</p><p>Technology can be taught. Curiosity, responsibility and a genuine desire to help customers are much harder to teach.</p><p><strong>Why Neteffects?</strong></p><p>We've always believed that people do their best work when they're trusted and supported.</p><p>Our workplace and approach to employment have previously attracted coverage from the <strong>Gold Coast Bulletin, The Australian and American Workplace Magazine</strong>.</p><p>We pride ourselves on creating an enjoyable workplace where people are given flexibility and responsibility.</p><p>As a graduate, you'll get the structure and guidance you need to find your feet, along with the trust and freedom to take ownership of your work as you grow.</p><p>We also offer:</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Competitive graduate remuneration</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A generous bonus system</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Flexible working arrangements</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Structured on-the-job training and mentoring</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support for professional development and certifications</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Exposure to a broad range of technologies and customer environments</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Direct access to experienced senior engineers</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A clear pathway from helpdesk into Level 2 support, cloud, infrastructure, networking and cybersecurity roles</p><p><strong>Start Your Career With Us</strong></p><p>This isn't a dead-end helpdesk job where you answer the same calls forever.</p><p>As your skills develop, we'll look to involve you in increasingly technical work across <strong>Microsoft 365, Azure, networking, infrastructure, identity, cybersecurity, backup and cloud technologies</strong>.</p><p>Many great engineers start their careers on the helpdesk. Neteffects' service model spans end-user support through to Microsoft 365, Azure, cybersecurity, networking and infrastructure engineering, so there's plenty of room to grow.</p><p>If you're passionate about technology, enjoy helping people, want to provide <strong>spectacular customer service</strong> and are ready to launch your IT career, <strong>we want to hear from you.</strong></p><p><strong>Apply Now</strong></p><p>Send us your CV along with a short introduction telling us about yourself, your studies, any IT experience you have (including personal projects) and the areas of technology that interest you most.</p><p><strong>Neteffects</strong></p><p><em>Managed IT | Cloud | Infrastructure | Cybersecurity</em></p>",
-      "keywords": [
-        "it",
-        "helpdesk",
-        "support"
       ]
     },
     {
