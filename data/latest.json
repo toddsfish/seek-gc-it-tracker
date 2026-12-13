@@ -1,333 +1,333 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-12T20:21:56.865743+10:00",
-  "total_jobs": 40,
+  "scraped_at": "2026-12-13T18:18:12.923527+10:00",
+  "total_jobs": 39,
   "keywords": [
     {
       "term": "engineer",
-      "count": 12,
-      "share": 0.3
+      "count": 11,
+      "share": 0.2821
     },
     {
       "term": "it",
-      "count": 8,
-      "share": 0.2
-    },
-    {
-      "term": "support",
       "count": 7,
-      "share": 0.175
+      "share": 0.1795
     },
     {
       "term": "systems",
       "count": 6,
-      "share": 0.15
+      "share": 0.1538
     },
     {
       "term": "analyst",
       "count": 6,
-      "share": 0.15
+      "share": 0.1538
     },
     {
       "term": "developer",
       "count": 6,
-      "share": 0.15
+      "share": 0.1538
     },
     {
       "term": "software",
       "count": 6,
-      "share": 0.15
+      "share": 0.1538
+    },
+    {
+      "term": "support",
+      "count": 6,
+      "share": 0.1538
     },
     {
       "term": "data",
       "count": 4,
-      "share": 0.1
+      "share": 0.1026
     },
     {
       "term": "officer",
       "count": 3,
-      "share": 0.075
+      "share": 0.0769
     },
     {
       "term": "technician",
       "count": 3,
-      "share": 0.075
+      "share": 0.0769
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.075
+      "share": 0.0769
     },
     {
       "term": "solutions",
       "count": 2,
-      "share": 0.05
+      "share": 0.0513
     },
     {
       "term": "business",
       "count": 2,
-      "share": 0.05
+      "share": 0.0513
     },
     {
       "term": "stack",
       "count": 2,
-      "share": 0.05
+      "share": 0.0513
     },
     {
       "term": "engineering",
       "count": 2,
-      "share": 0.05
+      "share": 0.0513
     },
     {
       "term": "microsoft",
       "count": 2,
-      "share": 0.05
+      "share": 0.0513
     },
     {
       "term": "service",
       "count": 2,
-      "share": 0.05
+      "share": 0.0513
     },
     {
       "term": "desk",
       "count": 2,
-      "share": 0.05
+      "share": 0.0513
     },
     {
       "term": "administrator",
       "count": 2,
-      "share": 0.05
+      "share": 0.0513
     },
     {
       "term": "security",
       "count": 2,
-      "share": 0.05
+      "share": 0.0513
     },
     {
       "term": "automation",
       "count": 2,
-      "share": 0.05
+      "share": 0.0513
     },
     {
       "term": "architect",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "transformation",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "insights",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "clinical",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "bi",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "fabric",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "month",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "i.t",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "photocopier",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "pos",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "field",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "desktop",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "dispatch",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "demand",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "request",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "ict",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "intelligence",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "infrastructure",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "pmo",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "coordinator",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "cyber",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "overnight",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "digital",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "forensic",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "investigator",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.025
+      "share": 0.0256
     }
   ],
   "jobs": [
@@ -1038,25 +1038,6 @@
       "job_description": "<p><strong>About Us:</strong></p><p>Tradezone is one of Australia’s fastest-growing electrical wholesalers. Since launching in 2015, we’ve grown to operate six state-of-the-art distribution centres nationwide, supplying electrical, solar, HVAC, data and safety products to trade professionals across Australia - with further expansion on the horizon.</p><p>As part of the Kingston Group, a privately owned, family-run Australian business with more than 40 years of wholesale and distribution experience, Tradezone combines the scale and capability of a national operation with the culture and values of a close-knit team.</p><p>Technology and innovation are at the heart of what we do. From our real-time online platform and live-stock visibility, to our dedicated national delivery fleet with live tracking, we’re continually investing in smarter, more efficient ways to serve our customers and support our continued growth.</p><p><strong>About the Role:</strong></p><p>Technology drives our business forward, and we’re proud to have our own creative and practical in-house IT and technology teams. We’re seeking a Senior Software Engineer who wants to make a real impact.</p><p>You’ll help design, build and evolve the technology behind our growing national operations, from our real-time online platform and live stock visibility to the systems supporting our distribution centers, offices and customer experience.</p><p>If you enjoy solving meaningful problems and seeing the real-world impact of your work, we’d like to hear from you.</p><p><strong>Your Responsibilities</strong></p><ul><li><p>Design, develop and maintain scalable applications, APIs and integrations.</p></li><li><p>Contribute to software architecture, technical decisions and engineering best practices.</p></li><li><p>Write clean, maintainable and well-tested code.</p></li><li><p>AutoStore / WMS &amp; Robotics Integrations — integrating warehouse management systems with AutoStore or other robotic automation platforms to support inventory, order fulfilment and warehouse operations.</p></li><li><p>Optimise databases, troubleshoot complex issues and improve system performance.</p></li><li><p>Deploy and support production applications, including ongoing maintenance and upgrades.</p></li><li><p>Work with teams across the business to turn operational requirements into practical solutions.</p></li></ul><p><strong>What You’ll Bring</strong></p><p>Good communication skills and the ability to take direction and respond positively to this.</p><p>Substantial hands-on experience building and maintaining production systems, with strong skills in:</p><ul><li><p>Typescript, JavaScript, React, Node.js and Next.js.</p></li><li><p>Python &amp; Flask - Including maintaining and improving legacy applications</p></li><li><p>backend development, APIs, integrations, automation and database access.</p></li><li><p>PostgreSQL and MySQL, with strong understanding of data integrity and migrations.</p></li><li><p>Docker &amp; Dokploy - containerisation, Docker Compose, networking, persistent storage, deployment and application management.</p></li><li><p>APIs, background workers, queues, retries and integration troubleshooting.</p></li><li><p>Testing, debugging and safe deployment of production changes.</p></li><li><p>Ability to understand business workflows and communicate with users.</p></li><li><p>Linux / Debian - deploying, supporting and troubleshooting applications in Debian-based production environments.</p></li><li><p>Nginx &amp; uWSGI - reverse proxying, TLS and Python application serving where required.</p></li><li><p>ElectricSQL / Electric - synchronising PostgreSQL data with client applications.</p></li><li><p>Experience with Warehouse, inventory, logistics or ERP systems; Linux and Docker; barcode scanners and offline-capable applications; AI integrations is highly regarded</p></li></ul><p>You take ownership of your work, communicate clearly and bring a proactive, practical approach to solving problems. You’re comfortable collaborating with technical colleagues and stakeholders across the business.</p><p><strong>Why Tradezone?</strong></p><p>Join a fast-growing Australian business where technology isn’t just part of what we do – it drives us forward.</p><p>With expansive B2B and B2C platforms, complex engineering challenges and ambitious growth plans, you’ll have the opportunity to shape technical solutions, influence how we build and scale, and turn big ideas into real-world impact.</p><p>Work alongside smart, creative people who challenge convention, solve meaningful problems and are always looking for better ways to do things.</p><p>Big ideas. Smart tech. Real impact. If you’re ready to take ownership, push boundaries and help shape what’s next at Tradezone, we’d love to hear from you.</p>",
       "keywords": [
         "software",
-        "engineer"
-      ]
-    },
-    {
-      "job_id": "95848781",
-      "job_title": "IT Support Engineer – Level 1",
-      "business_name": "Cursa Pty Ltd",
-      "work_type": "Full time",
-      "job_type": "Help Desk & IT Support",
-      "pay_range": "",
-      "area": "Biggera Waters, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95848781",
-      "advertiser_id": "25458650",
-      "posted_date": "2026-11-12T03:19:49Z",
-      "job_description": "<p>Cursa Pty Ltd is a Gold Coast-based IT services provider delivering reliable, secure and practical technology solutions to businesses.</p><p>We support our clients across Microsoft 365, cloud services, cybersecurity, networking, backup, endpoint management and day-to-day IT support.</p><p>As Cursa continues to grow, we're looking for an enthusiastic <strong>Level 1 IT Support Engineer</strong> to join our technical team.</p><p>This is a hands-on role suited to someone who enjoys technology, problem solving and helping people. You'll be responsible for providing frontline technical support to our clients while working alongside experienced engineers who can assist with more complex issues.</p><p>You don't need to know everything on day one. We're looking for someone with <strong>good IT fundamentals, strong communication skills, initiative and a genuine desire to develop a career in IT.</strong></p><h2>What you'll be doing</h2><p>As part of the Cursa technical team, you'll:</p><ul><li><p>Respond to incoming client support requests and service tickets</p></li><li><p>Provide friendly and professional Level 1 technical support</p></li><li><p>Troubleshoot Windows desktops, laptops and common business applications</p></li><li><p>Support Microsoft 365 applications including Outlook, Teams, OneDrive and SharePoint</p></li><li><p>Assist with Microsoft 365 user accounts, passwords, groups and permissions</p></li><li><p>Assist with new user onboarding and employee offboarding</p></li><li><p>Configure and deploy desktops, laptops and Microsoft 365 applications</p></li><li><p>Troubleshoot printers, scanners and other business peripherals</p></li><li><p>Assist with basic internet, Wi-Fi and network connectivity issues</p></li><li><p>Assist with email and Outlook troubleshooting</p></li><li><p>Perform basic hardware diagnostics and troubleshooting</p></li><li><p>Provide support remotely, by phone, email and onsite when required</p></li><li><p>Accurately document support requests, troubleshooting and resolutions</p></li><li><p>Keep clients updated throughout the support process</p></li><li><p>Escalate more complex technical issues to Level 2 and senior engineers</p></li><li><p>Maintain and update client technical documentation</p></li></ul><h2>About you</h2><p>We're looking for someone who enjoys technology but also understands that <strong>great IT support is about people as much as computers.</strong></p><p>Ideally, you'll have:</p><ul><li><p>Some previous IT support, Help Desk, Service Desk or similar experience</p></li><li><p>Good Windows 10/11 troubleshooting skills</p></li><li><p>Familiarity with Microsoft 365</p></li><li><p>Basic knowledge of Outlook, Teams, OneDrive and SharePoint</p></li><li><p>An understanding of computer hardware and peripherals</p></li><li><p>Basic networking knowledge</p></li><li><p>Good troubleshooting and problem-solving skills</p></li><li><p>Strong written and verbal communication skills</p></li><li><p>Good organisation and time-management skills</p></li><li><p>Attention to detail</p></li><li><p>The ability to follow documented procedures</p></li><li><p>The ability to work independently while knowing when to ask for assistance</p></li><li><p>A professional and friendly approach when dealing with clients</p></li><li><p>A genuine interest in technology and willingness to learn</p></li></ul><p>Previous experience working for an <strong>MSP or IT service provider</strong> would be beneficial, but isn't essential.</p><h2>Desirable experience</h2><p>Previous exposure to any of the following would be advantageous, but <strong>is not required</strong>:</p><ul><li><p><strong>Microsoft 365 &amp; Cloud:</strong> Microsoft 365 administration, Entra ID, Exchange Online, SharePoint, OneDrive, Intune and Defender.</p></li><li><p><strong>Windows &amp; Networking:</strong> Windows Server, macOS, TCP/IP, DNS, DHCP, business Wi-Fi and general network troubleshooting.</p></li><li><p><strong>MSP &amp; Support Tools:</strong> Autotask PSA, IT Glue, RocketCyber, Inky, Dark Web ID, BullPhish ID, SaaS Alerts, Datto RMM and Datto EDR</p></li><li><p><strong>Backup &amp; Security:</strong> Backup, recovery, endpoint security and related business continuity solutions.</p></li><li><p><strong>Training &amp; Certifications:</strong> Microsoft certifications or other relevant IT qualifications are highly regarded.</p></li></ul><p><strong>Don't tick every box? We'd still encourage you to apply.</strong></p><p>You don't need experience across all of these technologies. We're looking for someone with good technical fundamentals, a willingness to learn and an interest in developing their skills across a broad range of business IT environments.</p><h2>What we offer</h2><ul><li><p>Full-time, permanent position</p></li><li><p>Monday to Friday, 8:30am to 5:00pm</p></li><li><p>Gold Coast-based office</p></li><li><p>Ongoing technical training and professional development</p></li><li><p>Exposure to a wide variety of technologies and client environments</p></li><li><p>Hands-on experience across Microsoft 365, cloud, networking, security and infrastructure</p></li><li><p>Support and mentoring from experienced engineers</p></li><li><p>Opportunities to gradually take ownership of more complex technical work</p></li><li><p>Exposure to project and onsite work as your experience develops</p></li><li><p>A genuine pathway into <strong>Level 2 IT Support and more senior technical roles</strong></p></li><li><p>A team environment where initiative, learning and personal development are encouraged</p></li></ul><h2>Requirements</h2><p>To be considered for this position, applicants must:</p><ul><li><p>Hold a current Australian driver's licence</p></li><li><p>Have strong written and spoken English communication skills</p></li><li><p>Be an Australian citizen or permanent resident with unrestricted working rights</p></li><li><p>Currently reside in Australia</p></li><li><p>Be available for occasional after-hours work if required</p></li><li><p>Be willing to undergo reference and background checks where required</p></li></ul><p>International applications will not be considered for this position.</p><h2>Ready to join Cursa?</h2><p>If you're passionate about technology, enjoy helping people and want an opportunity to <strong>develop your skills and build a long-term career in IT</strong>, we'd like to hear from you.</p><p>Please submit your <strong>current resume and a brief cover letter</strong> outlining your experience, interest in IT and why you'd like to join Cursa.</p><p>Please note that only applicants meeting the criteria outlined above will be contacted as part of the short-listing process.</p><p><strong>No recruitment agencies, please.</strong></p>",
-      "keywords": [
-        "it",
-        "support",
         "engineer"
       ]
     },
