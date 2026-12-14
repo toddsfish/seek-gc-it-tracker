@@ -1,336 +1,384 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-13T18:18:12.923527+10:00",
-  "total_jobs": 39,
+  "scraped_at": "2026-12-14T18:49:31.024106+10:00",
+  "total_jobs": 38,
   "keywords": [
     {
-      "term": "engineer",
-      "count": 11,
-      "share": 0.2821
+      "term": "it",
+      "count": 9,
+      "share": 0.2368
     },
     {
-      "term": "it",
+      "term": "engineer",
+      "count": 9,
+      "share": 0.2368
+    },
+    {
+      "term": "developer",
       "count": 7,
-      "share": 0.1795
+      "share": 0.1842
+    },
+    {
+      "term": "support",
+      "count": 7,
+      "share": 0.1842
     },
     {
       "term": "systems",
       "count": 6,
-      "share": 0.1538
+      "share": 0.1579
     },
     {
       "term": "analyst",
       "count": 6,
-      "share": 0.1538
-    },
-    {
-      "term": "developer",
-      "count": 6,
-      "share": 0.1538
+      "share": 0.1579
     },
     {
       "term": "software",
       "count": 6,
-      "share": 0.1538
-    },
-    {
-      "term": "support",
-      "count": 6,
-      "share": 0.1538
+      "share": 0.1579
     },
     {
       "term": "data",
       "count": 4,
-      "share": 0.1026
+      "share": 0.1053
+    },
+    {
+      "term": "technician",
+      "count": 4,
+      "share": 0.1053
     },
     {
       "term": "officer",
       "count": 3,
-      "share": 0.0769
-    },
-    {
-      "term": "technician",
-      "count": 3,
-      "share": 0.0769
+      "share": 0.0789
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.0769
+      "share": 0.0789
     },
     {
       "term": "solutions",
       "count": 2,
-      "share": 0.0513
+      "share": 0.0526
     },
     {
       "term": "business",
       "count": 2,
-      "share": 0.0513
+      "share": 0.0526
     },
     {
       "term": "stack",
       "count": 2,
-      "share": 0.0513
+      "share": 0.0526
     },
     {
       "term": "engineering",
       "count": 2,
-      "share": 0.0513
+      "share": 0.0526
     },
     {
       "term": "microsoft",
       "count": 2,
-      "share": 0.0513
+      "share": 0.0526
+    },
+    {
+      "term": "field",
+      "count": 2,
+      "share": 0.0526
     },
     {
       "term": "service",
       "count": 2,
-      "share": 0.0513
-    },
-    {
-      "term": "desk",
-      "count": 2,
-      "share": 0.0513
+      "share": 0.0526
     },
     {
       "term": "administrator",
       "count": 2,
-      "share": 0.0513
+      "share": 0.0526
     },
     {
       "term": "security",
       "count": 2,
-      "share": 0.0513
+      "share": 0.0526
     },
     {
       "term": "automation",
       "count": 2,
-      "share": 0.0513
+      "share": 0.0526
     },
     {
       "term": "architect",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "transformation",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "insights",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "clinical",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "openmage",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "magento",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "bi",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "fabric",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "month",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
+    },
+    {
+      "term": "break",
+      "count": 1,
+      "share": 0.0263
+    },
+    {
+      "term": "fix",
+      "count": 1,
+      "share": 0.0263
+    },
+    {
+      "term": "goldcoast",
+      "count": 1,
+      "share": 0.0263
     },
     {
       "term": "i.t",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "photocopier",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "pos",
       "count": 1,
-      "share": 0.0256
-    },
-    {
-      "term": "field",
-      "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "desktop",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "dispatch",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "demand",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "request",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
+    },
+    {
+      "term": "desk",
+      "count": 1,
+      "share": 0.0263
     },
     {
       "term": "ict",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "intelligence",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "infrastructure",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "project",
       "count": 1,
-      "share": 0.0256
-    },
-    {
-      "term": "pmo",
-      "count": 1,
-      "share": 0.0256
-    },
-    {
-      "term": "coordinator",
-      "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "cyber",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "overnight",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "digital",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "forensic",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "investigator",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "customer",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.0256
+      "share": 0.0263
     }
   ],
   "jobs": [
+    {
+      "job_id": "96457537",
+      "job_title": "Field Service Technician (IT Break/Fix) - Goldcoast",
+      "business_name": "Infinet Service Logistics",
+      "work_type": "Full time",
+      "job_type": "Help Desk & IT Support",
+      "pay_range": "",
+      "area": "Southport, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96457537",
+      "advertiser_id": "38754174",
+      "posted_date": "2026-12-14T05:04:20Z",
+      "job_description": "<h2><strong>About the Role</strong></h2><p>Infinet Service Logistics is seeking motivated and customer focused <strong>Field Service Technicians</strong> to join our Gold Coast team.</p><p>You will provide onsite break/fix, repair, maintenance and support services for laptops, desktops, monitors, peripherals and other ICT equipment across commercial and enterprise customer environments.</p><h2><strong>Key Responsibilities</strong></h2><ul><li><p>Diagnose and repair IT hardware faults onsite.</p></li><li><p>Replace and configure laptops, desktops, monitors and peripherals.</p></li><li><p>Perform installations, upgrades and equipment swaps.</p></li><li><p>Manage spare parts and vehicle stock.</p></li><li><p>Complete service documentation accurately and on time.</p></li><li><p>Meet customer SLAs including 2-hour, 4-hour and Next Business Day response requirements.</p></li><li><p>Deliver outstanding customer service.</p></li></ul><h2><strong>About You</strong></h2><h2><strong>Essential</strong></h2><ul><li><p>Previous experience in IT field services, desktop support or break/fix environments.</p></li><li><p>Strong troubleshooting and diagnostic skills.</p></li><li><p>Excellent communication and customer service skills.</p></li><li><p>Ability to work independently and manage a mobile workload.</p></li><li><p>Current Australian Driver's Licence.</p></li><li><p>Full working rights in Australia.</p></li></ul><h2><strong>Preferred</strong></h2><ul><li><p>Experience repairing laptops and desktop hardware.</p></li><li><p><strong>Lenovo repair and warranty service experience highly regarded.</strong></p></li><li><p>Experience with enterprise IT support environments.</p></li><li><p>Technical or IT qualifications.</p></li></ul><h2><strong>What We Offer</strong></h2><ul><li><p><strong>Full time or contractor opportunities available</strong></p></li><li><p>Brisbane based role with local travel.</p></li><li><p>Ongoing technical training and development.</p></li><li><p>Supportive team environment.</p></li><li><p>Opportunity to work with leading enterprise technology customers.</p></li></ul><p>If you're a hands on IT technician who enjoys solving technical problems and delivering excellent customer service, we'd love to hear from you.</p><p><strong>Apply now and join the Infinet Field Services team.</strong></p>",
+      "keywords": [
+        "field",
+        "service",
+        "technician",
+        "it",
+        "break",
+        "fix",
+        "goldcoast"
+      ]
+    },
+    {
+      "job_id": "96452869",
+      "job_title": "IT Support / Junior Software Developer",
+      "business_name": "SB Recruitment Pty Ltd",
+      "work_type": "Full time",
+      "job_type": "Help Desk & IT Support",
+      "pay_range": "70-80k plus super (depending on experience)",
+      "area": "Miami, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96452869",
+      "advertiser_id": "25844743",
+      "posted_date": "2026-12-14T02:33:00Z",
+      "job_description": "<strong>The Company…..</strong><br> Our client is a highly regarded Australian business with an established market presence, a strong industry reputation and an expanding technology function. As they continue to invest in digital transformation, they are looking for an emerging technologist to join their close knit team.<br> <br><strong>The Job…..</strong><br> This role is ideal if you want to start in IT support and progress into software development. You will begin by getting to know the business, its people and its internally built systems, then take on more development work as your skills grow.<br> Your responsibilities will include:<br> <ul> <li>Managing day to day support tickets for internal software</li> <li>Acting as the link between staff and the technology team, turning issues into practical solutions</li> <li>Helping to build, test and document new features across the company app, CRM and Point of Sale (POS) system</li> <li>Supporting API development that connects equipment with core business systems, including their ERP (Business Central)</li> <li>Contributing to projects using Python, React and cloud services</li> </ul> <strong>You…..</strong><br> You are a recent graduate or have 1 to 2 years' experience, and you enjoy being a generalist who can move between helping users and building solutions. You will bring:<br> <ul> <li>A qualification or practical experience in IT, software development, engineering or a related field</li> <li>Some exposure to coding, ideally Python, JavaScript or TypeScript</li> <li>An understanding of support tickets, with ERP knowledge highly regarded</li> <li>A great personality and clear, patient communication</li> <li>A keenness to get hands on and learn</li> <li>An interest in seeing the bigger picture and taking ownership of projects as you develop</li> </ul> <strong>What's on offer…..</strong><br> <ul> <li>A clear opportunity to grow from IT support into software development</li> <li>Exposure to app, CRM, POS and hardware integration projects</li> <li>The chance to take on extra responsibility as you build confidence</li> <li>A stable and growing Australian business investing in technology</li> </ul> <strong>How to apply…..</strong><br> This position is based full time at the company's Gold Coast office, so please only apply if you can commit to working onsite five days per week.<br> To apply, click the Apply button or contact Jenny Quigley at SB Recruitment on <a href=\"tel:02 9002 5005\">02 9002 5005</a> for a confidential discussion.",
+      "keywords": [
+        "it",
+        "support",
+        "software",
+        "developer"
+      ]
+    },
     {
       "job_id": "96415177",
       "job_title": "Developer",
@@ -579,25 +627,6 @@
       "keywords": [
         "solutions",
         "architect"
-      ]
-    },
-    {
-      "job_id": "96194608",
-      "job_title": "Service Desk Engineer",
-      "business_name": "EFEX",
-      "work_type": "Full time",
-      "job_type": "Help Desk & IT Support",
-      "pay_range": "",
-      "area": "Robina, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/96194608",
-      "advertiser_id": "39088275",
-      "posted_date": "2026-11-30T03:25:52Z",
-      "job_description": "<p><strong>Service Desk Engineer | Gold Coast</strong></p><p><strong></strong></p><p><strong>Lead technical outcomes. Solve complex challenges. Help clients get more from their technology.</strong></p><p></p><p>We're looking for an experienced <strong>Service Desk Engineer</strong> to join our <strong>Gold Coast </strong>team. This is an opportunity for a technically capable MSP professional who enjoys solving infrastructure, server, networking and cloud challenges while building trusted relationships with clients.</p><p></p><p>If you're looking for a role where you can take ownership, tackle complex technical issues, and work across a diverse range of technologies and client environments, we'd love to hear from you.</p><p></p><p><strong>Who We Are</strong></p><p>With over 20 local branches supported by a strong national presence, efex is one of Australia’s leading IT and digital services providers. We deliver right-sized solutions in IT, print, and communications that help businesses run smarter, simpler, and more efficiently.</p><p></p><p>Our culture is approachable and business-focused: we speak in plain language, build real relationships, and always put people first - our clients and our team.</p><p></p><p><strong>The Role</strong></p><p>We’re looking for a&nbsp;<strong>Service Desk Engineer</strong>&nbsp;to join our&nbsp;<strong>Gold Coast&nbsp;</strong>team. </p><p></p><p>In this <strong>full-time role</strong>, you’ll:</p><ul>\n<li>Provide proactive and reactive IT support across diverse client environments</li>\n<li>Support and maintain&nbsp;<strong>Microsoft 365, Entra ID, Intune, Active Directory, Group Policy, and Windows Server&nbsp;environments</strong>\n</li>\n<li>Maintain system continuity through monitoring, troubleshooting, and maintenance</li>\n<li>Communicate clearly with clients, giving them confidence and visibility at every stage</li>\n<li>Accurately manage tickets, time, and documentation</li>\n<li>Collaborate with account managers and other teams to deliver seamless service</li>\n<li>Mentor and support junior team members</li>\n<li>Gain exposure to leading technologies, expanding your technical skills daily</li>\n</ul><p><strong>About You</strong></p><p>You’ll thrive in this role if you:</p><ul>\n<li>Bring 3 - 5 years’ experience in a technical role within an MSP environment</li>\n<li>Have strong customer service skills and enjoy client interaction</li>\n<li>Are proactive, detail-oriented, and a natural problem solver</li>\n</ul><p>Have medium to high-level experience with:</p><ul>\n<li>Microsoft 365, Entra ID and Intune</li>\n<li>Windows Server environments</li>\n<li>Active Directory and Group Policy</li>\n<li>TCP/IP, DNS, DHCP and VPN technologies</li>\n<li>Network troubleshooting and administration</li>\n<li>Backup and disaster recovery solutions</li>\n<li>Virtualisation technologies such as VMware and Hyper-V</li>\n<li>Cpanel/WHM and Wordpress</li>\n<li>Medical PMS administration</li>\n</ul><p>And some experience with:</p><ul>\n<li>WatchGuard, Meraki, Ubiquiti, Palo Alto or similar firewall platforms</li>\n<li>Microsoft Azure</li>\n<li>Cloud networking and SD-WAN technologies</li>\n<li>Cybersecurity solutions and best-practice security frameworks</li>\n<li>PowerShell scripting and automation</li>\n<li>Microsoft, Cisco, AWS, CompTIA or other industry certifications</li>\n<li>Financial software administration</li>\n<li>Microsoft Power Platform</li>\n</ul><p>&nbsp;</p><p><strong>What We Offer</strong></p><ul>\n<li>Competitive salary (ranging from $75,000 - $80,000) + superannuation</li>\n<li>A supportive, down-to-earth team environment</li>\n<li>Birthday leave - celebrate your day, on us</li>\n<li>Wellbeing leave - access up to two days per year from your personal leave balance</li>\n<li>Ongoing technical development and certification support</li>\n<li>Career progression opportunities across service delivery, projects, engineering and leadership pathways</li>\n<li>Exposure to a broad range of technologies, industries and client environments</li>\n<li>Challenging and rewarding work where your expertise is genuinely valued</li>\n</ul><p><strong></strong></p><p><strong>Why Join efex?</strong></p><p>This is more than a support role; it’s a chance to grow with one of Australia’s fastest-growing MSPs. You’ll learn fast, be challenged daily, and have genuine opportunities to shape your career.</p><p></p><p><em><strong>Please note</strong></em><em>: due to the nature of our work, successful applicants will be required to complete a National Police Check prior to commencement. Each result is assessed against the inherent requirements of the role</em></p>",
-      "keywords": [
-        "service",
-        "desk",
-        "engineer"
       ]
     },
     {
@@ -1003,42 +1032,6 @@
         "magento",
         "stack",
         "developer"
-      ]
-    },
-    {
-      "job_id": "95893429",
-      "job_title": "PMO Coordinator",
-      "business_name": "Feros Care",
-      "work_type": "Contract/Temp",
-      "job_type": "Programme & Project Management",
-      "pay_range": "$90,000 - $100,000 + Super + NFP Salary packaging",
-      "area": "Coolangatta, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95893429",
-      "advertiser_id": "26252854",
-      "posted_date": "2026-11-14T09:18:37Z",
-      "job_description": "<p><strong>PMO Coordinator<br> We're Feros Care, and we're pleased to meet you.<br> And what we care most about is helping people live healthier, happier, better-connected lives.<br></strong><br> Since 1990, we've been making it happen, both for older Australians and people with disability. We are proud to be Game Changers. Dream Makers. Kindness Champions. Culture Shapers. Vibrant Creators. And it's not just us who thinks so; We've won many awards on the local and international stage for our approach.<br> <br> We're seeking a proactive and experienced PMO Coordinator to support an exciting transformation program of work on a<strong> 12 month fixed term contract</strong> with the possibility of extension, based in our Coolangatta office with flexible hybrid working arrangements.<br> <br> <strong>Help drive meaningful change and keep our transformation program moving forward.</strong><br> <br> You will work closely with Project Managers and stakeholders playing an important role in governing multiple projects ensuring they stay on track and reporting to the Program Manager.<br> <br> Whether you're an experienced Project or a PMO Coordinator looking to take the next step in project management, you'll join a supportive team where you'll have the opportunity to build your capability and achieve meaningful outcomes.<br> <br> <strong>What you'll do</strong></p><ul><li>Coordinate PMO governance reporting and documentation across multiple projects and<br> workstreams, including dashboard, status reports and executives.</li><li>Support Project Managers with planning, scheduling, milestone tracking and dependency<br> management.</li><li>Monitor project progress, budgets and resource utilisation, identifying variances and<br> escalating potential risks or issues.</li><li>Monitor and maintain project registers, including risks, issues, actions, decision, and<br> resources ensuring information is accurate and up to date.</li><li>Coordinate project meetings, workshops and governance forums, including creating<br> agendas, meeting minutes and actions.</li><li>Build strong relationships with stakeholders, technology teams supporting effective<br> communication and collaboration.</li><li>Assist with project change control and communication.</li><li>Identify continuous improvement opportunities.</li></ul><p><strong>What you'll bring</strong></p><ul><li>2 - 5 years' experience in a PMO Coordinator, Project Coordinator or similar role, ideally<br> supporting a large organisation or digital technology transformations</li><li>An understanding of project governance, project management methodologies and the<br> project lifecycle.</li><li>Experience maintaining project schedules, registers, reporting and governance<br> documentation.</li><li>Advanced Microsoft Office skills, particularly Excel, SharePoint, PowerPoint and Word.</li><li>Excellent written and verbally communication skills, with the ability to build relationships<br> and work collaboratively with stakeholders.</li><li>A proactive, solutions focused approach, with the ability to manage competing priorities and<br> work independently.</li><li>Familiarity with PRINCE2, PMBOK or Agile methodologies, will be highly regarded.</li><li>Experience in Aged Care, Community Services or the Not for Profit sectors, will be highly<br> regarded.</li></ul><p><strong>Qualifications &amp; Checks</strong></p><ul><li>Qualification in Project Management, or working towards one (desirable).</li><li>Current unrestricted Australian Driver's Licence (desirable).</li><li>Undergo a Nationally Coordinated Criminal History Check.</li><li>Valid Australian working rights.</li></ul><p><strong>Why Feros Care?</strong><br> At Feros Care, we value our people and offer:</p><ul><li>Not for Profit Salary Packaging of up to $15,900 per annum, and meal and entertainment<br> salary sacrifice of up to $2,650 per annum, all tax free, stretching your income further.</li><li>Flexible Working Arrangements, including a hybrid model with a combination of working<br> from our Coolangatta office and the flexibility to work remotely.</li><li>17.5% Annual Leave loading.</li><li>Cultural Leave Days for eligible employees.</li><li>Enjoy exclusive discounts, financial tips, and wellness programs through our ForME<br> employee benefits platform.</li><li>Private Health Insurance Discount with Medibank.</li><li>Employee Assistance Program (EAP).</li><li>Paid Parental Leave (9 weeks) for eligible employees.</li><li>Access to Fitness Passport - discounted gym and pool memberships for you and your family.</li><li>$200 referral bonus per successful referral.</li></ul><p>We actively seek to include, welcome and value the unique contributions of all people. We encourage applications from Aboriginal and Torres Strait Islander people, people from cultural and linguistically diverse backgrounds, and people with disability.<br><br> If you would like to discuss accessibility requirements, preferred communication methods or other possibilities, please contact <a href=\"mailto:talentacquisition@feroscare.com.au\">talentacquisition@feroscare.com.au</a></p>",
-      "keywords": [
-        "pmo",
-        "coordinator"
-      ]
-    },
-    {
-      "job_id": "95878281",
-      "job_title": "Senior Software Engineer",
-      "business_name": "Tradezone Pty Ltd",
-      "work_type": "Full time",
-      "job_type": "Engineering - Software",
-      "pay_range": "",
-      "area": "Helensvale, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95878281",
-      "advertiser_id": "46711243",
-      "posted_date": "2026-11-13T05:54:04Z",
-      "job_description": "<p><strong>About Us:</strong></p><p>Tradezone is one of Australia’s fastest-growing electrical wholesalers. Since launching in 2015, we’ve grown to operate six state-of-the-art distribution centres nationwide, supplying electrical, solar, HVAC, data and safety products to trade professionals across Australia - with further expansion on the horizon.</p><p>As part of the Kingston Group, a privately owned, family-run Australian business with more than 40 years of wholesale and distribution experience, Tradezone combines the scale and capability of a national operation with the culture and values of a close-knit team.</p><p>Technology and innovation are at the heart of what we do. From our real-time online platform and live-stock visibility, to our dedicated national delivery fleet with live tracking, we’re continually investing in smarter, more efficient ways to serve our customers and support our continued growth.</p><p><strong>About the Role:</strong></p><p>Technology drives our business forward, and we’re proud to have our own creative and practical in-house IT and technology teams. We’re seeking a Senior Software Engineer who wants to make a real impact.</p><p>You’ll help design, build and evolve the technology behind our growing national operations, from our real-time online platform and live stock visibility to the systems supporting our distribution centers, offices and customer experience.</p><p>If you enjoy solving meaningful problems and seeing the real-world impact of your work, we’d like to hear from you.</p><p><strong>Your Responsibilities</strong></p><ul><li><p>Design, develop and maintain scalable applications, APIs and integrations.</p></li><li><p>Contribute to software architecture, technical decisions and engineering best practices.</p></li><li><p>Write clean, maintainable and well-tested code.</p></li><li><p>AutoStore / WMS &amp; Robotics Integrations — integrating warehouse management systems with AutoStore or other robotic automation platforms to support inventory, order fulfilment and warehouse operations.</p></li><li><p>Optimise databases, troubleshoot complex issues and improve system performance.</p></li><li><p>Deploy and support production applications, including ongoing maintenance and upgrades.</p></li><li><p>Work with teams across the business to turn operational requirements into practical solutions.</p></li></ul><p><strong>What You’ll Bring</strong></p><p>Good communication skills and the ability to take direction and respond positively to this.</p><p>Substantial hands-on experience building and maintaining production systems, with strong skills in:</p><ul><li><p>Typescript, JavaScript, React, Node.js and Next.js.</p></li><li><p>Python &amp; Flask - Including maintaining and improving legacy applications</p></li><li><p>backend development, APIs, integrations, automation and database access.</p></li><li><p>PostgreSQL and MySQL, with strong understanding of data integrity and migrations.</p></li><li><p>Docker &amp; Dokploy - containerisation, Docker Compose, networking, persistent storage, deployment and application management.</p></li><li><p>APIs, background workers, queues, retries and integration troubleshooting.</p></li><li><p>Testing, debugging and safe deployment of production changes.</p></li><li><p>Ability to understand business workflows and communicate with users.</p></li><li><p>Linux / Debian - deploying, supporting and troubleshooting applications in Debian-based production environments.</p></li><li><p>Nginx &amp; uWSGI - reverse proxying, TLS and Python application serving where required.</p></li><li><p>ElectricSQL / Electric - synchronising PostgreSQL data with client applications.</p></li><li><p>Experience with Warehouse, inventory, logistics or ERP systems; Linux and Docker; barcode scanners and offline-capable applications; AI integrations is highly regarded</p></li></ul><p>You take ownership of your work, communicate clearly and bring a proactive, practical approach to solving problems. You’re comfortable collaborating with technical colleagues and stakeholders across the business.</p><p><strong>Why Tradezone?</strong></p><p>Join a fast-growing Australian business where technology isn’t just part of what we do – it drives us forward.</p><p>With expansive B2B and B2C platforms, complex engineering challenges and ambitious growth plans, you’ll have the opportunity to shape technical solutions, influence how we build and scale, and turn big ideas into real-world impact.</p><p>Work alongside smart, creative people who challenge convention, solve meaningful problems and are always looking for better ways to do things.</p><p>Big ideas. Smart tech. Real impact. If you’re ready to take ownership, push boundaries and help shape what’s next at Tradezone, we’d love to hear from you.</p>",
-      "keywords": [
-        "software",
-        "engineer"
       ]
     },
     {
