@@ -1,341 +1,370 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "region": "Gold Coast",
-  "scraped_at": "2026-12-14T18:49:31.024106+10:00",
-  "total_jobs": 38,
+  "scraped_at": "2026-12-16T00:52:36.216795+10:00",
+  "total_jobs": 39,
   "keywords": [
     {
       "term": "it",
       "count": 9,
-      "share": 0.2368
+      "share": 0.2308
     },
     {
       "term": "engineer",
       "count": 9,
-      "share": 0.2368
-    },
-    {
-      "term": "developer",
-      "count": 7,
-      "share": 0.1842
+      "share": 0.2308
     },
     {
       "term": "support",
+      "count": 8,
+      "share": 0.2051
+    },
+    {
+      "term": "analyst",
       "count": 7,
-      "share": 0.1842
+      "share": 0.1795
     },
     {
       "term": "systems",
       "count": 6,
-      "share": 0.1579
+      "share": 0.1538
     },
     {
-      "term": "analyst",
+      "term": "developer",
       "count": 6,
-      "share": 0.1579
+      "share": 0.1538
     },
     {
       "term": "software",
       "count": 6,
-      "share": 0.1579
+      "share": 0.1538
+    },
+    {
+      "term": "officer",
+      "count": 4,
+      "share": 0.1026
     },
     {
       "term": "data",
       "count": 4,
-      "share": 0.1053
+      "share": 0.1026
     },
     {
       "term": "technician",
       "count": 4,
-      "share": 0.1053
+      "share": 0.1026
     },
     {
-      "term": "officer",
+      "term": "business",
       "count": 3,
-      "share": 0.0789
+      "share": 0.0769
     },
     {
       "term": "manager",
       "count": 3,
-      "share": 0.0789
+      "share": 0.0769
     },
     {
       "term": "solutions",
       "count": 2,
-      "share": 0.0526
+      "share": 0.0513
     },
     {
-      "term": "business",
+      "term": "project",
       "count": 2,
-      "share": 0.0526
-    },
-    {
-      "term": "stack",
-      "count": 2,
-      "share": 0.0526
+      "share": 0.0513
     },
     {
       "term": "engineering",
       "count": 2,
-      "share": 0.0526
+      "share": 0.0513
     },
     {
       "term": "microsoft",
       "count": 2,
-      "share": 0.0526
+      "share": 0.0513
+    },
+    {
+      "term": "ict",
+      "count": 2,
+      "share": 0.0513
+    },
+    {
+      "term": "customer",
+      "count": 2,
+      "share": 0.0513
     },
     {
       "term": "field",
       "count": 2,
-      "share": 0.0526
+      "share": 0.0513
     },
     {
       "term": "service",
       "count": 2,
-      "share": 0.0526
+      "share": 0.0513
     },
     {
       "term": "administrator",
       "count": 2,
-      "share": 0.0526
+      "share": 0.0513
     },
     {
       "term": "security",
       "count": 2,
-      "share": 0.0526
+      "share": 0.0513
     },
     {
       "term": "automation",
       "count": 2,
-      "share": 0.0526
+      "share": 0.0513
     },
     {
       "term": "architect",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "transformation",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "insights",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "programmer",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "clinical",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
-      "term": "openmage",
+      "term": "stack",
       "count": 1,
-      "share": 0.0263
-    },
-    {
-      "term": "magento",
-      "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "bi",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "fabric",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "month",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "services",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "break",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "fix",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "goldcoast",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "i.t",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "photocopier",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "pos",
       "count": 1,
-      "share": 0.0263
-    },
-    {
-      "term": "desktop",
-      "count": 1,
-      "share": 0.0263
-    },
-    {
-      "term": "dispatch",
-      "count": 1,
-      "share": 0.0263
-    },
-    {
-      "term": "demand",
-      "count": 1,
-      "share": 0.0263
-    },
-    {
-      "term": "request",
-      "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "desk",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
-      "term": "ict",
+      "term": "desktop",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
+    },
+    {
+      "term": "dispatch",
+      "count": 1,
+      "share": 0.0256
+    },
+    {
+      "term": "demand",
+      "count": 1,
+      "share": 0.0256
+    },
+    {
+      "term": "request",
+      "count": 1,
+      "share": 0.0256
     },
     {
       "term": "operations",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "intelligence",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "network",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "advisor",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "governance",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "infrastructure",
       "count": 1,
-      "share": 0.0263
-    },
-    {
-      "term": "project",
-      "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "change",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "cyber",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "overnight",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "digital",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "forensic",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "investigator",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "cisco",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "identity",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "fibre",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "mdus",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "brisbane",
       "count": 1,
-      "share": 0.0263
-    },
-    {
-      "term": "customer",
-      "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "specialist",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "integration",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     },
     {
       "term": "ai",
       "count": 1,
-      "share": 0.0263
+      "share": 0.0256
     }
   ],
   "jobs": [
+    {
+      "job_id": "96474695",
+      "job_title": "ICT Customer Support Officer",
+      "business_name": "Asap roadworthys",
+      "work_type": "Full time",
+      "job_type": "Help Desk & IT Support",
+      "pay_range": "$79,423 – $100,000 per year",
+      "area": "Nerang, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96474695",
+      "advertiser_id": "55650593",
+      "posted_date": "2026-12-15T01:33:35Z",
+      "job_description": "<p>We are looking for an ICT Customer Support Officer to join our Gold Coast office. Our team books and runs mobile roadworthy inspections, safety certificates and repairs across South East Queensland every day, and they rely on their computers, phones, printers and business apps to do it. You will be their first point of contact when something is not working: you log the request, find the cause, fix it or pass it to the right person, and keep them updated until it is sorted.</p><p>What you'll do</p><p>- Answer staff questions about computers, phones, printers, network connections and business software, in person, by phone or by chat</p><p>- Log every request in our support queue, with what you tried and the next step</p><p>- Diagnose and fix hardware, software and network problems, and install, set up and update software and devices</p><p>- Refer faults that need a supplier or technician, and escalate outages and security concerns to the right person straight away</p><p>- Keep records of problems and fixes, write short how-to guides for common issues, and show staff how to use our systems</p><p>- When support is quiet, make small, approved improvements to our internal tools</p><p>Requirements and Qualities We Look For</p><p>- A Diploma of Information Technology or higher, or at least 3 years of hands-on IT support experience in a workplace</p><p>- Experience troubleshooting computers, phones, printers, networks and business software</p><p>- Clear spoken and written English: you can explain a fix in plain words and write a clear handover</p><p>- Good judgement about access and privacy, and knowing when to escalate rather than change something yourself</p><p>- Bonus: experience with a ticketing system or basic scripting</p><p>Our successful applicant will also display</p><p>- Excellent communication and customer service skills</p><p>- Self motivated and confident</p><p>- Willingness to learn with a can do attitude</p><p>- A keen eye for detail</p><p>- Must be reliable, honest and punctual</p><p>- Able to work unsupervised</p><p>Your Rewards</p><p>- Training, education and development opportunities</p><p>- A great work environment</p><p>- Balanced work and lifestyle</p><p>- Positive caring team environment with support</p><p>- Regular team dinners, drinks and entertainment bonding sessions</p><p>- Family owned and operated</p><p>How to apply</p><p>Apply with your resume and a short note about an IT problem you diagnosed and fixed or handed over. This ad stays open for at least four weeks, and we assess every application against the same criteria. Any offer depends on the right to work in Australia in this role.</p><p><br></p>",
+      "keywords": [
+        "ict",
+        "customer",
+        "support",
+        "officer"
+      ]
+    },
+    {
+      "job_id": "96474484",
+      "job_title": "Project Business Analyst",
+      "business_name": "Alder Constructions Pty Ltd",
+      "work_type": "Contract/Temp",
+      "job_type": "Business/Systems Analysts",
+      "pay_range": "",
+      "area": "Helensvale, Gold Coast QLD",
+      "region": "Gold Coast",
+      "url": "https://www.seek.com.au/job/96474484",
+      "advertiser_id": "20961859",
+      "posted_date": "2026-12-15T01:26:02Z",
+      "job_description": "<p></p><p>Are you a hands-on Business Analyst who enjoys solving problems, improving processes and making a real impact?</p><p>&nbsp;</p><p>At <strong>Alder Group</strong>, we're embarking on an exciting business transformation journey and looking for an experienced <strong>Project Business Analyst</strong> to join our team on a <strong>14-month fixed-term contract</strong>, based at our Helensvale head office.</p><p>&nbsp;</p><p>This isn't your typical Business Analyst role! You'll be involved across the entire ERP and HRIS transformation, from discovery and solution design through to implementation and go-live. Working within a small, collaborative team, you'll have the opportunity to take ownership, influence outcomes and help shape how our business operates.</p><p>&nbsp;</p><p><strong>About the Role</strong></p><p>Reporting to the Senior Program Manager, you'll work closely with stakeholders, technology partners and project teams to deliver meaningful business and system improvements.</p><p>&nbsp;</p><p><strong>Your key responsibilities will include:</strong></p><ul><li>Engaging with stakeholders to understand business needs and identify improvement opportunities.</li><li>Mapping business processes and documenting requirements and solution designs.</li><li>Supporting ERP and HRIS implementation, including integrations, data migration and reporting.</li><li>Collaborating with vendors and technical teams to develop solutions and resolve challenges.</li><li>Coordinating testing, defect resolution and implementation activities.</li><li>Taking ownership of deliverables and supporting the project through to go-live.</li></ul><p>&nbsp;</p><p><strong>About You</strong></p><p>We're looking for a proactive, adaptable Business Analyst who enjoys getting into the detail while keeping the bigger picture in mind.</p><p>&nbsp;</p><p><strong>To be successful, you'll bring:</strong></p><ul><li>Proven experience in business analysis, requirements gathering and process improvement.</li><li>Experience supporting ERP implementations, technology projects or business transformation.</li><li>Strong analytical and problem-solving skills with a practical, solutions-focused approach.</li><li>Excellent communication and stakeholder engagement skills.</li><li>A collaborative, hands-on attitude with the ability to manage competing priorities.</li><li>Relevant qualifications in Business, IT, Information Systems or equivalent experience.</li><li>Experience in construction, engineering or project-based industries would be highly regarded.</li></ul><p>&nbsp;</p><p><strong>About Alder Group</strong></p><p>For over 23 years Alder Group have been delivering award-winning commercial construction and infrastructure projects that positively impact communities across Queensland and Northern NSW. Our diverse portfolio spans Infrastructure, Water and Wastewater, Education, Health, Commercial, Industrial, Hospitality and Community sectors.</p><p>&nbsp;</p><p><strong>Why Join Alder?</strong></p><ul><li><strong>Make an impact:</strong> Play a key role in shaping the systems and processes that support our future.</li><li><strong>Variety and ownership:</strong> Be involved across the full project lifecycle, with the opportunity to influence outcomes.</li><li><strong>One Team culture:</strong> Join a supportive, collaborative workplace where your ideas and contributions are valued.</li><li><strong>Competitive remuneration:</strong> A package aligned with your experience and the value you bring.</li><li><strong>Gold Coast location:</strong> 14-month fixed-term contract based at our Helensvale head office.</li></ul><p>&nbsp;</p><p>Ready to Make an Impact?</p><p>If you're an experienced Business Analyst who enjoys solving challenges, driving improvements and being part of meaningful change, we'd love to hear from you!</p><p>&nbsp;</p>",
+      "keywords": [
+        "project",
+        "business",
+        "analyst"
+      ]
+    },
     {
       "job_id": "96457537",
       "job_title": "Field Service Technician (IT Break/Fix) - Goldcoast",
@@ -1012,26 +1041,6 @@
         "technician",
         "mdus",
         "brisbane"
-      ]
-    },
-    {
-      "job_id": "95904967",
-      "job_title": "OpenMage/Magento Full-Stack Developer",
-      "business_name": "Tradezone Pty Ltd",
-      "work_type": "Full time",
-      "job_type": "Developers/Programmers",
-      "pay_range": "",
-      "area": "Helensvale, Gold Coast QLD",
-      "region": "Gold Coast",
-      "url": "https://www.seek.com.au/job/95904967",
-      "advertiser_id": "46711243",
-      "posted_date": "2026-11-15T22:45:48Z",
-      "job_description": "<p><strong>About Us</strong></p><p>Tradezone is the fastest-growing electrical wholesaler in Australia. We launched in 2015 and now operate six state-of-the-art distribution centres across Australia — supplying electrical, solar, HVAC, data and safety products to trade professionals nationwide, with more sites to come.</p><p>We are a division of the Kingston Group, a private, family-owned Australian company that has been wholesaling and distributing for over 40 years. We combine the strength of a national business with the culture of a close-knit team, and pride ourselves on being at the forefront of technology and innovation — from our real-time online platform and live stock visibility to our own national delivery fleet with live delivery tracking.</p><p><br></p><p><strong>About the Role</strong></p><p>We're looking for an experienced <strong>OpenMage LTS / Magento Developer</strong> to join our team on the Gold Coast.</p><p>This is an exciting opportunity to take ownership of key development projects while maintaining and improving the platforms that support our growing organisation.</p><p>You'll work across both frontend and backend development, supporting our B2B and B2C websites and collaborating with teams across the business. You'll have exposure to a diverse range of technologies, challenging projects and plenty of opportunity to make an impact.</p><p><br><strong>What We Offer</strong></p><ul><li><p><strong>Permanent full-time role</strong> with genuine career progression</p></li><li><p><strong>Work with cutting-edge technology</strong> across expansive B2B and B2C platforms</p></li><li><p><strong>Interesting and challenging projects</strong> in a rapidly growing business</p></li><li><p><strong>Collaborative team environment</strong> with talented people around you</p></li><li><p><strong>Opportunity to take ownership</strong> and make a real impact on our technology platforms</p></li></ul><p><br><strong>What You'll Be Doing</strong></p><ul><li><p>Maintain, develop and improve existing software solutions, primarily <strong>OpenMage LTS / Magento</strong></p></li><li><p>Design, implement and support frontend and backend website features</p></li><li><p>Build and maintain Magento extensions</p></li><li><p>Extend and customise core Magento functionality</p></li><li><p>Work with Magento models and themes</p></li><li><p>Integrate systems and businesses using internal and external APIs</p></li><li><p>Support technology solutions across different areas of the business</p></li><li><p>Contribute to ongoing development and improvement of our B2B and B2C platforms</p></li></ul><p><br><strong>About You</strong></p><ul><li><p>Demonstrated experience with <strong>Magento backend development</strong></p></li><li><p>Strong experience building and maintaining Magento extensions</p></li><li><p>Experience extending and customising core Magento functionality</p></li><li><p>Solid understanding of Magento models</p></li><li><p>Experience integrating systems through APIs</p></li><li><p>Experience with <strong>Zend Framework</strong></p></li><li><p>Experience customising Magento themes</p></li><li><p><strong>MySQL experience</strong> is advantageous</p></li><li><p>A proactive, solutions-focused approach and the ability to work collaboratively across the business</p></li></ul><p><br><strong>Why Tradezone?</strong></p><p>You'll be joining a rapidly growing organisation where technology plays a critical role in how we operate.</p><p>With expansive B2B and B2C platforms, challenging projects, fast-paced delivery and continued investment in technology, you'll have the opportunity to build on your skills and make a genuine impact. If you're passionate about software development and looking for an opportunity to grow with an expanding Australian business, <strong>we'd love to hear from you!</strong></p><p><em>Please ensure your resume is updated with your most recent work history. Only shortlisted candidates will be contacted. No agencies please.</em></p>",
-      "keywords": [
-        "openmage",
-        "magento",
-        "stack",
-        "developer"
       ]
     },
     {
